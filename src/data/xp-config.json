@@ -1,0 +1,34 @@
+{
+ "xpPerLevel": 250,
+ "xp": {
+  "object": 10,
+  "card": 15,
+  "npcTalk": 20,
+  "arabicChallenge": 25,
+  "mission": 50,
+  "finalChallenge": 100
+ },
+ "finalPassRatio": 0.7,
+ "explorerTitles": [
+  {
+   "minLevel": 1,
+   "id": "Penjelajah Muda",
+   "ar": "مُسْتَكْشِفٌ نَاشِئٌ"
+  },
+  {
+   "minLevel": 3,
+   "id": "Pencari Pengetahuan",
+   "ar": "بَاحِثٌ عَنِ المَعْرِفَةِ"
+  },
+  {
+   "minLevel": 6,
+   "id": "Penjaga Waktu",
+   "ar": "حَارِسُ الزَّمَنِ"
+  },
+  {
+   "minLevel": 10,
+   "id": "Master Waktu",
+   "ar": "سَيِّدُ الزَّمَنِ"
+  }
+ ]
+}

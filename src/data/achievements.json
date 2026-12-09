@@ -1,0 +1,98 @@
+[
+ {
+  "id": "achievement_first_discovery",
+  "name": {
+   "id": "First Discovery",
+   "ar": "الاكتشاف الأول"
+  },
+  "desc": {
+   "id": "Temukan objek pertamamu.",
+   "ar": "اعثر على أول شيء."
+  },
+  "assetId": "badge_first_discovery"
+ },
+ {
+  "id": "achievement_young_explorer",
+  "name": {
+   "id": "Young Explorer",
+   "ar": "مستكشف ناشئ"
+  },
+  "desc": {
+   "id": "Selesaikan misi pertama.",
+   "ar": "أكمل أول مهمة."
+  },
+  "assetId": "badge_young_explorer"
+ },
+ {
+  "id": "achievement_knowledge_seeker",
+  "name": {
+   "id": "Knowledge Seeker",
+   "ar": "باحث عن المعرفة"
+  },
+  "desc": {
+   "id": "Temukan 10 catatan pengetahuan.",
+   "ar": "اكتشف 10 بطاقات معرفة."
+  },
+  "assetId": "badge_knowledge_seeker"
+ },
+ {
+  "id": "achievement_arabic_learner",
+  "name": {
+   "id": "Arabic Learner",
+   "ar": "متعلم العربية"
+  },
+  "desc": {
+   "id": "Selesaikan 10 tantangan Bahasa Arab.",
+   "ar": "أكمل 10 تحديات في اللغة العربية."
+  },
+  "assetId": "badge_arabic_learner"
+ },
+ {
+  "id": "achievement_artifact_collector",
+  "name": {
+   "id": "Artifact Collector",
+   "ar": "جامع القطع"
+  },
+  "desc": {
+   "id": "Kumpulkan 10 item koleksi.",
+   "ar": "اجمع 10 عناصر."
+  },
+  "assetId": "badge_artifact_collector"
+ },
+ {
+  "id": "achievement_desert_explorer",
+  "name": {
+   "id": "Desert Explorer",
+   "ar": "مستكشف الصحراء"
+  },
+  "desc": {
+   "id": "Selesaikan World 1.",
+   "ar": "أكمل العالم الأول."
+  },
+  "assetId": "badge_desert_explorer"
+ },
+ {
+  "id": "achievement_historical_explorer",
+  "name": {
+   "id": "Historical Explorer",
+   "ar": "مستكشف التاريخ"
+  },
+  "desc": {
+   "id": "Selesaikan tiga dunia.",
+   "ar": "أكمل ثلاثة عوالم."
+  },
+  "assetId": "badge_historical_explorer"
+ },
+ {
+  "id": "achievement_time_master",
+  "name": {
+   "id": "Time Master",
+   "ar": "سيد الزمن"
+  },
+  "desc": {
+   "id": "Selesaikan seluruh tujuh dunia.",
+   "ar": "أكمل العوالم السبعة."
+  },
+  "assetId": "badge_time_master"
+ }
+]

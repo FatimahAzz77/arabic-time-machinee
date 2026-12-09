@@ -1,0 +1,2100 @@
+{
+ "project": "THE ARABIC TIME MACHINE",
+ "version": "0.1-content-mapping",
+ "source": {
+  "author": "K.H. Moenawar Chalil",
+  "title": "Kelengkapan Tarikh Nabi Muhammad saw. Jilid 1",
+  "publisher": "Gema Insani",
+  "year": 2001,
+  "pdf_total_pages": 599,
+  "note": "Halaman cetak 13–586 berada pada halaman PDF 26–599; berkas unggahan tidak menyertakan halaman cetak 587 dst yang tercantum pada daftar isi."
+ },
+ "scope": "Pemetaan awal seluruh 23 bab berdasarkan daftar isi, pemeriksaan teks PDF dan bagian terpilih; belum merupakan ekstraksi dan verifikasi setiap subbab atau setiap riwayat. Narasi ringkas adalah parafrasa tematik, bukan kutipan. Arab adalah terjemahan adaptif MSA yang perlu telaah pengajar sebelum rilis.",
+ "rules": [
+  "Do not invent historical facts or dialogue.",
+  "Separate source paraphrases from fictional gameplay.",
+  "No depiction of Prophet Muhammad or sacred reenactment.",
+  "No collective blame, violent gameplay or invented dates.",
+  "Use Arabic RTL; check diacritics and grammar; source references persist across languages.",
+  "Unlock worlds sequentially; thematic archives do not imply historical chronology."
+ ],
+ "prologue": {
+  "source_printed_pages": [
+   1,
+   12
+  ],
+  "source_pdf_pages": [
+   15,
+   25
+  ],
+  "history": {
+   "id": "Tarikh membantu kita memahami kejadian masa lampau melalui catatan, riwayat, dan peninggalan. Buku juga membahas awal penanggalan Hijriah.",
+   "ar": "يساعدنا التاريخ على فهم أحداث الماضي من خلال السجلات والروايات والآثار. ويتناول الكتاب أيضًا بداية التأريخ الهجري."
+  },
+  "fiction": {
+   "id": "Kamu menemukan mesin waktu di perpustakaan tua. Kumpulkan catatan pengetahuan untuk membuka tujuh portal.",
+   "ar": "تجد آلة زمن في مكتبة قديمة. اجمع بطاقات المعرفة لفتح سبع بوابات."
+  }
+ },
+ "chapters": [
+  {
+   "id": "chapter_01",
+   "chapter": 1,
+   "worldId": "world_01",
+   "title": {
+    "id": "Jazirah Arab sebelum kelahiran Nabi",
+    "ar": "جزيرة العرب قبل مولد النبي ﷺ"
+   },
+   "period": {
+    "id": "Sebelum kelahiran Nabi",
+    "ar": "قبل مولد النبي ﷺ"
+   },
+   "locations": {
+    "id": "Jazirah Arab, Hijaz, Yaman, Makkah, Ma'rib",
+    "ar": "جزيرة العرب، الحجاز، اليمن، مكة، مأرب"
+   },
+   "printedPages": [
+    13,
+    61
+   ],
+   "pdfPages": [
+    26,
+    74
+   ],
+   "cards": [
+    {
+     "id": "card_ch01_1",
+     "srcId": "ch01-h1",
+     "chapterId": "chapter_01",
+     "worldId": "world_01",
+     "title": {
+      "id": "Jazirah Arab sebelum kelahiran Nabi (1/4)",
+      "ar": "جزيرة العرب قبل مولد النبي ﷺ (1/4)"
+     },
+     "text": {
+      "id": "Kenali Jazirah Arab! Buku menggambarkan wilayah yang banyak memiliki gurun dan pegunungan. Penduduknya memiliki mata pencarian yang beragam; ada masyarakat pengembara dan masyarakat yang menetap.",
+      "ar": "تعرّف على جزيرة العرب! يصف الكتاب أرضًا فيها صحارى وجبال كثيرة. وتنوّعت سبل العيش بين السكان، فمنهم الرُّحَّل ومنهم المستقرّون."
+     },
+     "printedPages": [
+      13,
+      19
+     ],
+     "pdfPages": [
+      26,
+      32
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch01_2",
+     "srcId": "ch01-h2",
+     "chapterId": "chapter_01",
+     "worldId": "world_01",
+     "title": {
+      "id": "Jazirah Arab sebelum kelahiran Nabi (2/4)",
+      "ar": "جزيرة العرب قبل مولد النبي ﷺ (2/4)"
+     },
+     "text": {
+      "id": "Buku membahas beragam kepercayaan, adat, serta persoalan sosial dan moral pada masa sebelum Islam. Ini adalah uraian penulis tentang masa tersebut, bukan sifat semua orang Arab.",
+      "ar": "يعرض الكتاب معتقدات وعادات وقضايا اجتماعية وأخلاقية قبل الإسلام. وهذا وصف المؤلف لتلك الفترة، وليس حكمًا على جميع العرب."
+     },
+     "printedPages": [
+      20,
+      31
+     ],
+     "pdfPages": [
+      33,
+      44
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch01_3",
+     "srcId": "ch01-h3",
+     "chapterId": "chapter_01",
+     "worldId": "world_01",
+     "title": {
+      "id": "Jazirah Arab sebelum kelahiran Nabi (3/4)",
+      "ar": "جزيرة العرب قبل مولد النبي ﷺ (3/4)"
+     },
+     "text": {
+      "id": "Perdagangan dan pertukangan berkembang, khususnya di Yaman. Buku juga memperkenalkan kerajaan Yaman, Munazirah, Ghassaniyah, dan pemerintahan Hijaz.",
+      "ar": "ازدهرت التجارة والحِرَف، ولا سيما في اليمن. ويعرّف الكتاب أيضًا بممالك اليمن والمناذرة والغساسنة وحكم الحجاز."
+     },
+     "printedPages": [
+      32,
+      41
+     ],
+     "pdfPages": [
+      45,
+      54
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch01_4",
+     "srcId": "ch01-h4",
+     "chapterId": "chapter_01",
+     "worldId": "world_01",
+     "title": {
+      "id": "Jazirah Arab sebelum kelahiran Nabi (4/4)",
+      "ar": "جزيرة العرب قبل مولد النبي ﷺ (4/4)"
+     },
+     "text": {
+      "id": "Temukan kisah Ka'bah, perkembangan Quraisy, peristiwa pasukan gajah dan Bendungan Ma'rib sebagaimana diceritakan buku. Perhatikan perbedaan antara riwayat dan bukti benda.",
+      "ar": "اكتشف ما يرويه الكتاب عن الكعبة وتطوّر قريش وحادثة أصحاب الفيل وسد مأرب. وميّز بين الروايات والآثار المادية."
+     },
+     "printedPages": [
+      42,
+      61
+     ],
+     "pdfPages": [
+      55,
+      74
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Uraian asal-usul, angka penduduk, dan klasifikasi masyarakat dalam buku bukan data modern; jangan tampilkan klaim rasial sebagai fakta ilmiah.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_02",
+   "chapter": 2,
+   "worldId": "world_02",
+   "title": {
+    "id": "Kelahiran hingga perkawinan",
+    "ar": "من المولد إلى الزواج"
+   },
+   "period": {
+    "id": "Kehidupan awal, sebelum kenabian",
+    "ar": "الحياة المبكرة قبل النبوة"
+   },
+   "locations": {
+    "id": "Makkah, Bani Sa'ad, Syam",
+    "ar": "مكة، بني سعد، الشام"
+   },
+   "printedPages": [
+    62,
+    91
+   ],
+   "pdfPages": [
+    75,
+    104
+   ],
+   "cards": [
+    {
+     "id": "card_ch02_1",
+     "srcId": "ch02-h1",
+     "chapterId": "chapter_02",
+     "worldId": "world_02",
+     "title": {
+      "id": "Kelahiran hingga perkawinan (1/3)",
+      "ar": "من المولد إلى الزواج (1/3)"
+     },
+     "text": {
+      "id": "Buku mengenalkan silsilah keluarga Nabi ﷺ, Abdullah dan Aminah, wafatnya Abdullah, kelahiran, penyusuan serta pemberian nama.",
+      "ar": "يعرّف الكتاب بنسب النبي ﷺ ووالديه عبد الله وآمنة، ووفاة عبد الله، ومولد النبي ورضاعته وتسميته."
+     },
+     "printedPages": [
+      62,
+      68
+     ],
+     "pdfPages": [
+      75,
+      81
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch02_2",
+     "srcId": "ch02-h2",
+     "chapterId": "chapter_02",
+     "worldId": "world_02",
+     "title": {
+      "id": "Kelahiran hingga perkawinan (2/3)",
+      "ar": "من المولد إلى الزواج (2/3)"
+     },
+     "text": {
+      "id": "Nabi ﷺ menjalani masa kecil di lingkungan Bani Sa'ad. Setelah ibunda dan kakeknya wafat, beliau diasuh Abu Thalib. Buku juga memuat riwayat perjalanan ke Syam dan kejadian luar biasa.",
+      "ar": "عاش النبي ﷺ جزءًا من طفولته في بني سعد. وبعد وفاة أمه وجدّه كفله أبو طالب. ويورد الكتاب روايات عن الرحلة إلى الشام وأحداث غير عادية."
+     },
+     "printedPages": [
+      69,
+      75
+     ],
+     "pdfPages": [
+      82,
+      88
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch02_3",
+     "srcId": "ch02-h3",
+     "chapterId": "chapter_02",
+     "worldId": "world_02",
+     "title": {
+      "id": "Kelahiran hingga perkawinan (3/3)",
+      "ar": "من المولد إلى الزواج (3/3)"
+     },
+     "text": {
+      "id": "Buku menceritakan Perang Fijar, Hilful Fudhul, pekerjaan Nabi ﷺ, perjalanan dagang ke Syam, pertemuan dengan pendeta, dan perkawinan dengan Khadijah.",
+      "ar": "يسرد الكتاب حرب الفِجار وحلف الفضول وعمل النبي ﷺ ورحلته التجارية إلى الشام ولقاء الراهب وزواجه من خديجة."
+     },
+     "printedPages": [
+      76,
+      91
+     ],
+     "pdfPages": [
+      89,
+      104
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Riwayat nasab dan kejadian luar biasa perlu catatan sumber; jangan menetapkan tanggal lahir yang diperselisihkan.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_03",
+   "chapter": 3,
+   "worldId": "world_02",
+   "title": {
+    "id": "Perkawinan hingga kenabian",
+    "ar": "من الزواج إلى النبوة"
+   },
+   "period": {
+    "id": "Sebelum dan awal kenabian",
+    "ar": "قبل النبوة وبدايتها"
+   },
+   "locations": {
+    "id": "Makkah, Ka'bah, Gua Hira, Ukazh",
+    "ar": "مكة، الكعبة، غار حراء، سوق عكاظ"
+   },
+   "printedPages": [
+    92,
+    116
+   ],
+   "pdfPages": [
+    105,
+    129
+   ],
+   "cards": [
+    {
+     "id": "card_ch03_1",
+     "srcId": "ch03-h1",
+     "chapterId": "chapter_03",
+     "worldId": "world_02",
+     "title": {
+      "id": "Perkawinan hingga kenabian (1/3)",
+      "ar": "من الزواج إلى النبوة (1/3)"
+     },
+     "text": {
+      "id": "Buku membahas rumah tangga Nabi ﷺ dan Khadijah, perbaikan Ka'bah, serta penyelesaian perselisihan mengenai Hajar Aswad dan kehidupan keluarga.",
+      "ar": "يعرض الكتاب حياة النبي ﷺ مع خديجة وإصلاح الكعبة وحلّ الخلاف حول الحجر الأسود وحياة الأسرة."
+     },
+     "printedPages": [
+      92,
+      97
+     ],
+     "pdfPages": [
+      105,
+      110
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch03_2",
+     "srcId": "ch03-h2",
+     "chapterId": "chapter_03",
+     "worldId": "world_02",
+     "title": {
+      "id": "Perkawinan hingga kenabian (2/3)",
+      "ar": "من الزواج إلى النبوة (2/3)"
+     },
+     "text": {
+      "id": "Penulis menguraikan akhlak Nabi ﷺ dan riwayat sifat beliau, lalu menceritakan kegiatan menyendiri di Gua Hira hingga awal kenabian.",
+      "ar": "يعرض المؤلف أخلاق النبي ﷺ وروايات صفاته، ثم يروي خلوته في غار حراء وبداية النبوة."
+     },
+     "printedPages": [
+      99,
+      110
+     ],
+     "pdfPages": [
+      112,
+      123
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch03_3",
+     "srcId": "ch03-h3",
+     "chapterId": "chapter_03",
+     "worldId": "world_02",
+     "title": {
+      "id": "Perkawinan hingga kenabian (3/3)",
+      "ar": "من الزواج إلى النبوة (3/3)"
+     },
+     "text": {
+      "id": "Bahasa Arab, tulisan, syair, Pasar Ukazh dan masyarakat jahiliah mendapat pembahasan tersendiri. Temukan hubungan bahasa dengan kehidupan masyarakat.",
+      "ar": "يخصّص الكتاب حديثًا للغة العربية والكتابة والشعر وسوق عكاظ والمجتمع قبل الإسلام. اكتشف صلة اللغة بحياة الناس."
+     },
+     "printedPages": [
+      111,
+      116
+     ],
+     "pdfPages": [
+      124,
+      129
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak membuat visual fisik Nabi atau simulasi wahyu; topik Hira dilanjutkan Bab 5.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_04",
+   "chapter": 4,
+   "worldId": "world_03",
+   "title": {
+    "id": "Kitab terdahulu dalam pembahasan penulis",
+    "ar": "الكتب الدينية السابقة في عرض المؤلف"
+   },
+   "period": {
+    "id": "Arsip tematik, bukan peristiwa berurutan",
+    "ar": "أرشيف موضوعي لا حدث زمني"
+   },
+   "locations": {
+    "id": "Ruang arsip (fiksi)",
+    "ar": "غرفة الأرشيف (خيالية)"
+   },
+   "printedPages": [
+    117,
+    140
+   ],
+   "pdfPages": [
+    130,
+    153
+   ],
+   "cards": [
+    {
+     "id": "card_ch04_1",
+     "srcId": "ch04-h1",
+     "chapterId": "chapter_04",
+     "worldId": "world_03",
+     "title": {
+      "id": "Kitab terdahulu dalam pembahasan penulis (1/2)",
+      "ar": "الكتب الدينية السابقة في عرض المؤلف (1/2)"
+     },
+     "text": {
+      "id": "Penulis mengutip dan menafsirkan bagian dari kitab Hagai, Kejadian, Ulangan, Yesaya dan Habakuk dalam kaitannya dengan kenabian Muhammad ﷺ.",
+      "ar": "يستشهد المؤلف بنصوص من حَجَّي والتكوين والتثنية وإشعياء وحبقوق ويفسّرها في سياق نبوة محمد ﷺ."
+     },
+     "printedPages": [
+      117,
+      126
+     ],
+     "pdfPages": [
+      130,
+      139
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch04_2",
+     "srcId": "ch04-h2",
+     "chapterId": "chapter_04",
+     "worldId": "world_03",
+     "title": {
+      "id": "Kitab terdahulu dalam pembahasan penulis (2/2)",
+      "ar": "الكتب الدينية السابقة في عرض المؤلف (2/2)"
+     },
+     "text": {
+      "id": "Pembahasan berlanjut pada Injil Matius, Yohanes, Barnabas dan beberapa teks Persia serta Hindu. Ini adalah pembacaan penulis; tradisi agama lain dapat memahami teks itu secara berbeda.",
+      "ar": "ينتقل العرض إلى إنجيلي متّى ويوحنا وإنجيل برنابا وبعض النصوص الفارسية والهندوسية. وهذا تفسير المؤلف، وقد تفهم التقاليد الدينية الأخرى هذه النصوص بصورة مختلفة."
+     },
+     "printedPages": [
+      127,
+      140
+     ],
+     "pdfPages": [
+      140,
+      153
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak mereproduksi kutipan kitab dari OCR; jangan mengklaim konsensus lintas agama atau autentisitas Barnabas.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_05",
+   "chapter": 5,
+   "worldId": "world_03",
+   "title": {
+    "id": "Wahyu",
+    "ar": "الوحي"
+   },
+   "period": {
+    "id": "Awal kenabian",
+    "ar": "بداية النبوة"
+   },
+   "locations": {
+    "id": "Gua Hira, Makkah",
+    "ar": "غار حراء، مكة"
+   },
+   "printedPages": [
+    141,
+    168
+   ],
+   "pdfPages": [
+    154,
+    181
+   ],
+   "cards": [
+    {
+     "id": "card_ch05_1",
+     "srcId": "ch05-h1",
+     "chapterId": "chapter_05",
+     "worldId": "world_03",
+     "title": {
+      "id": "Wahyu (1/3)",
+      "ar": "الوحي (1/3)"
+     },
+     "text": {
+      "id": "Bab ini menjelaskan arti wahyu secara bahasa dan syariat, bagaimana wahyu turun, serta pengalaman awal Nabi ﷺ ketika menerimanya.",
+      "ar": "يشرح هذا الفصل معنى الوحي لغةً وشرعًا وكيفية نزوله وتجربة النبي ﷺ عند تلقيه أول مرة."
+     },
+     "printedPages": [
+      141,
+      146
+     ],
+     "pdfPages": [
+      154,
+      159
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch05_2",
+     "srcId": "ch05-h2",
+     "chapterId": "chapter_05",
+     "worldId": "world_03",
+     "title": {
+      "id": "Wahyu (2/3)",
+      "ar": "الوحي (2/3)"
+     },
+     "text": {
+      "id": "Buku menceritakan dukungan Khadijah, pertemuan dengan Waraqah bin Naufal, serta masa terhentinya wahyu sebelum turun kembali.",
+      "ar": "يروي الكتاب دعم خديجة ولقاء ورقة بن نوفل وفترة انقطاع الوحي قبل نزوله مرة أخرى."
+     },
+     "printedPages": [
+      146,
+      150
+     ],
+     "pdfPages": [
+      159,
+      163
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch05_3",
+     "srcId": "ch05-h3",
+     "chapterId": "chapter_05",
+     "worldId": "world_03",
+     "title": {
+      "id": "Wahyu (3/3)",
+      "ar": "الوحي (3/3)"
+     },
+     "text": {
+      "id": "Penulis membahas tuduhan yang dibantahnya, arti ummi, dan pandangannya tentang wahyu dalam kaitannya dengan ilmu pengetahuan.",
+      "ar": "يناقش المؤلف الاتهامات التي يردّ عليها ومعنى الأُمِّيّ ورؤيته للوحي وعلاقته بالمعرفة."
+     },
+     "printedPages": [
+      150,
+      168
+     ],
+     "pdfPages": [
+      163,
+      181
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Narasi keagamaan; tanpa penggambaran Nabi, malaikat atau simulasi menerima wahyu.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_06",
+   "chapter": 6,
+   "worldId": "world_04",
+   "title": {
+    "id": "Dakwah kepada keluarga dan kerabat",
+    "ar": "الدعوة إلى الأسرة والأقارب"
+   },
+   "period": {
+    "id": "Awal dakwah di Makkah",
+    "ar": "بداية الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah",
+    "ar": "مكة"
+   },
+   "printedPages": [
+    169,
+    185
+   ],
+   "pdfPages": [
+    182,
+    198
+   ],
+   "cards": [
+    {
+     "id": "card_ch06_1",
+     "srcId": "ch06-h1",
+     "chapterId": "chapter_06",
+     "worldId": "world_04",
+     "title": {
+      "id": "Dakwah kepada keluarga dan kerabat (1/2)",
+      "ar": "الدعوة إلى الأسرة والأقارب (1/2)"
+     },
+     "text": {
+      "id": "Buku membahas turunnya surah Al-Fatihah, Al-Qalam, Al-Muzzammil dan Ad-Dhuha dalam uraian awal dakwah.",
+      "ar": "يناقش الكتاب نزول سور الفاتحة والقلم والمزمل والضحى في عرضه لبداية الدعوة."
+     },
+     "printedPages": [
+      169,
+      175
+     ],
+     "pdfPages": [
+      182,
+      188
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch06_2",
+     "srcId": "ch06-h2",
+     "chapterId": "chapter_06",
+     "worldId": "world_04",
+     "title": {
+      "id": "Dakwah kepada keluarga dan kerabat (2/2)",
+      "ar": "الدعوة إلى الأسرة والأقارب (2/2)"
+     },
+     "text": {
+      "id": "Dakwah dilakukan secara diam-diam dan kemudian terang-terangan. Buku membahas orang-orang pertama yang beriman, pertemuan keluarga, rintangan awal dan seruan kepada Abu Thalib.",
+      "ar": "بدأت الدعوة سرًّا ثم أصبحت جهرية. ويتناول الكتاب أوائل المؤمنين ولقاءات الأقارب والعقبات الأولى والدعوة الموجّهة إلى أبي طالب."
+     },
+     "printedPages": [
+      175,
+      185
+     ],
+     "pdfPages": [
+      188,
+      198
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Urutan turunnya surah mengikuti pembahasan buku, bukan klaim konsensus kronologi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_07",
+   "chapter": 7,
+   "worldId": "world_04",
+   "title": {
+    "id": "Rintangan dan penganiayaan di Makkah",
+    "ar": "العقبات والأذى في مكة"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah",
+    "ar": "مكة"
+   },
+   "printedPages": [
+    186,
+    201
+   ],
+   "pdfPages": [
+    199,
+    214
+   ],
+   "cards": [
+    {
+     "id": "card_ch07_1",
+     "srcId": "ch07-h1",
+     "chapterId": "chapter_07",
+     "worldId": "world_04",
+     "title": {
+      "id": "Rintangan dan penganiayaan di Makkah (1/2)",
+      "ar": "العقبات والأذى في مكة (1/2)"
+     },
+     "text": {
+      "id": "Bab ini memaparkan pokok seruan Nabi ﷺ dan perlawanan sejumlah pemuka Quraisy, termasuk Abu Lahab serta istrinya Ummu Jamil.",
+      "ar": "يعرض الفصل مضمون دعوة النبي ﷺ ومعارضة عدد من زعماء قريش، ومنهم أبو لهب وزوجته أم جميل."
+     },
+     "printedPages": [
+      186,
+      191
+     ],
+     "pdfPages": [
+      199,
+      204
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch07_2",
+     "srcId": "ch07-h2",
+     "chapterId": "chapter_07",
+     "worldId": "world_04",
+     "title": {
+      "id": "Rintangan dan penganiayaan di Makkah (2/2)",
+      "ar": "العقبات والأذى في مكة (2/2)"
+     },
+     "text": {
+      "id": "Buku menceritakan tindakan Abu Jahal, Uqbah bin Abi Mu'aith dan tokoh lain yang melakukan penghinaan, ancaman dan penganiayaan.",
+      "ar": "يروي الكتاب مواقف أبي جهل وعقبة بن أبي معيط وغيرهما ممن صدرت عنهم الإهانات والتهديدات والأذى."
+     },
+     "printedPages": [
+      192,
+      201
+     ],
+     "pdfPages": [
+      205,
+      214
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak memeragakan penganiayaan atau memberi skor untuk kekerasan; pertanyaan refleksi merupakan adaptasi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_08",
+   "chapter": 8,
+   "worldId": "world_04",
+   "title": {
+    "id": "Tipu daya dan ejekan pemuka Quraisy",
+    "ar": "مكائد وسخرية بعض زعماء قريش"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah",
+    "ar": "مكة"
+   },
+   "printedPages": [
+    202,
+    222
+   ],
+   "pdfPages": [
+    215,
+    235
+   ],
+   "cards": [
+    {
+     "id": "card_ch08_1",
+     "srcId": "ch08-h1",
+     "chapterId": "chapter_08",
+     "worldId": "world_04",
+     "title": {
+      "id": "Tipu daya dan ejekan pemuka Quraisy (1/2)",
+      "ar": "مكائد وسخرية بعض زعماء قريش (1/2)"
+     },
+     "text": {
+      "id": "Penulis menguraikan tekanan sejumlah pemuka Quraisy dan usaha Abu Thalib melindungi Nabi ﷺ, serta perubahan sikap pihak yang menentang dakwah.",
+      "ar": "يعرض المؤلف ضغوط بعض زعماء قريش ومحاولة أبي طالب حماية النبي ﷺ وتغيّر موقف المعارضين للدعوة."
+     },
+     "printedPages": [
+      202,
+      205
+     ],
+     "pdfPages": [
+      215,
+      218
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch08_2",
+     "srcId": "ch08-h2",
+     "chapterId": "chapter_08",
+     "worldId": "world_04",
+     "title": {
+      "id": "Tipu daya dan ejekan pemuka Quraisy (2/2)",
+      "ar": "مكائد وسخرية بعض زعماء قريش (2/2)"
+     },
+     "text": {
+      "id": "Bab ini mengulas ejekan sejumlah tokoh, antara lain Ash bin Wa'il, Nadhar bin Harits, Abu Jahal, Walid bin Mughirah dan Ubay bin Khalaf.",
+      "ar": "يتناول الفصل سخرية عدد من الأشخاص، منهم العاص بن وائل والنضر بن الحارث وأبو جهل والوليد بن المغيرة وأُبيّ بن خلف."
+     },
+     "printedPages": [
+      206,
+      222
+     ],
+     "pdfPages": [
+      219,
+      235
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak menciptakan dialog sejarah atau menyamakan semua Quraisy dengan pihak yang menentang.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_09",
+   "chapter": 9,
+   "worldId": "world_04",
+   "title": {
+    "id": "Islamnya para sahabat",
+    "ar": "إسلام الصحابة"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah dan lingkungan sekitar",
+    "ar": "مكة وما حولها"
+   },
+   "printedPages": [
+    223,
+    243
+   ],
+   "pdfPages": [
+    236,
+    256
+   ],
+   "cards": [
+    {
+     "id": "card_ch09_1",
+     "srcId": "ch09-h1",
+     "chapterId": "chapter_09",
+     "worldId": "world_04",
+     "title": {
+      "id": "Islamnya para sahabat (1/2)",
+      "ar": "إسلام الصحابة (1/2)"
+     },
+     "text": {
+      "id": "Kenali kisah Abu Bakar, Utsman, Zubair, Bilal, Abu Fakihah, keluarga Ammar, Amir bin Fuhairah dan Hamamah sebagaimana dipaparkan penulis.",
+      "ar": "تعرّف على قصص أبي بكر وعثمان والزبير وبلال وأبي فكيهة وأسرة عمار وعامر بن فهيرة وحمامة كما يعرضها المؤلف."
+     },
+     "printedPages": [
+      223,
+      230
+     ],
+     "pdfPages": [
+      236,
+      243
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch09_2",
+     "srcId": "ch09-h2",
+     "chapterId": "chapter_09",
+     "worldId": "world_04",
+     "title": {
+      "id": "Islamnya para sahabat (2/2)",
+      "ar": "إسلام الصحابة (2/2)"
+     },
+     "text": {
+      "id": "Bab ini juga mengulas Ummu Unais, Nahdiyah, Labibah, Zunairah, Khabbab, Abdullah bin Mas'ud, Sa'ad bin Abi Waqqash, Khalid bin Said, Abu Dzar, Hamzah dan tokoh lain.",
+      "ar": "يتناول الفصل أيضًا أم عُنيس والنهدية ولبيبة وزنيرة وخبّاب وعبد الله بن مسعود وسعد بن أبي وقاص وخالد بن سعيد وأبا ذر وحمزة وغيرهم."
+     },
+     "printedPages": [
+      231,
+      243
+     ],
+     "pdfPages": [
+      244,
+      256
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak menetapkan urutan masuk Islam dari urutan subbab; nama varian diperiksa terhadap scan.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_10",
+   "chapter": 10,
+   "worldId": "world_04",
+   "title": {
+    "id": "Upaya merintangi dakwah",
+    "ar": "محاولات عرقلة الدعوة"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah",
+    "ar": "مكة"
+   },
+   "printedPages": [
+    244,
+    262
+   ],
+   "pdfPages": [
+    257,
+    275
+   ],
+   "cards": [
+    {
+     "id": "card_ch10_1",
+     "srcId": "ch10-h1",
+     "chapterId": "chapter_10",
+     "worldId": "world_04",
+     "title": {
+      "id": "Upaya merintangi dakwah (1/2)",
+      "ar": "محاولات عرقلة الدعوة (1/2)"
+     },
+     "text": {
+      "id": "Buku membahas musyawarah beberapa pemuka Quraisy dan pertemuan-pertemuan Utbah bin Rabi'ah dengan Nabi ﷺ beserta laporannya.",
+      "ar": "يعرض الكتاب مشاورات بعض زعماء قريش ولقاءات عتبة بن ربيعة بالنبي ﷺ وما نقله عنها."
+     },
+     "printedPages": [
+      244,
+      253
+     ],
+     "pdfPages": [
+      257,
+      266
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch10_2",
+     "srcId": "ch10-h2",
+     "chapterId": "chapter_10",
+     "worldId": "world_04",
+     "title": {
+      "id": "Upaya merintangi dakwah (2/2)",
+      "ar": "محاولات عرقلة الدعوة (2/2)"
+     },
+     "text": {
+      "id": "Musyawarah berikutnya, pertemuan pemuka Quraisy, serta peringatan Allah menjadi pokok pembahasan selanjutnya dalam buku.",
+      "ar": "تتناول بقية الفصل مشاورات أخرى ولقاء زعماء قريش والتنبيه الإلهي كما يعرضه الكتاب."
+     },
+     "printedPages": [
+      254,
+      262
+     ],
+     "pdfPages": [
+      267,
+      275
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Urutan adalah urutan narasi sumber; tidak merekonstruksi percakapan asli.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_11",
+   "chapter": 11,
+   "worldId": "world_05",
+   "title": {
+    "id": "Hijrah pertama ke Habasyah",
+    "ar": "الهجرة الأولى إلى الحبشة"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah, Habasyah",
+    "ar": "مكة، الحبشة"
+   },
+   "printedPages": [
+    263,
+    280
+   ],
+   "pdfPages": [
+    276,
+    293
+   ],
+   "cards": [
+    {
+     "id": "card_ch11_1",
+     "srcId": "ch11-h1",
+     "chapterId": "chapter_11",
+     "worldId": "world_05",
+     "title": {
+      "id": "Hijrah pertama ke Habasyah (1/2)",
+      "ar": "الهجرة الأولى إلى الحبشة (1/2)"
+     },
+     "text": {
+      "id": "Buku menceritakan ujian yang dialami umat Islam dan keberangkatan rombongan ke Habasyah untuk mencari perlindungan, serta kepulangan sebagian rombongan ke Makkah.",
+      "ar": "يروي الكتاب ما واجهه المسلمون من ابتلاء، ورحيل جماعة إلى الحبشة طلبًا للأمان، وعودة بعضهم إلى مكة."
+     },
+     "printedPages": [
+      263,
+      267
+     ],
+     "pdfPages": [
+      276,
+      280
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch11_2",
+     "srcId": "ch11-h2",
+     "chapterId": "chapter_11",
+     "worldId": "world_05",
+     "title": {
+      "id": "Hijrah pertama ke Habasyah (2/2)",
+      "ar": "الهجرة الأولى إلى الحبشة (2/2)"
+     },
+     "text": {
+      "id": "Penulis menjelaskan kisah Umar bin Khaththab memeluk Islam, usulnya dan pawai kaum Muslimin menurut riwayat yang dibahas.",
+      "ar": "يشرح المؤلف قصة إسلام عمر بن الخطاب واقتراحه وخروج المسلمين جماعةً وفق الروايات التي يناقشها."
+     },
+     "printedPages": [
+      268,
+      280
+     ],
+     "pdfPages": [
+      281,
+      293
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Jumlah peserta dan rincian masuk Islam Umar memiliki perbedaan riwayat; peta bukan rute presisi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_12",
+   "chapter": 12,
+   "worldId": "world_05",
+   "title": {
+    "id": "Menilai riwayat yang dibantah",
+    "ar": "نقد الرواية التي يردّ عليها المؤلف"
+   },
+   "period": {
+    "id": "Arsip tematik terkait hijrah pertama",
+    "ar": "أرشيف موضوعي مرتبط بالهجرة الأولى"
+   },
+   "locations": {
+    "id": "Ruang arsip (fiksi)",
+    "ar": "غرفة الأرشيف (خيالية)"
+   },
+   "printedPages": [
+    281,
+    297
+   ],
+   "pdfPages": [
+    294,
+    310
+   ],
+   "cards": [
+    {
+     "id": "card_ch12_1",
+     "srcId": "ch12-h1",
+     "chapterId": "chapter_12",
+     "worldId": "world_05",
+     "title": {
+      "id": "Menilai riwayat yang dibantah (1/2)",
+      "ar": "نقد الرواية التي يردّ عليها المؤلف (1/2)"
+     },
+     "text": {
+      "id": "Bab ini meninjau kabar terkait kepulangan sebagian Muslim dari Habasyah dan membahas riwayat gharaniq yang ditolak penulis.",
+      "ar": "يراجع الفصل الخبر المرتبط بعودة بعض المسلمين من الحبشة، ويناقش رواية الغرانيق التي يرفضها المؤلف."
+     },
+     "printedPages": [
+      281,
+      288
+     ],
+     "pdfPages": [
+      294,
+      301
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch12_2",
+     "srcId": "ch12-h2",
+     "chapterId": "chapter_12",
+     "worldId": "world_05",
+     "title": {
+      "id": "Menilai riwayat yang dibantah (2/2)",
+      "ar": "نقد الرواية التي يردّ عليها المؤلف (2/2)"
+     },
+     "text": {
+      "id": "Penulis meninjau pendapat ulama, riwayat yang dianggap sahih, dan alasan kritik seperti perbedaan isi serta masalah sanad. Kesimpulannya adalah penolakan terhadap riwayat tersebut.",
+      "ar": "يستعرض المؤلف آراء العلماء والروايات التي يعدّها صحيحة وأسباب النقد، مثل اختلاف المتن ومشكلات الإسناد، وينتهي إلى رفض تلك الرواية."
+     },
+     "printedPages": [
+      289,
+      297
+     ],
+     "pdfPages": [
+      302,
+      310
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tampilkan penolakan sebagai kesimpulan penulis; bukan peristiwa yang benar-benar terjadi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_13",
+   "chapter": 13,
+   "worldId": "world_05",
+   "title": {
+    "id": "Permintaan para pemuka Quraisy",
+    "ar": "مطالب بعض زعماء قريش"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah",
+    "ar": "مكة"
+   },
+   "printedPages": [
+    298,
+    325
+   ],
+   "pdfPages": [
+    311,
+    338
+   ],
+   "cards": [
+    {
+     "id": "card_ch13_1",
+     "srcId": "ch13-h1",
+     "chapterId": "chapter_13",
+     "worldId": "world_05",
+     "title": {
+      "id": "Permintaan para pemuka Quraisy (1/2)",
+      "ar": "مطالب بعض زعماء قريش (1/2)"
+     },
+     "text": {
+      "id": "Penulis menghimpun berbagai usul, permintaan, dan pernyataan yang disampaikan sejumlah pemuka Quraisy kepada Nabi ﷺ dalam upaya menghadapi dakwah.",
+      "ar": "يجمع المؤلف مقترحات ومطالب وأقوال عدد من زعماء قريش التي وجّهوها إلى النبي ﷺ في سياق مواجهة الدعوة."
+     },
+     "printedPages": [
+      298,
+      323
+     ],
+     "pdfPages": [
+      311,
+      336
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch13_2",
+     "srcId": "ch13-h2",
+     "chapterId": "chapter_13",
+     "worldId": "world_05",
+     "title": {
+      "id": "Permintaan para pemuka Quraisy (2/2)",
+      "ar": "مطالب بعض زعماء قريش (2/2)"
+     },
+     "text": {
+      "id": "Bab ditutup dengan pembahasan peringatan Allah kepada Nabi ﷺ. Pemain diajak membedakan ucapan pihak yang mengajukan permintaan dari penjelasan penulis.",
+      "ar": "يختتم الفصل ببحث التنبيه الإلهي للنبي ﷺ. ويتعلّم اللاعب التمييز بين أقوال أصحاب المطالب وشرح المؤلف."
+     },
+     "printedPages": [
+      324,
+      325
+     ],
+     "pdfPages": [
+      337,
+      338
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Rincian tiap permintaan perlu diekstrak sebelum membuat kartu peristiwa; jangan mengarang jawaban Nabi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_14",
+   "chapter": 14,
+   "worldId": "world_05",
+   "title": {
+    "id": "Pemboikotan dan hijrah kedua",
+    "ar": "المقاطعة والهجرة الثانية إلى الحبشة"
+   },
+   "period": {
+    "id": "Masa dakwah Makkah",
+    "ar": "فترة الدعوة في مكة"
+   },
+   "locations": {
+    "id": "Makkah, Habasyah",
+    "ar": "مكة، الحبشة"
+   },
+   "printedPages": [
+    326,
+    354
+   ],
+   "pdfPages": [
+    339,
+    367
+   ],
+   "cards": [
+    {
+     "id": "card_ch14_1",
+     "srcId": "ch14-h1",
+     "chapterId": "chapter_14",
+     "worldId": "world_05",
+     "title": {
+      "id": "Pemboikotan dan hijrah kedua (1/3)",
+      "ar": "المقاطعة والهجرة الثانية إلى الحبشة (1/3)"
+     },
+     "text": {
+      "id": "Buku membahas keputusan pemboikotan terhadap keluarga Nabi ﷺ dan dukungan Abu Thalib. Dalam uraian penulis, tekanan tersebut berkaitan dengan hijrah kedua ke Habasyah.",
+      "ar": "يعرض الكتاب قرار المقاطعة ضد أسرة النبي ﷺ ومساندة أبي طالب. ويربط المؤلف هذه الضغوط بالهجرة الثانية إلى الحبشة."
+     },
+     "printedPages": [
+      326,
+      328
+     ],
+     "pdfPages": [
+      339,
+      341
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch14_2",
+     "srcId": "ch14-h2",
+     "chapterId": "chapter_14",
+     "worldId": "world_05",
+     "title": {
+      "id": "Pemboikotan dan hijrah kedua (2/3)",
+      "ar": "المقاطعة والهجرة الثانية إلى الحبشة (2/3)"
+     },
+     "text": {
+      "id": "Penulis menceritakan utusan Quraisy, pertemuan kaum Muslimin dengan Raja Habasyah, penjelasan Ja'far bin Abi Thalib, dan riwayat mengenai raja serta jumlah orang yang berhijrah.",
+      "ar": "يروي المؤلف خبر وفد قريش ولقاء المسلمين بملك الحبشة وشرح جعفر بن أبي طالب والروايات عن الملك وعدد المهاجرين."
+     },
+     "printedPages": [
+      329,
+      342
+     ],
+     "pdfPages": [
+      342,
+      355
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch14_3",
+     "srcId": "ch14-h3",
+     "chapterId": "chapter_14",
+     "worldId": "world_05",
+     "title": {
+      "id": "Pemboikotan dan hijrah kedua (3/3)",
+      "ar": "المقاطعة والهجرة الثانية إلى الحبشة (3/3)"
+     },
+     "text": {
+      "id": "Catatan berlanjut pada keadaan selama pemboikotan, rusaknya naskah, pencabutan boikot, peristiwa Abu Bakar, dan ulasan mengenai Rukanah serta Abu Jahal.",
+      "ar": "يتابع الكتاب أحوال فترة المقاطعة وتلف الصحيفة وإلغاء المقاطعة وأحداثًا تتعلق بأبي بكر، وتعليقات عن ركانة وأبي جهل."
+     },
+     "printedPages": [
+      343,
+      354
+     ],
+     "pdfPages": [
+      356,
+      367
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Jangan pastikan angka atau urutan yang berbeda menurut riwayat; tanpa simulasi kelaparan atau penindasan.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_15",
+   "chapter": 15,
+   "worldId": "world_05",
+   "title": {
+    "id": "Perjalanan ke Thaif dan sekitarnya",
+    "ar": "الرحلة إلى الطائف وما حولها"
+   },
+   "period": {
+    "id": "Masa dakwah sebelum hijrah Madinah",
+    "ar": "فترة الدعوة قبل الهجرة إلى المدينة"
+   },
+   "locations": {
+    "id": "Makkah, Thaif, Najran",
+    "ar": "مكة، الطائف، نجران"
+   },
+   "printedPages": [
+    355,
+    376
+   ],
+   "pdfPages": [
+    368,
+    389
+   ],
+   "cards": [
+    {
+     "id": "card_ch15_1",
+     "srcId": "ch15-h1",
+     "chapterId": "chapter_15",
+     "worldId": "world_05",
+     "title": {
+      "id": "Perjalanan ke Thaif dan sekitarnya (1/3)",
+      "ar": "الرحلة إلى الطائف وما حولها (1/3)"
+     },
+     "text": {
+      "id": "Buku menceritakan kedatangan utusan Nasrani Najran, wafatnya Khadijah dan Abu Thalib, pernikahan berikutnya serta perubahan sikap Abu Lahab.",
+      "ar": "يروي الكتاب قدوم وفد من نصارى نجران ووفاة خديجة وأبي طالب والزواج بعد ذلك وتغيّر موقف أبي لهب."
+     },
+     "printedPages": [
+      355,
+      359
+     ],
+     "pdfPages": [
+      368,
+      372
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch15_2",
+     "srcId": "ch15-h2",
+     "chapterId": "chapter_15",
+     "worldId": "world_05",
+     "title": {
+      "id": "Perjalanan ke Thaif dan sekitarnya (2/3)",
+      "ar": "الرحلة إلى الطائف وما حولها (2/3)"
+     },
+     "text": {
+      "id": "Penulis mengisahkan perjalanan ke Thaif, penolakan dan penganiayaan, doa, pertemuan dengan Addas, riwayat tentang jin dan perlindungan Muth'im bin Adi.",
+      "ar": "يسرد المؤلف الرحلة إلى الطائف والرفض والأذى والدعاء ولقاء عدّاس ورواية عن الجن وحماية المطعم بن عدي."
+     },
+     "printedPages": [
+      360,
+      367
+     ],
+     "pdfPages": [
+      373,
+      380
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch15_3",
+     "srcId": "ch15-h3",
+     "chapterId": "chapter_15",
+     "worldId": "world_05",
+     "title": {
+      "id": "Perjalanan ke Thaif dan sekitarnya (3/3)",
+      "ar": "الرحلة إلى الطائف وما حولها (3/3)"
+     },
+     "text": {
+      "id": "Bab juga membahas kedatangan Thufail ad-Dausi, masuk Islamnya, dan ulasan tentang riwayat wafatnya Abu Thalib serta Abdul Muthallib.",
+      "ar": "يتناول الفصل قدوم الطفيل الدوسي وإسلامه، وتعليقات على روايات وفاة أبي طالب وعبد المطلب."
+     },
+     "printedPages": [
+      369,
+      376
+     ],
+     "pdfPages": [
+      382,
+      389
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Perbedaan riwayat keagamaan dicatat; tanpa adegan kekerasan atau visualisasi jin.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_16",
+   "chapter": 16,
+   "worldId": "world_05",
+   "title": {
+    "id": "Isra dan Mikraj",
+    "ar": "الإسراء والمعراج"
+   },
+   "period": {
+    "id": "Sebelum hijrah; waktu diperselisihkan",
+    "ar": "قبل الهجرة؛ توقيته محل خلاف"
+   },
+   "locations": {
+    "id": "Makkah, Baitul Maqdis (narasi)",
+    "ar": "مكة، بيت المقدس (سرد)"
+   },
+   "printedPages": [
+    377,
+    394
+   ],
+   "pdfPages": [
+    390,
+    407
+   ],
+   "cards": [
+    {
+     "id": "card_ch16_1",
+     "srcId": "ch16-h1",
+     "chapterId": "chapter_16",
+     "worldId": "world_05",
+     "title": {
+      "id": "Isra dan Mikraj (1/2)",
+      "ar": "الإسراء والمعراج (1/2)"
+     },
+     "text": {
+      "id": "Buku menjelaskan makna Isra sebagai perjalanan malam dari Masjidil Haram ke Masjidil Aqsa, dan Mikraj sebagai perjalanan naik. Penulis juga membahas dalil, keadaan peristiwa dan perbedaan pendapat waktunya.",
+      "ar": "يشرح الكتاب الإسراء بأنه رحلة ليلية من المسجد الحرام إلى المسجد الأقصى، والمعراج بأنه عروج. ويناقش الأدلة وكيفية الحدث والخلاف في توقيته."
+     },
+     "printedPages": [
+      377,
+      387
+     ],
+     "pdfPages": [
+      390,
+      400
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch16_2",
+     "srcId": "ch16-h2",
+     "chapterId": "chapter_16",
+     "worldId": "world_05",
+     "title": {
+      "id": "Isra dan Mikraj (2/2)",
+      "ar": "الإسراء والمعراج (2/2)"
+     },
+     "text": {
+      "id": "Penulis memaparkan tanggapan sejumlah tokoh Quraisy, keyakinan Abu Bakar, intisari peristiwa, kaitannya dengan salat dan perbedaan beberapa jalur riwayat.",
+      "ar": "يعرض المؤلف ردود بعض زعماء قريش وتصديق أبي بكر وخلاصة الحدث وصلته بالصلاة واختلاف بعض طرق الرواية."
+     },
+     "printedPages": [
+      387,
+      394
+     ],
+     "pdfPages": [
+      400,
+      407
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak menentukan tanggal pasti atau membuat simulasi langit, Nabi, atau makhluk suci.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_17",
+   "chapter": 17,
+   "worldId": "world_06",
+   "title": {
+    "id": "Perkembangan dakwah menuju Madinah",
+    "ar": "انتشار الدعوة نحو المدينة"
+   },
+   "period": {
+    "id": "Menjelang hijrah",
+    "ar": "قبيل الهجرة"
+   },
+   "locations": {
+    "id": "Makkah, Aqabah, Yatsrib",
+    "ar": "مكة، العقبة، يثرب"
+   },
+   "printedPages": [
+    395,
+    418
+   ],
+   "pdfPages": [
+    408,
+    431
+   ],
+   "cards": [
+    {
+     "id": "card_ch17_1",
+     "srcId": "ch17-h1",
+     "chapterId": "chapter_17",
+     "worldId": "world_06",
+     "title": {
+      "id": "Perkembangan dakwah menuju Madinah (1/2)",
+      "ar": "انتشار الدعوة نحو المدينة (1/2)"
+     },
+     "text": {
+      "id": "Buku membahas dakwah kepada pendatang dari luar Makkah, rintangan Abu Lahab, Aus dan Khazraj, orang Madinah awal yang beriman dan Baiat Aqabah pertama, serta pengiriman mubalig.",
+      "ar": "يتناول الكتاب الدعوة للوافدين إلى مكة ومعارضة أبي لهب والأوس والخزرج وأوائل المؤمنين من المدينة وبيعة العقبة الأولى وإرسال المبلّغ."
+     },
+     "printedPages": [
+      395,
+      401
+     ],
+     "pdfPages": [
+      408,
+      414
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch17_2",
+     "srcId": "ch17-h2",
+     "chapterId": "chapter_17",
+     "worldId": "world_06",
+     "title": {
+      "id": "Perkembangan dakwah menuju Madinah (2/2)",
+      "ar": "انتشار الدعوة نحو المدينة (2/2)"
+     },
+     "text": {
+      "id": "Baiat Aqabah kedua, pemilihan pengawas, persiapan perpindahan Muslim ke Madinah, serta pembahasan surah dan kandungan ayat Makkiyah melengkapi bab.",
+      "ar": "تكمّل الفصل بيعة العقبة الثانية واختيار النقباء واستعداد المسلمين للانتقال إلى المدينة، وعرض السور المكية ومضامينها."
+     },
+     "printedPages": [
+      402,
+      418
+     ],
+     "pdfPages": [
+      415,
+      431
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Urutan surah dan rincian baiat mengikuti uraian penulis; tidak memerankan ikrar historis.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_18",
+   "chapter": 18,
+   "worldId": "world_06",
+   "title": {
+    "id": "Hijrah Nabi Muhammad ﷺ",
+    "ar": "هجرة النبي محمد ﷺ"
+   },
+   "period": {
+    "id": "Peralihan Makkah ke Madinah",
+    "ar": "الانتقال من مكة إلى المدينة"
+   },
+   "locations": {
+    "id": "Makkah, Gua Tsur, Madinah",
+    "ar": "مكة، غار ثور، المدينة"
+   },
+   "printedPages": [
+    419,
+    454
+   ],
+   "pdfPages": [
+    432,
+    467
+   ],
+   "cards": [
+    {
+     "id": "card_ch18_1",
+     "srcId": "ch18-h1",
+     "chapterId": "chapter_18",
+     "worldId": "world_06",
+     "title": {
+      "id": "Hijrah Nabi Muhammad ﷺ (1/3)",
+      "ar": "هجرة النبي محمد ﷺ (1/3)"
+     },
+     "text": {
+      "id": "Penulis menjelaskan makna hijrah, persiapan kaum Muslimin di Madinah, situasi di Makkah dan rapat pemuka Quraisy yang menentang dakwah.",
+      "ar": "يشرح المؤلف معنى الهجرة واستعداد المسلمين في المدينة والأوضاع في مكة واجتماع زعماء قريش المعارضين للدعوة."
+     },
+     "printedPages": [
+      419,
+      429
+     ],
+     "pdfPages": [
+      432,
+      442
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch18_2",
+     "srcId": "ch18-h2",
+     "chapterId": "chapter_18",
+     "worldId": "world_06",
+     "title": {
+      "id": "Hijrah Nabi Muhammad ﷺ (2/3)",
+      "ar": "هجرة النبي محمد ﷺ (2/3)"
+     },
+     "text": {
+      "id": "Buku menceritakan keberangkatan Nabi ﷺ, persinggahan di Gua Tsur bersama Abu Bakar, dukungan para sahabat, perjalanan menuju Madinah serta berbagai riwayat kejadian dalam perjalanan.",
+      "ar": "يروي الكتاب خروج النبي ﷺ ومكوثه في غار ثور مع أبي بكر ومساندة الصحابة والرحلة إلى المدينة وروايات أحداث الطريق."
+     },
+     "printedPages": [
+      430,
+      445
+     ],
+     "pdfPages": [
+      443,
+      458
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch18_3",
+     "srcId": "ch18-h3",
+     "chapterId": "chapter_18",
+     "worldId": "world_06",
+     "title": {
+      "id": "Hijrah Nabi Muhammad ﷺ (3/3)",
+      "ar": "هجرة النبي محمد ﷺ (3/3)"
+     },
+     "text": {
+      "id": "Penulis menguraikan hikmah hijrah, penerapan perintah hijrah menurut pandangannya, serta pentingnya keikhlasan.",
+      "ar": "يعرض المؤلف حِكَم الهجرة وتطبيق الأمر بها وفق رؤيته وأهمية الإخلاص."
+     },
+     "printedPages": [
+      446,
+      454
+     ],
+     "pdfPages": [
+      459,
+      467
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Peta hanya urutan lokasi, bukan rekonstruksi rute; rincian pengejaran tidak dibuat mekanik.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_19",
+   "chapter": 19,
+   "worldId": "world_06",
+   "title": {
+    "id": "Kedatangan di Madinah",
+    "ar": "الوصول إلى المدينة"
+   },
+   "period": {
+    "id": "Awal kehidupan di Madinah",
+    "ar": "بداية الحياة في المدينة"
+   },
+   "locations": {
+    "id": "Quba, Madinah",
+    "ar": "قباء، المدينة"
+   },
+   "printedPages": [
+    455,
+    486
+   ],
+   "pdfPages": [
+    468,
+    499
+   ],
+   "cards": [
+    {
+     "id": "card_ch19_1",
+     "srcId": "ch19-h1",
+     "chapterId": "chapter_19",
+     "worldId": "world_06",
+     "title": {
+      "id": "Kedatangan di Madinah (1/3)",
+      "ar": "الوصول إلى المدينة (1/3)"
+     },
+     "text": {
+      "id": "Buku menceritakan wahyu terkait hijrah, kedatangan di Quba, salat Jumat, sambutan Anshar di Madinah, tempat tinggal di rumah Abu Ayyub dan pendirian masjid.",
+      "ar": "يروي الكتاب ما نزل من الوحي المتعلق بالهجرة والوصول إلى قباء وصلاة الجمعة واستقبال الأنصار في المدينة والإقامة عند أبي أيوب وبناء المسجد."
+     },
+     "printedPages": [
+      455,
+      467
+     ],
+     "pdfPages": [
+      468,
+      480
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch19_2",
+     "srcId": "ch19-h2",
+     "chapterId": "chapter_19",
+     "worldId": "world_06",
+     "title": {
+      "id": "Kedatangan di Madinah (2/3)",
+      "ar": "الوصول إلى المدينة (2/3)"
+     },
+     "text": {
+      "id": "Perubahan lingkungan, persaudaraan Muslim, riwayat awal azan dan ikamah, serta perkembangan komunitas menjadi bahasan berikutnya.",
+      "ar": "يتناول الكتاب بعد ذلك تغيّر البيئة والمؤاخاة بين المسلمين وروايات بداية الأذان والإقامة ونموّ المجتمع."
+     },
+     "printedPages": [
+      467,
+      474
+     ],
+     "pdfPages": [
+      480,
+      487
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch19_3",
+     "srcId": "ch19-h3",
+     "chapterId": "chapter_19",
+     "worldId": "world_06",
+     "title": {
+      "id": "Kedatangan di Madinah (3/3)",
+      "ar": "الوصول إلى المدينة (3/3)"
+     },
+     "text": {
+      "id": "Buku memuat perjanjian perdamaian dengan kelompok Yahudi di Madinah, termasuk kebebasan menjalankan agama dan tanggung jawab bersama, serta ketegangan yang dibahas penulis.",
+      "ar": "يعرض الكتاب اتفاق السلام مع جماعات يهودية في المدينة، بما فيه حرية ممارسة الدين والمسؤوليات المشتركة، والتوترات التي يناقشها المؤلف."
+     },
+     "printedPages": [
+      475,
+      486
+     ],
+     "pdfPages": [
+      488,
+      499
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Fokus perjanjian dan konteks tokoh tertentu; hindari stereotip agama. Visual arsitektur merupakan interpretasi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_20",
+   "chapter": 20,
+   "worldId": "world_07",
+   "title": {
+    "id": "Perdebatan keagamaan di Madinah",
+    "ar": "النقاشات الدينية في المدينة"
+   },
+   "period": {
+    "id": "Masa Madinah; arsip tematik",
+    "ar": "فترة المدينة؛ أرشيف موضوعي"
+   },
+   "locations": {
+    "id": "Madinah",
+    "ar": "المدينة"
+   },
+   "printedPages": [
+    487,
+    507
+   ],
+   "pdfPages": [
+    500,
+    520
+   ],
+   "cards": [
+    {
+     "id": "card_ch20_1",
+     "srcId": "ch20-h1",
+     "chapterId": "chapter_20",
+     "worldId": "world_07",
+     "title": {
+      "id": "Perdebatan keagamaan di Madinah (1/2)",
+      "ar": "النقاشات الدينية في المدينة (1/2)"
+     },
+     "text": {
+      "id": "Bab ini menghimpun riwayat pertanyaan dan ejekan sejumlah pendeta atau tokoh Yahudi kepada Nabi ﷺ, seperti Rafi' bin Huraimilah, Wahab bin Zaid dan tokoh lain yang disebut penulis.",
+      "ar": "يجمع الفصل روايات أسئلة وسخرية صدرت عن عدد من رجال الدين أو الشخصيات اليهودية تجاه النبي ﷺ، مثل رافع بن حريملة ووهب بن زيد وغيرهما ممن ذكرهم المؤلف."
+     },
+     "printedPages": [
+      487,
+      497
+     ],
+     "pdfPages": [
+      500,
+      510
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch20_2",
+     "srcId": "ch20-h2",
+     "chapterId": "chapter_20",
+     "worldId": "world_07",
+     "title": {
+      "id": "Perdebatan keagamaan di Madinah (2/2)",
+      "ar": "النقاشات الدينية في المدينة (2/2)"
+     },
+     "text": {
+      "id": "Penulis melanjutkan pembahasan tokoh dan perdebatan mengenai ketuhanan. Judul bab menyebut Abdullah bin Salam; kisah masuk Islamnya dijelaskan lebih lanjut pada Bab 21.",
+      "ar": "يواصل المؤلف عرض الشخصيات والنقاشات حول الألوهية. ويذكر عنوان الفصل عبد الله بن سلام، وتُعرض قصة إسلامه بتفصيل أكبر في الفصل الحادي والعشرين."
+     },
+     "printedPages": [
+      498,
+      507
+     ],
+     "pdfPages": [
+      511,
+      520
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Pertanyaan refleksi adalah adaptasi; jangan jadikan identitas agama sebagai kategori musuh atau target.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_21",
+   "chapter": 21,
+   "worldId": "world_07",
+   "title": {
+    "id": "Persatuan Madinah dan utusan Najran",
+    "ar": "وحدة المدينة ووفد نجران"
+   },
+   "period": {
+    "id": "Arsip tematik masa Madinah",
+    "ar": "أرشيف موضوعي لفترة المدينة"
+   },
+   "locations": {
+    "id": "Madinah, Najran",
+    "ar": "المدينة، نجران"
+   },
+   "printedPages": [
+    508,
+    536
+   ],
+   "pdfPages": [
+    521,
+    549
+   ],
+   "cards": [
+    {
+     "id": "card_ch21_1",
+     "srcId": "ch21-h1",
+     "chapterId": "chapter_21",
+     "worldId": "world_07",
+     "title": {
+      "id": "Persatuan Madinah dan utusan Najran (1/3)",
+      "ar": "وحدة المدينة ووفد نجران (1/3)"
+     },
+     "text": {
+      "id": "Buku membahas hubungan Aus dan Khazraj, upaya tokoh-tokoh tertentu memecah persatuan, berbagai peristiwa yang ditafsirkan penulis sebagai ujian, serta wahyu yang dikaitkan dengannya.",
+      "ar": "يناقش الكتاب علاقة الأوس والخزرج ومحاولات أشخاص معيّنين تفريقهما وأحداثًا يفسّرها المؤلف على أنها ابتلاء، وما يربطه بها من الوحي."
+     },
+     "printedPages": [
+      508,
+      521
+     ],
+     "pdfPages": [
+      521,
+      534
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch21_2",
+     "srcId": "ch21-h2",
+     "chapterId": "chapter_21",
+     "worldId": "world_07",
+     "title": {
+      "id": "Persatuan Madinah dan utusan Najran (2/3)",
+      "ar": "وحدة المدينة ووفد نجران (2/3)"
+     },
+     "text": {
+      "id": "Penulis menguraikan kunjungan utusan Nasrani Najran, perdebatan, ajakan mubahalah dan penolakan utusan terhadap ajakan tersebut.",
+      "ar": "يعرض المؤلف زيارة وفد نصارى نجران والنقاش والدعوة إلى المباهلة وامتناع الوفد عنها."
+     },
+     "printedPages": [
+      522,
+      529
+     ],
+     "pdfPages": [
+      535,
+      542
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch21_3",
+     "srcId": "ch21-h3",
+     "chapterId": "chapter_21",
+     "worldId": "world_07",
+     "title": {
+      "id": "Persatuan Madinah dan utusan Najran (3/3)",
+      "ar": "وحدة المدينة ووفد نجران (3/3)"
+     },
+     "text": {
+      "id": "Kisah masuk Islamnya Abdullah bin Salam disusul penjelasan dan refleksi penulis tentang penerimaan serta penolakan terhadap kebenaran.",
+      "ar": "تأتي قصة إسلام عبد الله بن سلام، ثم شرح المؤلف وتأمّلاته في قبول الحق ورفضه."
+     },
+     "printedPages": [
+      530,
+      536
+     ],
+     "pdfPages": [
+      543,
+      549
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Bab tematik bukan bukti semua peristiwa terjadi berturutan. Sajikan peristiwa spesifik dan atribusi, tanpa generalisasi agama.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_22",
+   "chapter": 22,
+   "worldId": "world_07",
+   "title": {
+    "id": "Pembahasan jihad",
+    "ar": "بحث الجهاد"
+   },
+   "period": {
+    "id": "Arsip tematik masa Madinah",
+    "ar": "أرشيف موضوعي لفترة المدينة"
+   },
+   "locations": {
+    "id": "Ruang pengetahuan Madinah (fiksi)",
+    "ar": "غرفة المعرفة في المدينة (خيالية)"
+   },
+   "printedPages": [
+    537,
+    561
+   ],
+   "pdfPages": [
+    550,
+    574
+   ],
+   "cards": [
+    {
+     "id": "card_ch22_1",
+     "srcId": "ch22-h1",
+     "chapterId": "chapter_22",
+     "worldId": "world_07",
+     "title": {
+      "id": "Pembahasan jihad (1/3)",
+      "ar": "بحث الجهاد (1/3)"
+     },
+     "text": {
+      "id": "Bab ini menjelaskan pengertian jihad menurut bahasa dan syariat sebagaimana dirumuskan penulis, termasuk pembahasan melawan hawa nafsu, godaan, penganiayaan dan konflik.",
+      "ar": "يشرح الفصل معنى الجهاد لغةً وشرعًا وفق صياغة المؤلف، بما في ذلك مجاهدة النفس والوسوسة ومواجهة الظلم والنزاع."
+     },
+     "printedPages": [
+      537,
+      546
+     ],
+     "pdfPages": [
+      550,
+      559
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch22_2",
+     "srcId": "ch22-h2",
+     "chapterId": "chapter_22",
+     "worldId": "world_07",
+     "title": {
+      "id": "Pembahasan jihad (2/3)",
+      "ar": "بحث الجهاد (2/3)"
+     },
+     "text": {
+      "id": "Penulis membahas pandangannya tentang penyebaran Islam, tujuan jihad, pertahanan masyarakat, jenis peperangan serta uraian kewajiban dalam pandangan keagamaannya.",
+      "ar": "يناقش المؤلف رأيه في انتشار الإسلام ومقاصد الجهاد والدفاع عن المجتمع وأنواع الحروب والواجبات وفق رؤيته الدينية."
+     },
+     "printedPages": [
+      547,
+      558
+     ],
+     "pdfPages": [
+      560,
+      571
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch22_3",
+     "srcId": "ch22-h3",
+     "chapterId": "chapter_22",
+     "worldId": "world_07",
+     "title": {
+      "id": "Pembahasan jihad (3/3)",
+      "ar": "بحث الجهاد (3/3)"
+     },
+     "text": {
+      "id": "Penutup mencatat wafatnya beberapa tokoh serta kelahiran Abdullah bin Zubair.",
+      "ar": "تسجّل خاتمة الفصل وفاة عدد من الشخصيات وولادة عبد الله بن الزبير."
+     },
+     "printedPages": [
+      559,
+      561
+     ],
+     "pdfPages": [
+      572,
+      574
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Tidak ada misi serangan, instruksi taktik, glorifikasi perang atau ajakan memusuhi kelompok modern; pandangan fikih diberi atribusi.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  },
+  {
+   "id": "chapter_23",
+   "chapter": 23,
+   "worldId": "world_07",
+   "title": {
+    "id": "Peristiwa penting masa awal Madinah",
+    "ar": "أحداث مهمة في بداية العهد المدني"
+   },
+   "period": {
+    "id": "Masa awal Madinah",
+    "ar": "بداية العهد المدني"
+   },
+   "locations": {
+    "id": "Madinah, Makkah, Baitul Maqdis",
+    "ar": "المدينة، مكة، بيت المقدس"
+   },
+   "printedPages": [
+    562,
+    586
+   ],
+   "pdfPages": [
+    575,
+    599
+   ],
+   "cards": [
+    {
+     "id": "card_ch23_1",
+     "srcId": "ch23-h1",
+     "chapterId": "chapter_23",
+     "worldId": "world_07",
+     "title": {
+      "id": "Peristiwa penting masa awal Madinah (1/3)",
+      "ar": "أحداث مهمة في بداية العهد المدني (1/3)"
+     },
+     "text": {
+      "id": "Buku mencatat beberapa ekspedisi dan peristiwa konflik awal, termasuk Waddan, Buwath, Usyairah dan Badar pertama sebagaimana dinamai penulis. Materi ini dibaca sebagai catatan sejarah, bukan simulasi perang.",
+      "ar": "يسجّل الكتاب عددًا من السرايا وأحداث النزاع المبكرة، ومنها ودّان وبواط والعشيرة وبدر الأولى كما يسميها المؤلف. وتُقرأ بوصفها سجلًا تاريخيًّا لا محاكاة للحرب."
+     },
+     "printedPages": [
+      562,
+      568
+     ],
+     "pdfPages": [
+      575,
+      581
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch23_2",
+     "srcId": "ch23-h2",
+     "chapterId": "chapter_23",
+     "worldId": "world_07",
+     "title": {
+      "id": "Peristiwa penting masa awal Madinah (2/3)",
+      "ar": "أحداث مهمة في بداية العهد المدني (2/3)"
+     },
+     "text": {
+      "id": "Pembahasan beralih ke perubahan arah kiblat, perintah puasa Ramadan, zakat fitrah, zakat mal dan permulaan salat hari raya.",
+      "ar": "ينتقل العرض إلى تحويل القبلة وفرض صيام رمضان وزكاة الفطر وزكاة المال وبداية صلاة العيد."
+     },
+     "printedPages": [
+      569,
+      576
+     ],
+     "pdfPages": [
+      582,
+      589
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    },
+    {
+     "id": "card_ch23_3",
+     "srcId": "ch23-h3",
+     "chapterId": "chapter_23",
+     "worldId": "world_07",
+     "title": {
+      "id": "Peristiwa penting masa awal Madinah (3/3)",
+      "ar": "أحداث مهمة في بداية العهد المدني (3/3)"
+     },
+     "text": {
+      "id": "Penulis membahas ketegangan yang menyertai perubahan kiblat dan berbagai peringatan keagamaan. Pemain menutup jurnal perjalanan dengan merangkum perubahan kehidupan masyarakat.",
+      "ar": "يناقش المؤلف التوترات المصاحبة لتحويل القبلة والتنبيهات الدينية المختلفة. ويختتم اللاعب سجل رحلته بتلخيص التحوّلات في حياة المجتمع."
+     },
+     "printedPages": [
+      577,
+      586
+     ],
+     "pdfPages": [
+      590,
+      599
+     ],
+     "type": "source_paraphrase",
+     "validation": "paraphrase_unverified"
+    }
+   ],
+   "editorialNote": "Jangan menyamakan Badar pertama dengan peristiwa Badar besar; bagian konflik tanpa aksi kekerasan. Ibadah bukan objek permainan olok-olok.",
+   "reviewStatus": "draft_needs_subchapter_and_arabic_review"
+  }
+ ]
+}

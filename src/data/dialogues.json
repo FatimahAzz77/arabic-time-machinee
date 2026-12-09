@@ -1,0 +1,233 @@
+[
+ {
+  "id": "dlg_npc_01_greeting",
+  "npcId": "npc_01",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pedagang di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا تَاجِرٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_02_greeting",
+  "npcId": "npc_02",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penduduk Kota di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا سَاكِنَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_03_greeting",
+  "npcId": "npc_03",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Musafir di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا مُسَافِرٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_04_greeting",
+  "npcId": "npc_04",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pengrajin di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حِرَفِيَّةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_05_greeting",
+  "npcId": "npc_05",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penjaga Tempat di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_06_greeting",
+  "npcId": "npc_06",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Guru di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا مُعَلِّمَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_07_greeting",
+  "npcId": "npc_07",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Anak Kecil di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا وَلَدٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_08_greeting",
+  "npcId": "npc_08",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Petani di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا فَلَّاحَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_09_greeting",
+  "npcId": "npc_09",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penggembala di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا رَاعٍ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_10_greeting",
+  "npcId": "npc_10",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pelaut di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَحَّارَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_11_greeting",
+  "npcId": "npc_11",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penjaga Sumur di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسُ البِئْرِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_12_greeting",
+  "npcId": "npc_12",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penjual Makanan di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَائِعَةُ الطَّعَامِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_13_greeting",
+  "npcId": "npc_13",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pembawa Pesan di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَامِلُ الرِّسَالَةِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_14_greeting",
+  "npcId": "npc_14",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pemandu Jalur di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا دَلِيلَةُ الطَّرِيقِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_15_greeting",
+  "npcId": "npc_15",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penjaga Arsip di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا أَمِينُ الأَرْشِيفِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_16_greeting",
+  "npcId": "npc_16",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penulis Catatan Sejarah di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا كَاتِبَةُ السِّجِلَّاتِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_17_greeting",
+  "npcId": "npc_17",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penduduk Kota di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا سَاكِنٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_18_greeting",
+  "npcId": "npc_18",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Petani Kurma di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا فَلَّاحَةُ النَّخِيلِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_19_greeting",
+  "npcId": "npc_19",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Pelaut di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَحَّارٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_20_greeting",
+  "npcId": "npc_20",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penggembala di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا رَاعِيَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ },
+ {
+  "id": "dlg_npc_21_greeting",
+  "npcId": "npc_21",
+  "lines": [
+   {
+    "id": "Halo, Penjelajah Waktu! Aku Penjaga Sumur di sini. Senang bertemu denganmu!",
+    "ar": "مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسَةُ البِئْرِ. تَشَرَّفْتُ بِلِقَائِكَ!"
+   }
+  ],
+  "type": "fictional_educational"
+ }
+]

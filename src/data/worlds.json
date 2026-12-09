@@ -1,0 +1,291 @@
+[
+ {
+  "id": "world_01",
+  "order": 1,
+  "name": {
+   "id": "Arab sebelum Islam",
+   "ar": "العرب قبل الإسلام",
+   "en": "Arabia Before Islam"
+  },
+  "chapters": [
+   "chapter_01"
+  ],
+  "areas": [
+   "area_w01_market",
+   "area_w01_settlement",
+   "area_w01_camp",
+   "area_w01_trade",
+   "area_w01_craft"
+  ],
+  "startArea": "area_w01_market",
+  "mapMarker": {
+   "x": 7.2,
+   "y": 64.5
+  },
+  "finalChallenge": {
+   "id": "final_world_01",
+   "description": {
+    "id": "Pasangkan wilayah, mata pencarian, dan catatan sejarah.",
+    "ar": "طابق المناطق وسبل العيش والملاحظات التاريخية."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_02",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_01",
+  "mapAsset": "map_w01_overview",
+  "music": "world-theme-1",
+  "ambience": "marketplace-ambience"
+ },
+ {
+  "id": "world_02",
+  "order": 2,
+  "name": {
+   "id": "Kehidupan awal",
+   "ar": "الحياة المبكرة",
+   "en": "The Early Life"
+  },
+  "chapters": [
+   "chapter_02",
+   "chapter_03"
+  ],
+  "areas": [
+   "area_w02_makkah",
+   "area_w02_bani_saad",
+   "area_w02_grazing",
+   "area_w02_trade_sham",
+   "area_w02_kaaba"
+  ],
+  "startArea": "area_w02_makkah",
+  "mapMarker": {
+   "x": 21.2,
+   "y": 39.7
+  },
+  "finalChallenge": {
+   "id": "final_world_02",
+   "description": {
+    "id": "Susun urutan fase kehidupan awal, lalu jelaskan nilai amanah.",
+    "ar": "رتّب مراحل الحياة المبكرة ثم اشرح قيمة الأمانة."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_03",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_02",
+  "mapAsset": "map_w02_overview",
+  "music": "world-theme-2",
+  "ambience": "birds-ambience"
+ },
+ {
+  "id": "world_03",
+  "order": 3,
+  "name": {
+   "id": "Awal wahyu",
+   "ar": "بداية الوحي",
+   "en": "The First Revelation"
+  },
+  "chapters": [
+   "chapter_04",
+   "chapter_05"
+  ],
+  "areas": [
+   "area_w03_mountain",
+   "area_w03_path",
+   "area_w03_archive"
+  ],
+  "startArea": "area_w03_mountain",
+  "mapMarker": {
+   "x": 39.8,
+   "y": 24.2
+  },
+  "finalChallenge": {
+   "id": "final_world_03",
+   "description": {
+    "id": "Bedakan penafsiran sumber dari narasi awal wahyu.",
+    "ar": "ميّز تفسير المصادر عن سرد بداية الوحي."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_04",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_03",
+  "mapAsset": null,
+  "music": "world-theme-3",
+  "ambience": "desert-wind"
+ },
+ {
+  "id": "world_04",
+  "order": 4,
+  "name": {
+   "id": "Perjuangan di Makkah",
+   "ar": "الدعوة في مكة",
+   "en": "The Struggle in Makkah"
+  },
+  "chapters": [
+   "chapter_06",
+   "chapter_07",
+   "chapter_08",
+   "chapter_09",
+   "chapter_10"
+  ],
+  "areas": [
+   "area_w04_streets",
+   "area_w04_settlement",
+   "area_w04_courtyard",
+   "area_w04_market"
+  ],
+  "startArea": "area_w04_streets",
+  "mapMarker": {
+   "x": 68.2,
+   "y": 31.2
+  },
+  "finalChallenge": {
+   "id": "final_world_04",
+   "description": {
+    "id": "Hubungkan fase dakwah, tokoh, dan rintangan dengan kartu sumber.",
+    "ar": "اربط مراحل الدعوة والشخصيات والعقبات ببطاقات المصادر."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_05",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_04",
+  "mapAsset": null,
+  "music": "world-theme-4",
+  "ambience": "marketplace-ambience"
+ },
+ {
+  "id": "world_05",
+  "order": 5,
+  "name": {
+   "id": "Perjalanan iman",
+   "ar": "رحلة الإيمان",
+   "en": "The Journey of Faith"
+  },
+  "chapters": [
+   "chapter_11",
+   "chapter_12",
+   "chapter_13",
+   "chapter_14",
+   "chapter_15",
+   "chapter_16"
+  ],
+  "areas": [
+   "area_w05_desert",
+   "area_w05_coast",
+   "area_w05_habasyah",
+   "area_w05_boycott",
+   "area_w05_thaif",
+   "area_w05_isra"
+  ],
+  "startArea": "area_w05_desert",
+  "mapMarker": {
+   "x": 78.9,
+   "y": 56.8
+  },
+  "finalChallenge": {
+   "id": "final_world_05",
+   "description": {
+    "id": "Bedakan dua hijrah Habasyah, perjalanan Thaif, dan makna Isra Mikraj.",
+    "ar": "ميّز هجرتي الحبشة ورحلة الطائف ومعنى الإسراء والمعراج."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_06",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_05",
+  "mapAsset": "map_w05_overview",
+  "music": "world-theme-5",
+  "ambience": "ocean-waves"
+ },
+ {
+  "id": "world_06",
+  "order": 6,
+  "name": {
+   "id": "Awal kehidupan Madinah",
+   "ar": "بداية الحياة في المدينة",
+   "en": "The Birth of Madinah"
+  },
+  "chapters": [
+   "chapter_17",
+   "chapter_18",
+   "chapter_19"
+  ],
+  "areas": [
+   "area_w06_hijrah",
+   "area_w06_thawr",
+   "area_w06_quba",
+   "area_w06_yatsrib",
+   "area_w06_dates",
+   "area_w06_well"
+  ],
+  "startArea": "area_w06_hijrah",
+  "mapMarker": {
+   "x": 57.8,
+   "y": 65.9
+  },
+  "finalChallenge": {
+   "id": "final_world_06",
+   "description": {
+    "id": "Susun urutan Aqabah, hijrah, Quba, dan kehidupan Madinah.",
+    "ar": "رتّب أحداث العقبة والهجرة وقباء والحياة في المدينة."
+   }
+  },
+  "portal": {
+   "nextWorld": "world_07",
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_06",
+  "mapAsset": "map_w06_overview",
+  "music": "world-theme-6",
+  "ambience": "birds-ambience"
+ },
+ {
+  "id": "world_07",
+  "order": 7,
+  "name": {
+   "id": "Masyarakat Islam awal",
+   "ar": "المجتمع الإسلامي المبكر",
+   "en": "The Early Islamic Community"
+  },
+  "chapters": [
+   "chapter_20",
+   "chapter_21",
+   "chapter_22",
+   "chapter_23"
+  ],
+  "areas": [
+   "area_w07_market",
+   "area_w07_mosque",
+   "area_w07_center",
+   "area_w07_settlement",
+   "area_w07_learning",
+   "area_w07_archive"
+  ],
+  "startArea": "area_w07_market",
+  "mapMarker": {
+   "x": 30.6,
+   "y": 76.9
+  },
+  "finalChallenge": {
+   "id": "final_world_07",
+   "description": {
+    "id": "Cocokkan konsep persatuan, pengendalian diri, dan ibadah dengan sumber.",
+    "ar": "طابق مفاهيم الوحدة وضبط النفس والعبادات مع المصادر."
+   }
+  },
+  "portal": {
+   "nextWorld": null,
+   "rewardXp": 100
+  },
+  "stampAsset": "stamp_world_07",
+  "mapAsset": null,
+  "music": "world-theme-7",
+  "ambience": "birds-ambience"
+ }
+]

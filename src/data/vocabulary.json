@@ -1,0 +1,882 @@
+[
+ {
+  "id": "vocab_obj_dates_wheat_dates",
+  "source": "object",
+  "word": {
+   "id": "kurma",
+   "ar": "تَمْرٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_pottery_pottery",
+  "source": "object",
+  "word": {
+   "id": "kendi",
+   "ar": "جَرَّةٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_water_bag_waterbag",
+  "source": "object",
+  "word": {
+   "id": "kantong air",
+   "ar": "قِرْبَةٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_camel_camel",
+  "source": "object",
+  "word": {
+   "id": "unta",
+   "ar": "جَمَلٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_craft_tools_tools",
+  "source": "object",
+  "word": {
+   "id": "palu",
+   "ar": "مِطْرَقَةٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_lantern_lantern",
+  "source": "object",
+  "word": {
+   "id": "lentera",
+   "ar": "فَانُوسٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_sheep_sheep",
+  "source": "object",
+  "word": {
+   "id": "domba",
+   "ar": "خَرُوفٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_staff_staff",
+  "source": "object",
+  "word": {
+   "id": "tongkat",
+   "ar": "عَصًا"
+  },
+  "worldId": "world_02",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_travel_bag_bag",
+  "source": "object",
+  "word": {
+   "id": "tas",
+   "ar": "حَقِيبَةٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_cloth_carpet_carpet",
+  "source": "object",
+  "word": {
+   "id": "karpet",
+   "ar": "سَجَّادَةٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_scroll_paper",
+  "source": "object",
+  "word": {
+   "id": "kertas",
+   "ar": "وَرَقَةٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_basket_basket",
+  "source": "object",
+  "word": {
+   "id": "keranjang",
+   "ar": "سَلَّةٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_wooden_boat_boat",
+  "source": "object",
+  "word": {
+   "id": "kapal",
+   "ar": "سَفِينَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_food_supplies_food",
+  "source": "object",
+  "word": {
+   "id": "bekal",
+   "ar": "زَادٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_travel_map_map",
+  "source": "object",
+  "word": {
+   "id": "peta",
+   "ar": "خَرِيطَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_well_well",
+  "source": "object",
+  "word": {
+   "id": "sumur",
+   "ar": "بِئْرٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_trade_scale_scale",
+  "source": "object",
+  "word": {
+   "id": "timbangan",
+   "ar": "مِيزَانٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_vocab_card_vocabcard",
+  "source": "object",
+  "word": {
+   "id": "buku",
+   "ar": "كِتَابٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_obj_scroll_scroll",
+  "source": "object",
+  "word": {
+   "id": "kertas",
+   "ar": "وَرَقَةٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": null
+ },
+ {
+  "id": "vocab_ch01_gurun",
+  "source": "chapter",
+  "word": {
+   "id": "gurun",
+   "ar": "صَحْرَاءٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": "chapter_01"
+ },
+ {
+  "id": "vocab_ch01_pasar",
+  "source": "chapter",
+  "word": {
+   "id": "pasar",
+   "ar": "سُوقٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": "chapter_01"
+ },
+ {
+  "id": "vocab_ch01_perdagangan",
+  "source": "chapter",
+  "word": {
+   "id": "perdagangan",
+   "ar": "تِجَارَةٌ"
+  },
+  "worldId": "world_01",
+  "chapterId": "chapter_01"
+ },
+ {
+  "id": "vocab_ch02_keluarga",
+  "source": "chapter",
+  "word": {
+   "id": "keluarga",
+   "ar": "أُسْرَةٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_02"
+ },
+ {
+  "id": "vocab_ch02_anak",
+  "source": "chapter",
+  "word": {
+   "id": "anak",
+   "ar": "طِفْلٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_02"
+ },
+ {
+  "id": "vocab_ch02_perjalanan",
+  "source": "chapter",
+  "word": {
+   "id": "perjalanan",
+   "ar": "سَفَرٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_02"
+ },
+ {
+  "id": "vocab_ch03_amanah",
+  "source": "chapter",
+  "word": {
+   "id": "amanah",
+   "ar": "أَمَانَةٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_03"
+ },
+ {
+  "id": "vocab_ch03_batu",
+  "source": "chapter",
+  "word": {
+   "id": "batu",
+   "ar": "حَجَرٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_03"
+ },
+ {
+  "id": "vocab_ch03_tulisan",
+  "source": "chapter",
+  "word": {
+   "id": "tulisan",
+   "ar": "كِتَابَةٌ"
+  },
+  "worldId": "world_02",
+  "chapterId": "chapter_03"
+ },
+ {
+  "id": "vocab_ch04_buku",
+  "source": "chapter",
+  "word": {
+   "id": "buku",
+   "ar": "كِتَابٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_04"
+ },
+ {
+  "id": "vocab_ch04_sumber",
+  "source": "chapter",
+  "word": {
+   "id": "sumber",
+   "ar": "مَصْدَرٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_04"
+ },
+ {
+  "id": "vocab_ch04_penafsiran",
+  "source": "chapter",
+  "word": {
+   "id": "penafsiran",
+   "ar": "تَفْسِيرٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_04"
+ },
+ {
+  "id": "vocab_ch05_wahyu",
+  "source": "chapter",
+  "word": {
+   "id": "wahyu",
+   "ar": "وَحْيٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_05"
+ },
+ {
+  "id": "vocab_ch05_gua",
+  "source": "chapter",
+  "word": {
+   "id": "gua",
+   "ar": "غَارٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_05"
+ },
+ {
+  "id": "vocab_ch05_ilmu",
+  "source": "chapter",
+  "word": {
+   "id": "ilmu",
+   "ar": "عِلْمٌ"
+  },
+  "worldId": "world_03",
+  "chapterId": "chapter_05"
+ },
+ {
+  "id": "vocab_ch06_dakwah",
+  "source": "chapter",
+  "word": {
+   "id": "dakwah",
+   "ar": "دَعْوَةٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_06"
+ },
+ {
+  "id": "vocab_ch06_kerabat",
+  "source": "chapter",
+  "word": {
+   "id": "kerabat",
+   "ar": "قَرِيبٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_06"
+ },
+ {
+  "id": "vocab_ch06_pertama",
+  "source": "chapter",
+  "word": {
+   "id": "pertama",
+   "ar": "أَوَّلٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_06"
+ },
+ {
+  "id": "vocab_ch07_sabar",
+  "source": "chapter",
+  "word": {
+   "id": "sabar",
+   "ar": "صَبْرٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_07"
+ },
+ {
+  "id": "vocab_ch07_damai",
+  "source": "chapter",
+  "word": {
+   "id": "damai",
+   "ar": "سَلَامٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_07"
+ },
+ {
+  "id": "vocab_ch07_gangguan",
+  "source": "chapter",
+  "word": {
+   "id": "gangguan",
+   "ar": "أَذًى"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_07"
+ },
+ {
+  "id": "vocab_ch08_perlindungan",
+  "source": "chapter",
+  "word": {
+   "id": "perlindungan",
+   "ar": "حِمَايَةٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_08"
+ },
+ {
+  "id": "vocab_ch08_kabar",
+  "source": "chapter",
+  "word": {
+   "id": "kabar",
+   "ar": "خَبَرٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_08"
+ },
+ {
+  "id": "vocab_ch08_ucapan",
+  "source": "chapter",
+  "word": {
+   "id": "ucapan",
+   "ar": "كَلَامٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_08"
+ },
+ {
+  "id": "vocab_ch09_sahabat",
+  "source": "chapter",
+  "word": {
+   "id": "sahabat",
+   "ar": "صَاحِبٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_09"
+ },
+ {
+  "id": "vocab_ch09_iman",
+  "source": "chapter",
+  "word": {
+   "id": "iman",
+   "ar": "إِيمَانٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_09"
+ },
+ {
+  "id": "vocab_ch09_keberanian",
+  "source": "chapter",
+  "word": {
+   "id": "keberanian",
+   "ar": "شَجَاعَةٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_09"
+ },
+ {
+  "id": "vocab_ch10_pertemuan",
+  "source": "chapter",
+  "word": {
+   "id": "pertemuan",
+   "ar": "لِقَاءٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_10"
+ },
+ {
+  "id": "vocab_ch10_musyawarah",
+  "source": "chapter",
+  "word": {
+   "id": "musyawarah",
+   "ar": "مَشُورَةٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_10"
+ },
+ {
+  "id": "vocab_ch10_laporan",
+  "source": "chapter",
+  "word": {
+   "id": "laporan",
+   "ar": "تَقْرِيرٌ"
+  },
+  "worldId": "world_04",
+  "chapterId": "chapter_10"
+ },
+ {
+  "id": "vocab_ch11_hijrah",
+  "source": "chapter",
+  "word": {
+   "id": "hijrah",
+   "ar": "هِجْرَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_11"
+ },
+ {
+  "id": "vocab_ch11_keamanan",
+  "source": "chapter",
+  "word": {
+   "id": "keamanan",
+   "ar": "أَمَانٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_11"
+ },
+ {
+  "id": "vocab_ch11_perjalanan",
+  "source": "chapter",
+  "word": {
+   "id": "perjalanan",
+   "ar": "رِحْلَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_11"
+ },
+ {
+  "id": "vocab_ch12_riwayat",
+  "source": "chapter",
+  "word": {
+   "id": "riwayat",
+   "ar": "رِوَايَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_12"
+ },
+ {
+  "id": "vocab_ch12_bukti",
+  "source": "chapter",
+  "word": {
+   "id": "bukti",
+   "ar": "دَلِيلٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_12"
+ },
+ {
+  "id": "vocab_ch12_sanad",
+  "source": "chapter",
+  "word": {
+   "id": "sanad",
+   "ar": "سَنَدٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_12"
+ },
+ {
+  "id": "vocab_ch13_permintaan",
+  "source": "chapter",
+  "word": {
+   "id": "permintaan",
+   "ar": "طَلَبٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_13"
+ },
+ {
+  "id": "vocab_ch13_pertanyaan",
+  "source": "chapter",
+  "word": {
+   "id": "pertanyaan",
+   "ar": "سُؤَالٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_13"
+ },
+ {
+  "id": "vocab_ch13_jawaban",
+  "source": "chapter",
+  "word": {
+   "id": "jawaban",
+   "ar": "جَوَابٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_13"
+ },
+ {
+  "id": "vocab_ch14_pemboikotan",
+  "source": "chapter",
+  "word": {
+   "id": "pemboikotan",
+   "ar": "مُقَاطَعَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_14"
+ },
+ {
+  "id": "vocab_ch14_raja",
+  "source": "chapter",
+  "word": {
+   "id": "raja",
+   "ar": "مَلِكٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_14"
+ },
+ {
+  "id": "vocab_ch14_pertolongan",
+  "source": "chapter",
+  "word": {
+   "id": "pertolongan",
+   "ar": "مُسَاعَدَةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_14"
+ },
+ {
+  "id": "vocab_ch15_doa",
+  "source": "chapter",
+  "word": {
+   "id": "doa",
+   "ar": "دُعَاءٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_15"
+ },
+ {
+  "id": "vocab_ch15_sabar",
+  "source": "chapter",
+  "word": {
+   "id": "sabar",
+   "ar": "صَبْرٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_15"
+ },
+ {
+  "id": "vocab_ch15_bantuan",
+  "source": "chapter",
+  "word": {
+   "id": "bantuan",
+   "ar": "عَوْنٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_15"
+ },
+ {
+  "id": "vocab_ch16_malam",
+  "source": "chapter",
+  "word": {
+   "id": "malam",
+   "ar": "لَيْلٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_16"
+ },
+ {
+  "id": "vocab_ch16_salat",
+  "source": "chapter",
+  "word": {
+   "id": "salat",
+   "ar": "صَلَاةٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_16"
+ },
+ {
+  "id": "vocab_ch16_masjid",
+  "source": "chapter",
+  "word": {
+   "id": "masjid",
+   "ar": "مَسْجِدٌ"
+  },
+  "worldId": "world_05",
+  "chapterId": "chapter_16"
+ },
+ {
+  "id": "vocab_ch17_baiat",
+  "source": "chapter",
+  "word": {
+   "id": "baiat",
+   "ar": "بَيْعَةٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_17"
+ },
+ {
+  "id": "vocab_ch17_kota",
+  "source": "chapter",
+  "word": {
+   "id": "kota",
+   "ar": "مَدِينَةٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_17"
+ },
+ {
+  "id": "vocab_ch17_guru",
+  "source": "chapter",
+  "word": {
+   "id": "guru",
+   "ar": "مُعَلِّمٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_17"
+ },
+ {
+  "id": "vocab_ch18_jalan",
+  "source": "chapter",
+  "word": {
+   "id": "jalan",
+   "ar": "طَرِيقٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_18"
+ },
+ {
+  "id": "vocab_ch18_gua",
+  "source": "chapter",
+  "word": {
+   "id": "gua",
+   "ar": "غَارٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_18"
+ },
+ {
+  "id": "vocab_ch18_unta_betina",
+  "source": "chapter",
+  "word": {
+   "id": "unta betina",
+   "ar": "نَاقَةٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_18"
+ },
+ {
+  "id": "vocab_ch19_masjid",
+  "source": "chapter",
+  "word": {
+   "id": "masjid",
+   "ar": "مَسْجِدٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_19"
+ },
+ {
+  "id": "vocab_ch19_persaudaraan",
+  "source": "chapter",
+  "word": {
+   "id": "persaudaraan",
+   "ar": "أُخُوَّةٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_19"
+ },
+ {
+  "id": "vocab_ch19_perjanjian",
+  "source": "chapter",
+  "word": {
+   "id": "perjanjian",
+   "ar": "عَهْدٌ"
+  },
+  "worldId": "world_06",
+  "chapterId": "chapter_19"
+ },
+ {
+  "id": "vocab_ch20_dialog",
+  "source": "chapter",
+  "word": {
+   "id": "dialog",
+   "ar": "حِوَارٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_20"
+ },
+ {
+  "id": "vocab_ch20_perbedaan",
+  "source": "chapter",
+  "word": {
+   "id": "perbedaan",
+   "ar": "اِخْتِلَافٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_20"
+ },
+ {
+  "id": "vocab_ch20_menghormati",
+  "source": "chapter",
+  "word": {
+   "id": "menghormati",
+   "ar": "اِحْتِرَامٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_20"
+ },
+ {
+  "id": "vocab_ch21_persatuan",
+  "source": "chapter",
+  "word": {
+   "id": "persatuan",
+   "ar": "وَحْدَةٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_21"
+ },
+ {
+  "id": "vocab_ch21_delegasi",
+  "source": "chapter",
+  "word": {
+   "id": "delegasi",
+   "ar": "وَفْدٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_21"
+ },
+ {
+  "id": "vocab_ch21_perdamaian",
+  "source": "chapter",
+  "word": {
+   "id": "perdamaian",
+   "ar": "صُلْحٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_21"
+ },
+ {
+  "id": "vocab_ch22_diri",
+  "source": "chapter",
+  "word": {
+   "id": "diri",
+   "ar": "نَفْسٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_22"
+ },
+ {
+  "id": "vocab_ch22_sabar",
+  "source": "chapter",
+  "word": {
+   "id": "sabar",
+   "ar": "صَبْرٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_22"
+ },
+ {
+  "id": "vocab_ch22_usaha",
+  "source": "chapter",
+  "word": {
+   "id": "usaha",
+   "ar": "جُهْدٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_22"
+ },
+ {
+  "id": "vocab_ch23_kiblat",
+  "source": "chapter",
+  "word": {
+   "id": "kiblat",
+   "ar": "قِبْلَةٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_23"
+ },
+ {
+  "id": "vocab_ch23_puasa",
+  "source": "chapter",
+  "word": {
+   "id": "puasa",
+   "ar": "صَوْمٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_23"
+ },
+ {
+  "id": "vocab_ch23_zakat",
+  "source": "chapter",
+  "word": {
+   "id": "zakat",
+   "ar": "زَكَاةٌ"
+  },
+  "worldId": "world_07",
+  "chapterId": "chapter_23"
+ }
+]

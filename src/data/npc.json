@@ -1,0 +1,380 @@
+[
+ {
+  "id": "npc_01",
+  "slug": "pedagang_laki",
+  "fictional": true,
+  "name": {
+   "id": "Pedagang",
+   "ar": "تَاجِرٌ"
+  },
+  "personality": {
+   "id": "ramah dan suka bercerita"
+  },
+  "portraitAsset": "npc_01_pedagang_laki_portrait",
+  "spriteAsset": "npc_01_pedagang_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_02",
+  "slug": "penduduk_kota_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Penduduk Kota",
+   "ar": "سَاكِنَةٌ"
+  },
+  "personality": {
+   "id": "hangat dan sabar"
+  },
+  "portraitAsset": "npc_02_penduduk_kota_perempuan_portrait",
+  "spriteAsset": "npc_02_penduduk_kota_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_03",
+  "slug": "musafir_laki",
+  "fictional": true,
+  "name": {
+   "id": "Musafir",
+   "ar": "مُسَافِرٌ"
+  },
+  "personality": {
+   "id": "penuh rasa ingin tahu"
+  },
+  "portraitAsset": "npc_03_musafir_laki_portrait",
+  "spriteAsset": "npc_03_musafir_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_04",
+  "slug": "pengrajin_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Pengrajin",
+   "ar": "حِرَفِيَّةٌ"
+  },
+  "personality": {
+   "id": "teliti dan ceria"
+  },
+  "portraitAsset": "npc_04_pengrajin_perempuan_portrait",
+  "spriteAsset": "npc_04_pengrajin_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_05",
+  "slug": "penjaga_tempat_laki",
+  "fictional": true,
+  "name": {
+   "id": "Penjaga Tempat",
+   "ar": "حَارِسٌ"
+  },
+  "personality": {
+   "id": "tegas tetapi baik hati"
+  },
+  "portraitAsset": "npc_05_penjaga_tempat_laki_portrait",
+  "spriteAsset": "npc_05_penjaga_tempat_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_06",
+  "slug": "guru_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Guru",
+   "ar": "مُعَلِّمَةٌ"
+  },
+  "personality": {
+   "id": "tenang dan suka menjelaskan"
+  },
+  "portraitAsset": "npc_06_guru_perempuan_portrait",
+  "spriteAsset": "npc_06_guru_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_07",
+  "slug": "anak_kecil_laki",
+  "fictional": true,
+  "name": {
+   "id": "Anak Kecil",
+   "ar": "وَلَدٌ"
+  },
+  "personality": {
+   "id": "lincah dan ceria"
+  },
+  "portraitAsset": "npc_07_anak_kecil_laki_portrait",
+  "spriteAsset": "npc_07_anak_kecil_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_08",
+  "slug": "petani_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Petani",
+   "ar": "فَلَّاحَةٌ"
+  },
+  "personality": {
+   "id": "pekerja keras dan ramah"
+  },
+  "portraitAsset": "npc_08_petani_perempuan_portrait",
+  "spriteAsset": "npc_08_petani_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_09",
+  "slug": "penggembala_laki",
+  "fictional": true,
+  "name": {
+   "id": "Penggembala",
+   "ar": "رَاعٍ"
+  },
+  "personality": {
+   "id": "santai dan penyayang hewan"
+  },
+  "portraitAsset": "npc_09_penggembala_laki_portrait",
+  "spriteAsset": "npc_09_penggembala_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_10",
+  "slug": "pelaut_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Pelaut",
+   "ar": "بَحَّارَةٌ"
+  },
+  "personality": {
+   "id": "pemberani dan periang"
+  },
+  "portraitAsset": "npc_10_pelaut_perempuan_portrait",
+  "spriteAsset": "npc_10_pelaut_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_11",
+  "slug": "penjaga_sumur_laki",
+  "fictional": true,
+  "name": {
+   "id": "Penjaga Sumur",
+   "ar": "حَارِسُ البِئْرِ"
+  },
+  "personality": {
+   "id": "ramah dan dermawan"
+  },
+  "portraitAsset": "npc_11_penjaga_sumur_laki_portrait",
+  "spriteAsset": "npc_11_penjaga_sumur_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_12",
+  "slug": "penjual_makanan",
+  "fictional": true,
+  "name": {
+   "id": "Penjual Makanan",
+   "ar": "بَائِعَةُ الطَّعَامِ"
+  },
+  "personality": {
+   "id": "riang dan murah senyum"
+  },
+  "portraitAsset": "npc_12_penjual_makanan_portrait",
+  "spriteAsset": "npc_12_penjual_makanan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_13",
+  "slug": "pembawa_pesan",
+  "fictional": true,
+  "name": {
+   "id": "Pembawa Pesan",
+   "ar": "حَامِلُ الرِّسَالَةِ"
+  },
+  "personality": {
+   "id": "cekatan dan bersemangat"
+  },
+  "portraitAsset": "npc_13_pembawa_pesan_portrait",
+  "spriteAsset": "npc_13_pembawa_pesan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_14",
+  "slug": "pemandu_jalur",
+  "fictional": true,
+  "name": {
+   "id": "Pemandu Jalur",
+   "ar": "دَلِيلَةُ الطَّرِيقِ"
+  },
+  "personality": {
+   "id": "tenang dan paham peta"
+  },
+  "portraitAsset": "npc_14_pemandu_jalur_portrait",
+  "spriteAsset": "npc_14_pemandu_jalur_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_15",
+  "slug": "penjaga_arsip",
+  "fictional": true,
+  "name": {
+   "id": "Penjaga Arsip",
+   "ar": "أَمِينُ الأَرْشِيفِ"
+  },
+  "personality": {
+   "id": "teliti dan pendiam"
+  },
+  "portraitAsset": "npc_15_penjaga_arsip_portrait",
+  "spriteAsset": "npc_15_penjaga_arsip_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_16",
+  "slug": "penulis_catatan",
+  "fictional": true,
+  "name": {
+   "id": "Penulis Catatan Sejarah",
+   "ar": "كَاتِبَةُ السِّجِلَّاتِ"
+  },
+  "personality": {
+   "id": "cermat dan penuh perhatian"
+  },
+  "portraitAsset": "npc_16_penulis_catatan_portrait",
+  "spriteAsset": "npc_16_penulis_catatan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_17",
+  "slug": "penduduk_kota_laki",
+  "fictional": true,
+  "name": {
+   "id": "Penduduk Kota",
+   "ar": "سَاكِنٌ"
+  },
+  "personality": {
+   "id": "ramah dan suka mengobrol"
+  },
+  "portraitAsset": "npc_17_penduduk_kota_laki_portrait",
+  "spriteAsset": "npc_17_penduduk_kota_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_18",
+  "slug": "petani_kurma",
+  "fictional": true,
+  "name": {
+   "id": "Petani Kurma",
+   "ar": "فَلَّاحَةُ النَّخِيلِ"
+  },
+  "personality": {
+   "id": "hangat dan murah hati"
+  },
+  "portraitAsset": "npc_18_petani_kurma_portrait",
+  "spriteAsset": "npc_18_petani_kurma_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_19",
+  "slug": "pelaut_laki",
+  "fictional": true,
+  "name": {
+   "id": "Pelaut",
+   "ar": "بَحَّارٌ"
+  },
+  "personality": {
+   "id": "tenang dan berpengalaman"
+  },
+  "portraitAsset": "npc_19_pelaut_laki_portrait",
+  "spriteAsset": "npc_19_pelaut_laki_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_20",
+  "slug": "penggembala_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Penggembala",
+   "ar": "رَاعِيَةٌ"
+  },
+  "personality": {
+   "id": "lembut dan sabar"
+  },
+  "portraitAsset": "npc_20_penggembala_perempuan_portrait",
+  "spriteAsset": "npc_20_penggembala_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ },
+ {
+  "id": "npc_21",
+  "slug": "penjaga_sumur_perempuan",
+  "fictional": true,
+  "name": {
+   "id": "Penjaga Sumur",
+   "ar": "حَارِسَةُ البِئْرِ"
+  },
+  "personality": {
+   "id": "ramah dan penolong"
+  },
+  "portraitAsset": "npc_21_penjaga_sumur_perempuan_portrait",
+  "spriteAsset": "npc_21_penjaga_sumur_perempuan_sprite",
+  "note": {
+   "id": "Karakter fiktif; bukan tokoh sejarah.",
+   "ar": "شخصية خيالية؛ وليست شخصية تاريخية."
+  }
+ }
+]

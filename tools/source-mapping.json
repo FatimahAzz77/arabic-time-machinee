@@ -1,0 +1,2939 @@
+{
+  "project": "THE ARABIC TIME MACHINE",
+  "version": "0.1-content-mapping",
+  "languages": [
+    "id",
+    "ar"
+  ],
+  "source": {
+    "author": "K.H. Moenawar Chalil",
+    "title": "Kelengkapan Tarikh Nabi Muhammad saw. Jilid 1",
+    "publisher": "Gema Insani",
+    "year": 2001,
+    "pdf_total_pages": 599,
+    "note": "Halaman cetak 13–586 berada pada halaman PDF 26–599; berkas unggahan tidak menyertakan halaman cetak 587 dst yang tercantum pada daftar isi."
+  },
+  "scope": "Pemetaan awal seluruh 23 bab berdasarkan daftar isi, pemeriksaan teks PDF dan bagian terpilih; belum merupakan ekstraksi dan verifikasi setiap subbab atau setiap riwayat. Narasi ringkas adalah parafrasa tematik, bukan kutipan. Arab adalah terjemahan adaptif MSA yang perlu telaah pengajar sebelum rilis.",
+  "rules": [
+    "Do not invent historical facts or dialogue.",
+    "Separate source paraphrases from fictional gameplay.",
+    "No depiction of Prophet Muhammad or sacred reenactment.",
+    "No collective blame, violent gameplay or invented dates.",
+    "Use Arabic RTL; check diacritics and grammar; source references persist across languages.",
+    "Unlock worlds sequentially; thematic archives do not imply historical chronology."
+  ],
+  "prologue": {
+    "source_printed_pages": [
+      1,
+      12
+    ],
+    "source_pdf_pages": [
+      15,
+      25
+    ],
+    "history": {
+      "id": "Tarikh membantu kita memahami kejadian masa lampau melalui catatan, riwayat, dan peninggalan. Buku juga membahas awal penanggalan Hijriah.",
+      "ar": "يساعدنا التاريخ على فهم أحداث الماضي من خلال السجلات والروايات والآثار. ويتناول الكتاب أيضًا بداية التأريخ الهجري."
+    },
+    "fiction": {
+      "id": "Kamu menemukan mesin waktu di perpustakaan tua. Kumpulkan catatan pengetahuan untuk membuka tujuh portal.",
+      "ar": "تجد آلة زمن في مكتبة قديمة. اجمع بطاقات المعرفة لفتح سبع بوابات."
+    }
+  },
+  "worlds": [
+    {
+      "id": 1,
+      "name_en": "Arabia Before Islam",
+      "name": {
+        "id": "Arab sebelum Islam",
+        "ar": "العرب قبل الإسلام"
+      },
+      "chapters": [
+        1
+      ],
+      "final_challenge": {
+        "id": "Pasangkan wilayah, mata pencarian, dan catatan sejarah.",
+        "ar": "طابق المناطق وسبل العيش والملاحظات التاريخية."
+      },
+      "portal": {
+        "requires_chapters": [
+          1
+        ],
+        "requires_final_challenge": true,
+        "next_world": 2,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 2,
+      "name_en": "The Early Life",
+      "name": {
+        "id": "Kehidupan awal",
+        "ar": "الحياة المبكرة"
+      },
+      "chapters": [
+        2,
+        3
+      ],
+      "final_challenge": {
+        "id": "Susun urutan fase kehidupan awal, lalu jelaskan nilai amanah.",
+        "ar": "رتّب مراحل الحياة المبكرة ثم اشرح قيمة الأمانة."
+      },
+      "portal": {
+        "requires_chapters": [
+          2,
+          3
+        ],
+        "requires_final_challenge": true,
+        "next_world": 3,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 3,
+      "name_en": "The First Revelation",
+      "name": {
+        "id": "Awal wahyu",
+        "ar": "بداية الوحي"
+      },
+      "chapters": [
+        4,
+        5
+      ],
+      "final_challenge": {
+        "id": "Bedakan penafsiran sumber dari narasi awal wahyu.",
+        "ar": "ميّز تفسير المصادر عن سرد بداية الوحي."
+      },
+      "portal": {
+        "requires_chapters": [
+          4,
+          5
+        ],
+        "requires_final_challenge": true,
+        "next_world": 4,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 4,
+      "name_en": "The Struggle in Makkah",
+      "name": {
+        "id": "Perjuangan di Makkah",
+        "ar": "الدعوة في مكة"
+      },
+      "chapters": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "final_challenge": {
+        "id": "Hubungkan fase dakwah, tokoh, dan rintangan dengan kartu sumber.",
+        "ar": "اربط مراحل الدعوة والشخصيات والعقبات ببطاقات المصادر."
+      },
+      "portal": {
+        "requires_chapters": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "requires_final_challenge": true,
+        "next_world": 5,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 5,
+      "name_en": "The Journey of Faith",
+      "name": {
+        "id": "Perjalanan iman",
+        "ar": "رحلة الإيمان"
+      },
+      "chapters": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "final_challenge": {
+        "id": "Bedakan dua hijrah Habasyah, perjalanan Thaif, dan makna Isra Mikraj.",
+        "ar": "ميّز هجرتي الحبشة ورحلة الطائف ومعنى الإسراء والمعراج."
+      },
+      "portal": {
+        "requires_chapters": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "requires_final_challenge": true,
+        "next_world": 6,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 6,
+      "name_en": "The Birth of Madinah",
+      "name": {
+        "id": "Awal kehidupan Madinah",
+        "ar": "بداية الحياة في المدينة"
+      },
+      "chapters": [
+        17,
+        18,
+        19
+      ],
+      "final_challenge": {
+        "id": "Susun urutan Aqabah, hijrah, Quba, dan kehidupan Madinah.",
+        "ar": "رتّب أحداث العقبة والهجرة وقباء والحياة في المدينة."
+      },
+      "portal": {
+        "requires_chapters": [
+          17,
+          18,
+          19
+        ],
+        "requires_final_challenge": true,
+        "next_world": 7,
+        "reward_xp": 100
+      }
+    },
+    {
+      "id": 7,
+      "name_en": "The Early Islamic Community",
+      "name": {
+        "id": "Masyarakat Islam awal",
+        "ar": "المجتمع الإسلامي المبكر"
+      },
+      "chapters": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "final_challenge": {
+        "id": "Cocokkan konsep persatuan, pengendalian diri, dan ibadah dengan sumber.",
+        "ar": "طابق مفاهيم الوحدة وضبط النفس والعبادات مع المصادر."
+      },
+      "portal": {
+        "requires_chapters": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "requires_final_challenge": true,
+        "next_world": null,
+        "reward_xp": 100
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "chapter": 1,
+      "world": 1,
+      "title": {
+        "id": "Jazirah Arab sebelum kelahiran Nabi",
+        "ar": "جزيرة العرب قبل مولد النبي ﷺ"
+      },
+      "source": {
+        "printed_pages": [
+          13,
+          61
+        ],
+        "pdf_pages": [
+          26,
+          74
+        ]
+      },
+      "period": {
+        "id": "Sebelum kelahiran Nabi",
+        "ar": "قبل مولد النبي ﷺ"
+      },
+      "historical_locations": {
+        "id": "Jazirah Arab, Hijaz, Yaman, Makkah, Ma'rib",
+        "ar": "جزيرة العرب، الحجاز، اليمن، مكة، مأرب"
+      },
+      "mission_title": {
+        "id": "Jelajahi negeri gurun",
+        "ar": "استكشف أرض الصحراء"
+      },
+      "history_cards": [
+        {
+          "id": "ch01-h1",
+          "printed_pages": [
+            13,
+            19
+          ],
+          "pdf_pages": [
+            26,
+            32
+          ],
+          "text": {
+            "id": "Kenali Jazirah Arab! Buku menggambarkan wilayah yang banyak memiliki gurun dan pegunungan. Penduduknya memiliki mata pencarian yang beragam; ada masyarakat pengembara dan masyarakat yang menetap.",
+            "ar": "تعرّف على جزيرة العرب! يصف الكتاب أرضًا فيها صحارى وجبال كثيرة. وتنوّعت سبل العيش بين السكان، فمنهم الرُّحَّل ومنهم المستقرّون."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch01-h2",
+          "printed_pages": [
+            20,
+            31
+          ],
+          "pdf_pages": [
+            33,
+            44
+          ],
+          "text": {
+            "id": "Buku membahas beragam kepercayaan, adat, serta persoalan sosial dan moral pada masa sebelum Islam. Ini adalah uraian penulis tentang masa tersebut, bukan sifat semua orang Arab.",
+            "ar": "يعرض الكتاب معتقدات وعادات وقضايا اجتماعية وأخلاقية قبل الإسلام. وهذا وصف المؤلف لتلك الفترة، وليس حكمًا على جميع العرب."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch01-h3",
+          "printed_pages": [
+            32,
+            41
+          ],
+          "pdf_pages": [
+            45,
+            54
+          ],
+          "text": {
+            "id": "Perdagangan dan pertukangan berkembang, khususnya di Yaman. Buku juga memperkenalkan kerajaan Yaman, Munazirah, Ghassaniyah, dan pemerintahan Hijaz.",
+            "ar": "ازدهرت التجارة والحِرَف، ولا سيما في اليمن. ويعرّف الكتاب أيضًا بممالك اليمن والمناذرة والغساسنة وحكم الحجاز."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch01-h4",
+          "printed_pages": [
+            42,
+            61
+          ],
+          "pdf_pages": [
+            55,
+            74
+          ],
+          "text": {
+            "id": "Temukan kisah Ka'bah, perkembangan Quraisy, peristiwa pasukan gajah dan Bendungan Ma'rib sebagaimana diceritakan buku. Perhatikan perbedaan antara riwayat dan bukti benda.",
+            "ar": "اكتشف ما يرويه الكتاب عن الكعبة وتطوّر قريش وحادثة أصحاب الفيل وسد مأرب. وميّز بين الروايات والآثار المادية."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pedagang fiktif; pasar dan peta gurun",
+          "ar": "تاجر خيالي؛ سوق وخريطة الصحراء"
+        },
+        "mission": {
+          "id": "Cocokkan wilayah dengan kegiatan ekonomi pada tiga titik peta, lalu baca catatan tentang Ka'bah dan Ma'rib.",
+          "ar": "طابق المناطق مع الأنشطة الاقتصادية في ثلاث نقاط على الخريطة، ثم اقرأ ملاحظات عن الكعبة ومأرب."
+        },
+        "vocabulary": [
+          {
+            "id": "gurun",
+            "ar": "صَحْرَاءٌ"
+          },
+          {
+            "id": "pasar",
+            "ar": "سُوقٌ"
+          },
+          {
+            "id": "perdagangan",
+            "ar": "تِجَارَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Wilayah mana yang disebut berkembang dalam perdagangan dan pertukangan?",
+            "ar": "أيّ منطقة يذكر الكتاب ازدهار التجارة والحِرَف فيها؟"
+          },
+          "answer": {
+            "id": "Yaman",
+            "ar": "اليمن"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Peta perdagangan",
+          "ar": "خريطة التجارة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Uraian asal-usul, angka penduduk, dan klasifikasi masyarakat dalam buku bukan data modern; jangan tampilkan klaim rasial sebagai fakta ilmiah.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch02",
+      "chapter": 2,
+      "world": 2,
+      "title": {
+        "id": "Kelahiran hingga perkawinan",
+        "ar": "من المولد إلى الزواج"
+      },
+      "source": {
+        "printed_pages": [
+          62,
+          91
+        ],
+        "pdf_pages": [
+          75,
+          104
+        ]
+      },
+      "period": {
+        "id": "Kehidupan awal, sebelum kenabian",
+        "ar": "الحياة المبكرة قبل النبوة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Bani Sa'ad, Syam",
+        "ar": "مكة، بني سعد، الشام"
+      },
+      "mission_title": {
+        "id": "Jejak masa kecil",
+        "ar": "آثار الطفولة"
+      },
+      "history_cards": [
+        {
+          "id": "ch02-h1",
+          "printed_pages": [
+            62,
+            68
+          ],
+          "pdf_pages": [
+            75,
+            81
+          ],
+          "text": {
+            "id": "Buku mengenalkan silsilah keluarga Nabi ﷺ, Abdullah dan Aminah, wafatnya Abdullah, kelahiran, penyusuan serta pemberian nama.",
+            "ar": "يعرّف الكتاب بنسب النبي ﷺ ووالديه عبد الله وآمنة، ووفاة عبد الله، ومولد النبي ورضاعته وتسميته."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch02-h2",
+          "printed_pages": [
+            69,
+            75
+          ],
+          "pdf_pages": [
+            82,
+            88
+          ],
+          "text": {
+            "id": "Nabi ﷺ menjalani masa kecil di lingkungan Bani Sa'ad. Setelah ibunda dan kakeknya wafat, beliau diasuh Abu Thalib. Buku juga memuat riwayat perjalanan ke Syam dan kejadian luar biasa.",
+            "ar": "عاش النبي ﷺ جزءًا من طفولته في بني سعد. وبعد وفاة أمه وجدّه كفله أبو طالب. ويورد الكتاب روايات عن الرحلة إلى الشام وأحداث غير عادية."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch02-h3",
+          "printed_pages": [
+            76,
+            91
+          ],
+          "pdf_pages": [
+            89,
+            104
+          ],
+          "text": {
+            "id": "Buku menceritakan Perang Fijar, Hilful Fudhul, pekerjaan Nabi ﷺ, perjalanan dagang ke Syam, pertemuan dengan pendeta, dan perkawinan dengan Khadijah.",
+            "ar": "يسرد الكتاب حرب الفِجار وحلف الفضول وعمل النبي ﷺ ورحلته التجارية إلى الشام ولقاء الراهب وزواجه من خديجة."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu fiktif; arsip keluarga dan jalur kafilah",
+          "ar": "مرشد خيالي؛ سجل العائلة وطريق القافلة"
+        },
+        "mission": {
+          "id": "Susun kartu fase hidup dan temukan arti kata keluarga dan perjalanan. Jangan memainkan peran Nabi.",
+          "ar": "رتّب بطاقات مراحل الحياة وتعرّف على كلمات الأسرة والسفر. لا تؤدِّ دور النبي ﷺ."
+        },
+        "vocabulary": [
+          {
+            "id": "keluarga",
+            "ar": "أُسْرَةٌ"
+          },
+          {
+            "id": "anak",
+            "ar": "طِفْلٌ"
+          },
+          {
+            "id": "perjalanan",
+            "ar": "سَفَرٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa yang mengasuh Nabi setelah kakeknya wafat?",
+            "ar": "مَن كفل النبي ﷺ بعد وفاة جدّه؟"
+          },
+          "answer": {
+            "id": "Abu Thalib",
+            "ar": "أبو طالب"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Catatan perjalanan awal",
+          "ar": "سجل الرحلات المبكرة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Riwayat nasab dan kejadian luar biasa perlu catatan sumber; jangan menetapkan tanggal lahir yang diperselisihkan.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch03",
+      "chapter": 3,
+      "world": 2,
+      "title": {
+        "id": "Perkawinan hingga kenabian",
+        "ar": "من الزواج إلى النبوة"
+      },
+      "source": {
+        "printed_pages": [
+          92,
+          116
+        ],
+        "pdf_pages": [
+          105,
+          129
+        ]
+      },
+      "period": {
+        "id": "Sebelum dan awal kenabian",
+        "ar": "قبل النبوة وبدايتها"
+      },
+      "historical_locations": {
+        "id": "Makkah, Ka'bah, Gua Hira, Ukazh",
+        "ar": "مكة، الكعبة، غار حراء، سوق عكاظ"
+      },
+      "mission_title": {
+        "id": "Jejak amanah",
+        "ar": "آثار الأمانة"
+      },
+      "history_cards": [
+        {
+          "id": "ch03-h1",
+          "printed_pages": [
+            92,
+            97
+          ],
+          "pdf_pages": [
+            105,
+            110
+          ],
+          "text": {
+            "id": "Buku membahas rumah tangga Nabi ﷺ dan Khadijah, perbaikan Ka'bah, serta penyelesaian perselisihan mengenai Hajar Aswad dan kehidupan keluarga.",
+            "ar": "يعرض الكتاب حياة النبي ﷺ مع خديجة وإصلاح الكعبة وحلّ الخلاف حول الحجر الأسود وحياة الأسرة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch03-h2",
+          "printed_pages": [
+            99,
+            110
+          ],
+          "pdf_pages": [
+            112,
+            123
+          ],
+          "text": {
+            "id": "Penulis menguraikan akhlak Nabi ﷺ dan riwayat sifat beliau, lalu menceritakan kegiatan menyendiri di Gua Hira hingga awal kenabian.",
+            "ar": "يعرض المؤلف أخلاق النبي ﷺ وروايات صفاته، ثم يروي خلوته في غار حراء وبداية النبوة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch03-h3",
+          "printed_pages": [
+            111,
+            116
+          ],
+          "pdf_pages": [
+            124,
+            129
+          ],
+          "text": {
+            "id": "Bahasa Arab, tulisan, syair, Pasar Ukazh dan masyarakat jahiliah mendapat pembahasan tersendiri. Temukan hubungan bahasa dengan kehidupan masyarakat.",
+            "ar": "يخصّص الكتاب حديثًا للغة العربية والكتابة والشعر وسوق عكاظ والمجتمع قبل الإسلام. اكتشف صلة اللغة بحياة الناس."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pengrajin dan penjaga arsip fiktif; pasar, arsip Hira",
+          "ar": "حرفي وأمين أرشيف خياليان؛ السوق وأرشيف حراء"
+        },
+        "mission": {
+          "id": "Cocokkan kartu nilai amanah dan perdamaian dengan catatan Hajar Aswad; susun kata Arab di kios tulisan.",
+          "ar": "طابق بطاقات الأمانة والصلح مع ملاحظات الحجر الأسود، ثم رتّب كلمات عربية في ركن الكتابة."
+        },
+        "vocabulary": [
+          {
+            "id": "amanah",
+            "ar": "أَمَانَةٌ"
+          },
+          {
+            "id": "batu",
+            "ar": "حَجَرٌ"
+          },
+          {
+            "id": "tulisan",
+            "ar": "كِتَابَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa nama pasar yang dibahas dalam ulasan bab ini?",
+            "ar": "ما اسم السوق المذكور في خاتمة هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Ukazh",
+            "ar": "عكاظ"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu aksara Arab",
+          "ar": "بطاقة الكتابة العربية"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak membuat visual fisik Nabi atau simulasi wahyu; topik Hira dilanjutkan Bab 5.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch04",
+      "chapter": 4,
+      "world": 3,
+      "title": {
+        "id": "Kitab terdahulu dalam pembahasan penulis",
+        "ar": "الكتب الدينية السابقة في عرض المؤلف"
+      },
+      "source": {
+        "printed_pages": [
+          117,
+          140
+        ],
+        "pdf_pages": [
+          130,
+          153
+        ]
+      },
+      "period": {
+        "id": "Arsip tematik, bukan peristiwa berurutan",
+        "ar": "أرشيف موضوعي لا حدث زمني"
+      },
+      "historical_locations": {
+        "id": "Ruang arsip (fiksi)",
+        "ar": "غرفة الأرشيف (خيالية)"
+      },
+      "mission_title": {
+        "id": "Perpustakaan lintas sumber",
+        "ar": "مكتبة المصادر"
+      },
+      "history_cards": [
+        {
+          "id": "ch04-h1",
+          "printed_pages": [
+            117,
+            126
+          ],
+          "pdf_pages": [
+            130,
+            139
+          ],
+          "text": {
+            "id": "Penulis mengutip dan menafsirkan bagian dari kitab Hagai, Kejadian, Ulangan, Yesaya dan Habakuk dalam kaitannya dengan kenabian Muhammad ﷺ.",
+            "ar": "يستشهد المؤلف بنصوص من حَجَّي والتكوين والتثنية وإشعياء وحبقوق ويفسّرها في سياق نبوة محمد ﷺ."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch04-h2",
+          "printed_pages": [
+            127,
+            140
+          ],
+          "pdf_pages": [
+            140,
+            153
+          ],
+          "text": {
+            "id": "Pembahasan berlanjut pada Injil Matius, Yohanes, Barnabas dan beberapa teks Persia serta Hindu. Ini adalah pembacaan penulis; tradisi agama lain dapat memahami teks itu secara berbeda.",
+            "ar": "ينتقل العرض إلى إنجيلي متّى ويوحنا وإنجيل برنابا وبعض النصوص الفارسية والهندوسية. وهذا تفسير المؤلف، وقد تفهم التقاليد الدينية الأخرى هذه النصوص بصورة مختلفة."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penjaga perpustakaan fiktif",
+          "ar": "أمين مكتبة خيالي"
+        },
+        "mission": {
+          "id": "Kelompokkan kartu rujukan menurut kitabnya dan bedakan judul sumber dengan interpretasi penulis.",
+          "ar": "صنّف بطاقات المراجع بحسب الكتب وميّز بين عنوان المصدر وتفسير المؤلف."
+        },
+        "vocabulary": [
+          {
+            "id": "buku",
+            "ar": "كِتَابٌ"
+          },
+          {
+            "id": "sumber",
+            "ar": "مَصْدَرٌ"
+          },
+          {
+            "id": "penafsiran",
+            "ar": "تَفْسِيرٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apakah tafsiran penulis harus dianggap sebagai satu-satunya pemahaman semua agama?",
+            "ar": "هل يجب اعتبار تفسير المؤلف الفهم الوحيد لدى جميع الأديان؟"
+          },
+          "answer": {
+            "id": "Tidak",
+            "ar": "لا"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu sumber",
+          "ar": "بطاقة المصادر"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak mereproduksi kutipan kitab dari OCR; jangan mengklaim konsensus lintas agama atau autentisitas Barnabas.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch05",
+      "chapter": 5,
+      "world": 3,
+      "title": {
+        "id": "Wahyu",
+        "ar": "الوحي"
+      },
+      "source": {
+        "printed_pages": [
+          141,
+          168
+        ],
+        "pdf_pages": [
+          154,
+          181
+        ]
+      },
+      "period": {
+        "id": "Awal kenabian",
+        "ar": "بداية النبوة"
+      },
+      "historical_locations": {
+        "id": "Gua Hira, Makkah",
+        "ar": "غار حراء، مكة"
+      },
+      "mission_title": {
+        "id": "Awal sebuah risalah",
+        "ar": "بداية الرسالة"
+      },
+      "history_cards": [
+        {
+          "id": "ch05-h1",
+          "printed_pages": [
+            141,
+            146
+          ],
+          "pdf_pages": [
+            154,
+            159
+          ],
+          "text": {
+            "id": "Bab ini menjelaskan arti wahyu secara bahasa dan syariat, bagaimana wahyu turun, serta pengalaman awal Nabi ﷺ ketika menerimanya.",
+            "ar": "يشرح هذا الفصل معنى الوحي لغةً وشرعًا وكيفية نزوله وتجربة النبي ﷺ عند تلقيه أول مرة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch05-h2",
+          "printed_pages": [
+            146,
+            150
+          ],
+          "pdf_pages": [
+            159,
+            163
+          ],
+          "text": {
+            "id": "Buku menceritakan dukungan Khadijah, pertemuan dengan Waraqah bin Naufal, serta masa terhentinya wahyu sebelum turun kembali.",
+            "ar": "يروي الكتاب دعم خديجة ولقاء ورقة بن نوفل وفترة انقطاع الوحي قبل نزوله مرة أخرى."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch05-h3",
+          "printed_pages": [
+            150,
+            168
+          ],
+          "pdf_pages": [
+            163,
+            181
+          ],
+          "text": {
+            "id": "Penulis membahas tuduhan yang dibantahnya, arti ummi, dan pandangannya tentang wahyu dalam kaitannya dengan ilmu pengetahuan.",
+            "ar": "يناقش المؤلف الاتهامات التي يردّ عليها ومعنى الأُمِّيّ ورؤيته للوحي وعلاقته بالمعرفة."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu arsip fiktif; panorama Hira",
+          "ar": "مرشد أرشيف خيالي؛ منظر حراء"
+        },
+        "mission": {
+          "id": "Temukan kartu definisi dan urutkan narasi awal wahyu tanpa memerankan peristiwa sakral.",
+          "ar": "اعثر على بطاقات التعريف ورتّب سرد بداية الوحي دون تمثيل الحدث المقدّس."
+        },
+        "vocabulary": [
+          {
+            "id": "wahyu",
+            "ar": "وَحْيٌ"
+          },
+          {
+            "id": "gua",
+            "ar": "غَارٌ"
+          },
+          {
+            "id": "ilmu",
+            "ar": "عِلْمٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa yang mendukung Nabi setelah menerima wahyu pertama dalam uraian buku?",
+            "ar": "مَن ساند النبي ﷺ بعد الوحي الأول في رواية الكتاب؟"
+          },
+          "answer": {
+            "id": "Khadijah",
+            "ar": "خديجة"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu pengertian wahyu",
+          "ar": "بطاقة معنى الوحي"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Narasi keagamaan; tanpa penggambaran Nabi, malaikat atau simulasi menerima wahyu.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch06",
+      "chapter": 6,
+      "world": 4,
+      "title": {
+        "id": "Dakwah kepada keluarga dan kerabat",
+        "ar": "الدعوة إلى الأسرة والأقارب"
+      },
+      "source": {
+        "printed_pages": [
+          169,
+          185
+        ],
+        "pdf_pages": [
+          182,
+          198
+        ]
+      },
+      "period": {
+        "id": "Awal dakwah di Makkah",
+        "ar": "بداية الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah",
+        "ar": "مكة"
+      },
+      "mission_title": {
+        "id": "Pesan pertama",
+        "ar": "الرسالة الأولى"
+      },
+      "history_cards": [
+        {
+          "id": "ch06-h1",
+          "printed_pages": [
+            169,
+            175
+          ],
+          "pdf_pages": [
+            182,
+            188
+          ],
+          "text": {
+            "id": "Buku membahas turunnya surah Al-Fatihah, Al-Qalam, Al-Muzzammil dan Ad-Dhuha dalam uraian awal dakwah.",
+            "ar": "يناقش الكتاب نزول سور الفاتحة والقلم والمزمل والضحى في عرضه لبداية الدعوة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch06-h2",
+          "printed_pages": [
+            175,
+            185
+          ],
+          "pdf_pages": [
+            188,
+            198
+          ],
+          "text": {
+            "id": "Dakwah dilakukan secara diam-diam dan kemudian terang-terangan. Buku membahas orang-orang pertama yang beriman, pertemuan keluarga, rintangan awal dan seruan kepada Abu Thalib.",
+            "ar": "بدأت الدعوة سرًّا ثم أصبحت جهرية. ويتناول الكتاب أوائل المؤمنين ولقاءات الأقارب والعقبات الأولى والدعوة الموجّهة إلى أبي طالب."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penduduk fiktif; ruang arsip Makkah",
+          "ar": "ساكن خيالي؛ أرشيف مكة"
+        },
+        "mission": {
+          "id": "Urutkan dua fase dakwah dan cocokkan kosakata keluarga; baca catatan rintangan awal.",
+          "ar": "رتّب مرحلتي الدعوة وطابق كلمات القرابة، ثم اقرأ ملاحظات عن العقبات الأولى."
+        },
+        "vocabulary": [
+          {
+            "id": "dakwah",
+            "ar": "دَعْوَةٌ"
+          },
+          {
+            "id": "kerabat",
+            "ar": "قَرِيبٌ"
+          },
+          {
+            "id": "pertama",
+            "ar": "أَوَّلٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa dua fase dakwah yang disebut dalam buku?",
+            "ar": "ما مرحلتا الدعوة المذكورتان في الكتاب؟"
+          },
+          "answer": {
+            "id": "Diam-diam lalu terang-terangan",
+            "ar": "سرًّا ثم جهرًا"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Catatan fase dakwah",
+          "ar": "سجل مراحل الدعوة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Urutan turunnya surah mengikuti pembahasan buku, bukan klaim konsensus kronologi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch07",
+      "chapter": 7,
+      "world": 4,
+      "title": {
+        "id": "Rintangan dan penganiayaan di Makkah",
+        "ar": "العقبات والأذى في مكة"
+      },
+      "source": {
+        "printed_pages": [
+          186,
+          201
+        ],
+        "pdf_pages": [
+          199,
+          214
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah",
+        "ar": "مكة"
+      },
+      "mission_title": {
+        "id": "Tetap teguh",
+        "ar": "الثبات"
+      },
+      "history_cards": [
+        {
+          "id": "ch07-h1",
+          "printed_pages": [
+            186,
+            191
+          ],
+          "pdf_pages": [
+            199,
+            204
+          ],
+          "text": {
+            "id": "Bab ini memaparkan pokok seruan Nabi ﷺ dan perlawanan sejumlah pemuka Quraisy, termasuk Abu Lahab serta istrinya Ummu Jamil.",
+            "ar": "يعرض الفصل مضمون دعوة النبي ﷺ ومعارضة عدد من زعماء قريش، ومنهم أبو لهب وزوجته أم جميل."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch07-h2",
+          "printed_pages": [
+            192,
+            201
+          ],
+          "pdf_pages": [
+            205,
+            214
+          ],
+          "text": {
+            "id": "Buku menceritakan tindakan Abu Jahal, Uqbah bin Abi Mu'aith dan tokoh lain yang melakukan penghinaan, ancaman dan penganiayaan.",
+            "ar": "يروي الكتاب مواقف أبي جهل وعقبة بن أبي معيط وغيرهما ممن صدرت عنهم الإهانات والتهديدات والأذى."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu fiktif; arsip Makkah",
+          "ar": "مرشد خيالي؛ أرشيف مكة"
+        },
+        "mission": {
+          "id": "Kelompokkan catatan rintangan menjadi ejekan, ancaman, dan penganiayaan; pilih respons yang damai dalam skenario fiksi.",
+          "ar": "صنّف بطاقات العقبات إلى سخرية وتهديد وأذى، واختر ردًّا سلميًّا في موقف خيالي."
+        },
+        "vocabulary": [
+          {
+            "id": "sabar",
+            "ar": "صَبْرٌ"
+          },
+          {
+            "id": "damai",
+            "ar": "سَلَامٌ"
+          },
+          {
+            "id": "gangguan",
+            "ar": "أَذًى"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Nilai apa yang dapat dipelajari dari menghadapi rintangan tanpa membalas dengan kekerasan?",
+            "ar": "ما القيمة التي نتعلّمها من مواجهة العقبات دون الردّ بالعنف؟"
+          },
+          "answer": {
+            "id": "Kesabaran",
+            "ar": "الصبر"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu refleksi kesabaran",
+          "ar": "بطاقة الصبر"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak memeragakan penganiayaan atau memberi skor untuk kekerasan; pertanyaan refleksi merupakan adaptasi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch08",
+      "chapter": 8,
+      "world": 4,
+      "title": {
+        "id": "Tipu daya dan ejekan pemuka Quraisy",
+        "ar": "مكائد وسخرية بعض زعماء قريش"
+      },
+      "source": {
+        "printed_pages": [
+          202,
+          222
+        ],
+        "pdf_pages": [
+          215,
+          235
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah",
+        "ar": "مكة"
+      },
+      "mission_title": {
+        "id": "Membaca di balik kabar",
+        "ar": "قراءة ما وراء الخبر"
+      },
+      "history_cards": [
+        {
+          "id": "ch08-h1",
+          "printed_pages": [
+            202,
+            205
+          ],
+          "pdf_pages": [
+            215,
+            218
+          ],
+          "text": {
+            "id": "Penulis menguraikan tekanan sejumlah pemuka Quraisy dan usaha Abu Thalib melindungi Nabi ﷺ, serta perubahan sikap pihak yang menentang dakwah.",
+            "ar": "يعرض المؤلف ضغوط بعض زعماء قريش ومحاولة أبي طالب حماية النبي ﷺ وتغيّر موقف المعارضين للدعوة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch08-h2",
+          "printed_pages": [
+            206,
+            222
+          ],
+          "pdf_pages": [
+            219,
+            235
+          ],
+          "text": {
+            "id": "Bab ini mengulas ejekan sejumlah tokoh, antara lain Ash bin Wa'il, Nadhar bin Harits, Abu Jahal, Walid bin Mughirah dan Ubay bin Khalaf.",
+            "ar": "يتناول الفصل سخرية عدد من الأشخاص، منهم العاص بن وائل والنضر بن الحارث وأبو جهل والوليد بن المغيرة وأُبيّ بن خلف."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penjaga arsip fiktif",
+          "ar": "أمين أرشيف خيالي"
+        },
+        "mission": {
+          "id": "Pasangkan nama tokoh dengan peran yang disebut pada kartu sumber; tandai ejekan sebagai tindakan, bukan identitas kelompok.",
+          "ar": "طابق أسماء الأشخاص مع أدوارهم في بطاقات المصدر، وميّز السخرية بوصفها فعلًا لا صفة جماعة."
+        },
+        "vocabulary": [
+          {
+            "id": "perlindungan",
+            "ar": "حِمَايَةٌ"
+          },
+          {
+            "id": "kabar",
+            "ar": "خَبَرٌ"
+          },
+          {
+            "id": "ucapan",
+            "ar": "كَلَامٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa yang berusaha melindungi Nabi dalam bab ini?",
+            "ar": "مَن سعى لحماية النبي ﷺ في هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Abu Thalib",
+            "ar": "أبو طالب"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu perlindungan",
+          "ar": "بطاقة الحماية"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak menciptakan dialog sejarah atau menyamakan semua Quraisy dengan pihak yang menentang.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch09",
+      "chapter": 9,
+      "world": 4,
+      "title": {
+        "id": "Islamnya para sahabat",
+        "ar": "إسلام الصحابة"
+      },
+      "source": {
+        "printed_pages": [
+          223,
+          243
+        ],
+        "pdf_pages": [
+          236,
+          256
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah dan lingkungan sekitar",
+        "ar": "مكة وما حولها"
+      },
+      "mission_title": {
+        "id": "Jejak para sahabat",
+        "ar": "آثار الصحابة"
+      },
+      "history_cards": [
+        {
+          "id": "ch09-h1",
+          "printed_pages": [
+            223,
+            230
+          ],
+          "pdf_pages": [
+            236,
+            243
+          ],
+          "text": {
+            "id": "Kenali kisah Abu Bakar, Utsman, Zubair, Bilal, Abu Fakihah, keluarga Ammar, Amir bin Fuhairah dan Hamamah sebagaimana dipaparkan penulis.",
+            "ar": "تعرّف على قصص أبي بكر وعثمان والزبير وبلال وأبي فكيهة وأسرة عمار وعامر بن فهيرة وحمامة كما يعرضها المؤلف."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch09-h2",
+          "printed_pages": [
+            231,
+            243
+          ],
+          "pdf_pages": [
+            244,
+            256
+          ],
+          "text": {
+            "id": "Bab ini juga mengulas Ummu Unais, Nahdiyah, Labibah, Zunairah, Khabbab, Abdullah bin Mas'ud, Sa'ad bin Abi Waqqash, Khalid bin Said, Abu Dzar, Hamzah dan tokoh lain.",
+            "ar": "يتناول الفصل أيضًا أم عُنيس والنهدية ولبيبة وزنيرة وخبّاب وعبد الله بن مسعود وسعد بن أبي وقاص وخالد بن سعيد وأبا ذر وحمزة وغيرهم."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Guru fiktif; galeri kartu nama",
+          "ar": "معلّم خيالي؛ معرض بطاقات الأسماء"
+        },
+        "mission": {
+          "id": "Buka kartu profil para sahabat dan cocokkan nama yang disebut dalam sumber; refleksikan keteguhan mereka.",
+          "ar": "افتح بطاقات التعريف بالصحابة وطابق الأسماء الواردة في المصدر، وتأمّل ثباتهم."
+        },
+        "vocabulary": [
+          {
+            "id": "sahabat",
+            "ar": "صَاحِبٌ"
+          },
+          {
+            "id": "iman",
+            "ar": "إِيمَانٌ"
+          },
+          {
+            "id": "keberanian",
+            "ar": "شَجَاعَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa sahabat yang bernama Bilal dalam daftar bab ini?",
+            "ar": "ما الاسم الكامل لبلال المذكور في هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Bilal bin Rabah",
+            "ar": "بلال بن رباح"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu para sahabat",
+          "ar": "بطاقة الصحابة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak menetapkan urutan masuk Islam dari urutan subbab; nama varian diperiksa terhadap scan.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch10",
+      "chapter": 10,
+      "world": 4,
+      "title": {
+        "id": "Upaya merintangi dakwah",
+        "ar": "محاولات عرقلة الدعوة"
+      },
+      "source": {
+        "printed_pages": [
+          244,
+          262
+        ],
+        "pdf_pages": [
+          257,
+          275
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah",
+        "ar": "مكة"
+      },
+      "mission_title": {
+        "id": "Jejak perundingan",
+        "ar": "آثار المشاورات"
+      },
+      "history_cards": [
+        {
+          "id": "ch10-h1",
+          "printed_pages": [
+            244,
+            253
+          ],
+          "pdf_pages": [
+            257,
+            266
+          ],
+          "text": {
+            "id": "Buku membahas musyawarah beberapa pemuka Quraisy dan pertemuan-pertemuan Utbah bin Rabi'ah dengan Nabi ﷺ beserta laporannya.",
+            "ar": "يعرض الكتاب مشاورات بعض زعماء قريش ولقاءات عتبة بن ربيعة بالنبي ﷺ وما نقله عنها."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch10-h2",
+          "printed_pages": [
+            254,
+            262
+          ],
+          "pdf_pages": [
+            267,
+            275
+          ],
+          "text": {
+            "id": "Musyawarah berikutnya, pertemuan pemuka Quraisy, serta peringatan Allah menjadi pokok pembahasan selanjutnya dalam buku.",
+            "ar": "تتناول بقية الفصل مشاورات أخرى ولقاء زعماء قريش والتنبيه الإلهي كما يعرضه الكتاب."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penjaga catatan fiktif",
+          "ar": "أمين سجلات خيالي"
+        },
+        "mission": {
+          "id": "Susun kartu musyawarah, pertemuan, dan laporan sesuai urutan narasi buku; latih kata kerja membaca dan mendengar.",
+          "ar": "رتّب بطاقات المشاورة واللقاء والتقرير بحسب عرض الكتاب، وتدرّب على فعلي القراءة والاستماع."
+        },
+        "vocabulary": [
+          {
+            "id": "pertemuan",
+            "ar": "لِقَاءٌ"
+          },
+          {
+            "id": "musyawarah",
+            "ar": "مَشُورَةٌ"
+          },
+          {
+            "id": "laporan",
+            "ar": "تَقْرِيرٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa utusan yang dibahas dalam beberapa pertemuan?",
+            "ar": "مَن المبعوث الذي يتناول الفصل لقاءاته؟"
+          },
+          "answer": {
+            "id": "Utbah bin Rabi'ah",
+            "ar": "عتبة بن ربيعة"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Catatan musyawarah",
+          "ar": "سجل المشاورات"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Urutan adalah urutan narasi sumber; tidak merekonstruksi percakapan asli.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch11",
+      "chapter": 11,
+      "world": 5,
+      "title": {
+        "id": "Hijrah pertama ke Habasyah",
+        "ar": "الهجرة الأولى إلى الحبشة"
+      },
+      "source": {
+        "printed_pages": [
+          263,
+          280
+        ],
+        "pdf_pages": [
+          276,
+          293
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Habasyah",
+        "ar": "مكة، الحبشة"
+      },
+      "mission_title": {
+        "id": "Perjalanan mencari perlindungan",
+        "ar": "رحلة البحث عن الأمان"
+      },
+      "history_cards": [
+        {
+          "id": "ch11-h1",
+          "printed_pages": [
+            263,
+            267
+          ],
+          "pdf_pages": [
+            276,
+            280
+          ],
+          "text": {
+            "id": "Buku menceritakan ujian yang dialami umat Islam dan keberangkatan rombongan ke Habasyah untuk mencari perlindungan, serta kepulangan sebagian rombongan ke Makkah.",
+            "ar": "يروي الكتاب ما واجهه المسلمون من ابتلاء، ورحيل جماعة إلى الحبشة طلبًا للأمان، وعودة بعضهم إلى مكة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch11-h2",
+          "printed_pages": [
+            268,
+            280
+          ],
+          "pdf_pages": [
+            281,
+            293
+          ],
+          "text": {
+            "id": "Penulis menjelaskan kisah Umar bin Khaththab memeluk Islam, usulnya dan pawai kaum Muslimin menurut riwayat yang dibahas.",
+            "ar": "يشرح المؤلف قصة إسلام عمر بن الخطاب واقتراحه وخروج المسلمين جماعةً وفق الروايات التي يناقشها."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Musafir fiktif; peta perjalanan skematis",
+          "ar": "مسافر خيالي؛ خريطة رحلة تقريبية"
+        },
+        "mission": {
+          "id": "Cocokkan tempat asal dan tujuan perjalanan; buka kartu tentang Umar, lalu bedakan hijrah pertama dan kedua.",
+          "ar": "طابق مكان الانطلاق مع الوجهة، وافتح بطاقة عن عمر، ثم ميّز بين الهجرتين الأولى والثانية."
+        },
+        "vocabulary": [
+          {
+            "id": "hijrah",
+            "ar": "هِجْرَةٌ"
+          },
+          {
+            "id": "keamanan",
+            "ar": "أَمَانٌ"
+          },
+          {
+            "id": "perjalanan",
+            "ar": "رِحْلَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Ke negeri mana rombongan Muslim berhijrah pada bab ini?",
+            "ar": "إلى أيّ بلد هاجرت الجماعة المسلمة في هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Habasyah",
+            "ar": "الحبشة"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Peta hijrah pertama",
+          "ar": "خريطة الهجرة الأولى"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Jumlah peserta dan rincian masuk Islam Umar memiliki perbedaan riwayat; peta bukan rute presisi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch12",
+      "chapter": 12,
+      "world": 5,
+      "title": {
+        "id": "Menilai riwayat yang dibantah",
+        "ar": "نقد الرواية التي يردّ عليها المؤلف"
+      },
+      "source": {
+        "printed_pages": [
+          281,
+          297
+        ],
+        "pdf_pages": [
+          294,
+          310
+        ]
+      },
+      "period": {
+        "id": "Arsip tematik terkait hijrah pertama",
+        "ar": "أرشيف موضوعي مرتبط بالهجرة الأولى"
+      },
+      "historical_locations": {
+        "id": "Ruang arsip (fiksi)",
+        "ar": "غرفة الأرشيف (خيالية)"
+      },
+      "mission_title": {
+        "id": "Detektif sumber sejarah",
+        "ar": "محقّق المصادر التاريخية"
+      },
+      "history_cards": [
+        {
+          "id": "ch12-h1",
+          "printed_pages": [
+            281,
+            288
+          ],
+          "pdf_pages": [
+            294,
+            301
+          ],
+          "text": {
+            "id": "Bab ini meninjau kabar terkait kepulangan sebagian Muslim dari Habasyah dan membahas riwayat gharaniq yang ditolak penulis.",
+            "ar": "يراجع الفصل الخبر المرتبط بعودة بعض المسلمين من الحبشة، ويناقش رواية الغرانيق التي يرفضها المؤلف."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch12-h2",
+          "printed_pages": [
+            289,
+            297
+          ],
+          "pdf_pages": [
+            302,
+            310
+          ],
+          "text": {
+            "id": "Penulis meninjau pendapat ulama, riwayat yang dianggap sahih, dan alasan kritik seperti perbedaan isi serta masalah sanad. Kesimpulannya adalah penolakan terhadap riwayat tersebut.",
+            "ar": "يستعرض المؤلف آراء العلماء والروايات التي يعدّها صحيحة وأسباب النقد، مثل اختلاف المتن ومشكلات الإسناد، وينتهي إلى رفض تلك الرواية."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penjaga arsip fiktif",
+          "ar": "أمين أرشيف خيالي"
+        },
+        "mission": {
+          "id": "Pilah kartu menjadi kabar, alasan kritik, dan kesimpulan penulis; jangan memutar ulang isi klaim yang ditolak.",
+          "ar": "صنّف البطاقات إلى خبر وأسباب النقد وخلاصة المؤلف، دون إعادة تمثيل الادّعاء المرفوض."
+        },
+        "vocabulary": [
+          {
+            "id": "riwayat",
+            "ar": "رِوَايَةٌ"
+          },
+          {
+            "id": "bukti",
+            "ar": "دَلِيلٌ"
+          },
+          {
+            "id": "sanad",
+            "ar": "سَنَدٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Bagaimana sikap penulis terhadap riwayat gharaniq?",
+            "ar": "ما موقف المؤلف من رواية الغرانيق؟"
+          },
+          "answer": {
+            "id": "Menolaknya",
+            "ar": "يرفضها"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Lencana pemeriksa sumber",
+          "ar": "شارة فاحص المصادر"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tampilkan penolakan sebagai kesimpulan penulis; bukan peristiwa yang benar-benar terjadi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch13",
+      "chapter": 13,
+      "world": 5,
+      "title": {
+        "id": "Permintaan para pemuka Quraisy",
+        "ar": "مطالب بعض زعماء قريش"
+      },
+      "source": {
+        "printed_pages": [
+          298,
+          325
+        ],
+        "pdf_pages": [
+          311,
+          338
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah",
+        "ar": "مكة"
+      },
+      "mission_title": {
+        "id": "Mengenali permintaan dan tanggapan",
+        "ar": "تمييز المطالب والردود"
+      },
+      "history_cards": [
+        {
+          "id": "ch13-h1",
+          "printed_pages": [
+            298,
+            323
+          ],
+          "pdf_pages": [
+            311,
+            336
+          ],
+          "text": {
+            "id": "Penulis menghimpun berbagai usul, permintaan, dan pernyataan yang disampaikan sejumlah pemuka Quraisy kepada Nabi ﷺ dalam upaya menghadapi dakwah.",
+            "ar": "يجمع المؤلف مقترحات ومطالب وأقوال عدد من زعماء قريش التي وجّهوها إلى النبي ﷺ في سياق مواجهة الدعوة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch13-h2",
+          "printed_pages": [
+            324,
+            325
+          ],
+          "pdf_pages": [
+            337,
+            338
+          ],
+          "text": {
+            "id": "Bab ditutup dengan pembahasan peringatan Allah kepada Nabi ﷺ. Pemain diajak membedakan ucapan pihak yang mengajukan permintaan dari penjelasan penulis.",
+            "ar": "يختتم الفصل ببحث التنبيه الإلهي للنبي ﷺ. ويتعلّم اللاعب التمييز بين أقوال أصحاب المطالب وشرح المؤلف."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Guru fiktif; galeri dokumen",
+          "ar": "معلّم خيالي؛ معرض الوثائق"
+        },
+        "mission": {
+          "id": "Identifikasi jenis kartu: usul, permintaan atau penjelasan. Latih kalimat tanya sederhana tanpa meniru tuntutan historis.",
+          "ar": "حدّد نوع البطاقة: اقتراح أو طلب أو شرح. وتدرّب على أسئلة بسيطة دون تقليد المطالب التاريخية."
+        },
+        "vocabulary": [
+          {
+            "id": "permintaan",
+            "ar": "طَلَبٌ"
+          },
+          {
+            "id": "pertanyaan",
+            "ar": "سُؤَالٌ"
+          },
+          {
+            "id": "jawaban",
+            "ar": "جَوَابٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa yang menyampaikan usul dan permintaan dalam bab ini?",
+            "ar": "مَن قدّم المقترحات والمطالب في هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Sejumlah pemuka Quraisy",
+            "ar": "عدد من زعماء قريش"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu dialog dan sumber",
+          "ar": "بطاقة الحوار والمصدر"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Rincian tiap permintaan perlu diekstrak sebelum membuat kartu peristiwa; jangan mengarang jawaban Nabi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch14",
+      "chapter": 14,
+      "world": 5,
+      "title": {
+        "id": "Pemboikotan dan hijrah kedua",
+        "ar": "المقاطعة والهجرة الثانية إلى الحبشة"
+      },
+      "source": {
+        "printed_pages": [
+          326,
+          354
+        ],
+        "pdf_pages": [
+          339,
+          367
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah Makkah",
+        "ar": "فترة الدعوة في مكة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Habasyah",
+        "ar": "مكة، الحبشة"
+      },
+      "mission_title": {
+        "id": "Jaringan pertolongan",
+        "ar": "شبكة المساندة"
+      },
+      "history_cards": [
+        {
+          "id": "ch14-h1",
+          "printed_pages": [
+            326,
+            328
+          ],
+          "pdf_pages": [
+            339,
+            341
+          ],
+          "text": {
+            "id": "Buku membahas keputusan pemboikotan terhadap keluarga Nabi ﷺ dan dukungan Abu Thalib. Dalam uraian penulis, tekanan tersebut berkaitan dengan hijrah kedua ke Habasyah.",
+            "ar": "يعرض الكتاب قرار المقاطعة ضد أسرة النبي ﷺ ومساندة أبي طالب. ويربط المؤلف هذه الضغوط بالهجرة الثانية إلى الحبشة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch14-h2",
+          "printed_pages": [
+            329,
+            342
+          ],
+          "pdf_pages": [
+            342,
+            355
+          ],
+          "text": {
+            "id": "Penulis menceritakan utusan Quraisy, pertemuan kaum Muslimin dengan Raja Habasyah, penjelasan Ja'far bin Abi Thalib, dan riwayat mengenai raja serta jumlah orang yang berhijrah.",
+            "ar": "يروي المؤلف خبر وفد قريش ولقاء المسلمين بملك الحبشة وشرح جعفر بن أبي طالب والروايات عن الملك وعدد المهاجرين."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch14-h3",
+          "printed_pages": [
+            343,
+            354
+          ],
+          "pdf_pages": [
+            356,
+            367
+          ],
+          "text": {
+            "id": "Catatan berlanjut pada keadaan selama pemboikotan, rusaknya naskah, pencabutan boikot, peristiwa Abu Bakar, dan ulasan mengenai Rukanah serta Abu Jahal.",
+            "ar": "يتابع الكتاب أحوال فترة المقاطعة وتلف الصحيفة وإلغاء المقاطعة وأحداثًا تتعلق بأبي بكر، وتعليقات عن ركانة وأبي جهل."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Musafir fiktif; dua area peta dan arsip",
+          "ar": "مسافر خيالي؛ منطقتان على الخريطة وأرشيف"
+        },
+        "mission": {
+          "id": "Rangkai kartu sebab-akibat pemboikotan dan cari kartu perlindungan di Habasyah; kegiatan bantuan hanya skenario fiksi.",
+          "ar": "رتّب بطاقات أسباب المقاطعة ونتائجها، وابحث عن بطاقة الحماية في الحبشة. أنشطة المساعدة خيالية."
+        },
+        "vocabulary": [
+          {
+            "id": "pemboikotan",
+            "ar": "مُقَاطَعَةٌ"
+          },
+          {
+            "id": "raja",
+            "ar": "مَلِكٌ"
+          },
+          {
+            "id": "pertolongan",
+            "ar": "مُسَاعَدَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Siapa yang memberikan penjelasan kepada Raja Habasyah menurut bab ini?",
+            "ar": "مَن قدّم الشرح لملك الحبشة وفق هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Ja'far bin Abi Thalib",
+            "ar": "جعفر بن أبي طالب"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu perlindungan Habasyah",
+          "ar": "بطاقة الأمان في الحبشة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Jangan pastikan angka atau urutan yang berbeda menurut riwayat; tanpa simulasi kelaparan atau penindasan.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch15",
+      "chapter": 15,
+      "world": 5,
+      "title": {
+        "id": "Perjalanan ke Thaif dan sekitarnya",
+        "ar": "الرحلة إلى الطائف وما حولها"
+      },
+      "source": {
+        "printed_pages": [
+          355,
+          376
+        ],
+        "pdf_pages": [
+          368,
+          389
+        ]
+      },
+      "period": {
+        "id": "Masa dakwah sebelum hijrah Madinah",
+        "ar": "فترة الدعوة قبل الهجرة إلى المدينة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Thaif, Najran",
+        "ar": "مكة، الطائف، نجران"
+      },
+      "mission_title": {
+        "id": "Perjalanan penuh ketabahan",
+        "ar": "رحلة الصبر"
+      },
+      "history_cards": [
+        {
+          "id": "ch15-h1",
+          "printed_pages": [
+            355,
+            359
+          ],
+          "pdf_pages": [
+            368,
+            372
+          ],
+          "text": {
+            "id": "Buku menceritakan kedatangan utusan Nasrani Najran, wafatnya Khadijah dan Abu Thalib, pernikahan berikutnya serta perubahan sikap Abu Lahab.",
+            "ar": "يروي الكتاب قدوم وفد من نصارى نجران ووفاة خديجة وأبي طالب والزواج بعد ذلك وتغيّر موقف أبي لهب."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch15-h2",
+          "printed_pages": [
+            360,
+            367
+          ],
+          "pdf_pages": [
+            373,
+            380
+          ],
+          "text": {
+            "id": "Penulis mengisahkan perjalanan ke Thaif, penolakan dan penganiayaan, doa, pertemuan dengan Addas, riwayat tentang jin dan perlindungan Muth'im bin Adi.",
+            "ar": "يسرد المؤلف الرحلة إلى الطائف والرفض والأذى والدعاء ولقاء عدّاس ورواية عن الجن وحماية المطعم بن عدي."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch15-h3",
+          "printed_pages": [
+            369,
+            376
+          ],
+          "pdf_pages": [
+            382,
+            389
+          ],
+          "text": {
+            "id": "Bab juga membahas kedatangan Thufail ad-Dausi, masuk Islamnya, dan ulasan tentang riwayat wafatnya Abu Thalib serta Abdul Muthallib.",
+            "ar": "يتناول الفصل قدوم الطفيل الدوسي وإسلامه، وتعليقات على روايات وفاة أبي طالب وعبد المطلب."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu fiktif; peta Thaif dan ruang refleksi",
+          "ar": "مرشد خيالي؛ خريطة الطائف وركن التأمّل"
+        },
+        "mission": {
+          "id": "Temukan catatan tempat dan tokoh, kemudian pilih kalimat sopan untuk menawarkan bantuan dalam skenario rekaan.",
+          "ar": "اعثر على بطاقات الأماكن والأشخاص، ثم اختر عبارة مهذبة لعرض المساعدة في موقف خيالي."
+        },
+        "vocabulary": [
+          {
+            "id": "doa",
+            "ar": "دُعَاءٌ"
+          },
+          {
+            "id": "sabar",
+            "ar": "صَبْرٌ"
+          },
+          {
+            "id": "bantuan",
+            "ar": "عَوْنٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Ke kota mana perjalanan yang menjadi fokus bab ini?",
+            "ar": "إلى أيّ مدينة كانت الرحلة موضوع هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Thaif",
+            "ar": "الطائف"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Catatan perjalanan Thaif",
+          "ar": "سجل رحلة الطائف"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Perbedaan riwayat keagamaan dicatat; tanpa adegan kekerasan atau visualisasi jin.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch16",
+      "chapter": 16,
+      "world": 5,
+      "title": {
+        "id": "Isra dan Mikraj",
+        "ar": "الإسراء والمعراج"
+      },
+      "source": {
+        "printed_pages": [
+          377,
+          394
+        ],
+        "pdf_pages": [
+          390,
+          407
+        ]
+      },
+      "period": {
+        "id": "Sebelum hijrah; waktu diperselisihkan",
+        "ar": "قبل الهجرة؛ توقيته محل خلاف"
+      },
+      "historical_locations": {
+        "id": "Makkah, Baitul Maqdis (narasi)",
+        "ar": "مكة، بيت المقدس (سرد)"
+      },
+      "mission_title": {
+        "id": "Memahami perjalanan malam",
+        "ar": "فهم رحلة الليل"
+      },
+      "history_cards": [
+        {
+          "id": "ch16-h1",
+          "printed_pages": [
+            377,
+            387
+          ],
+          "pdf_pages": [
+            390,
+            400
+          ],
+          "text": {
+            "id": "Buku menjelaskan makna Isra sebagai perjalanan malam dari Masjidil Haram ke Masjidil Aqsa, dan Mikraj sebagai perjalanan naik. Penulis juga membahas dalil, keadaan peristiwa dan perbedaan pendapat waktunya.",
+            "ar": "يشرح الكتاب الإسراء بأنه رحلة ليلية من المسجد الحرام إلى المسجد الأقصى، والمعراج بأنه عروج. ويناقش الأدلة وكيفية الحدث والخلاف في توقيته."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch16-h2",
+          "printed_pages": [
+            387,
+            394
+          ],
+          "pdf_pages": [
+            400,
+            407
+          ],
+          "text": {
+            "id": "Penulis memaparkan tanggapan sejumlah tokoh Quraisy, keyakinan Abu Bakar, intisari peristiwa, kaitannya dengan salat dan perbedaan beberapa jalur riwayat.",
+            "ar": "يعرض المؤلف ردود بعض زعماء قريش وتصديق أبي بكر وخلاصة الحدث وصلته بالصلاة واختلاف بعض طرق الرواية."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu arsip fiktif; galeri narasi",
+          "ar": "مرشد أرشيف خيالي؛ معرض سردي"
+        },
+        "mission": {
+          "id": "Cocokkan istilah Isra dan Mikraj dengan makna, serta tandai informasi waktu sebagai diperselisihkan. Tidak ada perjalanan sakral yang dimainkan.",
+          "ar": "طابق مصطلحي الإسراء والمعراج مع معناهما، وميّز أن توقيت الحدث محل خلاف. لا تمثيل للرحلة المقدّسة."
+        },
+        "vocabulary": [
+          {
+            "id": "malam",
+            "ar": "لَيْلٌ"
+          },
+          {
+            "id": "salat",
+            "ar": "صَلَاةٌ"
+          },
+          {
+            "id": "masjid",
+            "ar": "مَسْجِدٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa tempat tujuan Isra yang disebut dalam buku?",
+            "ar": "ما وجهة الإسراء المذكورة في الكتاب؟"
+          },
+          "answer": {
+            "id": "Masjidil Aqsa",
+            "ar": "المسجد الأقصى"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu makna Isra Mikraj",
+          "ar": "بطاقة معنى الإسراء والمعراج"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak menentukan tanggal pasti atau membuat simulasi langit, Nabi, atau makhluk suci.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch17",
+      "chapter": 17,
+      "world": 6,
+      "title": {
+        "id": "Perkembangan dakwah menuju Madinah",
+        "ar": "انتشار الدعوة نحو المدينة"
+      },
+      "source": {
+        "printed_pages": [
+          395,
+          418
+        ],
+        "pdf_pages": [
+          408,
+          431
+        ]
+      },
+      "period": {
+        "id": "Menjelang hijrah",
+        "ar": "قبيل الهجرة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Aqabah, Yatsrib",
+        "ar": "مكة، العقبة، يثرب"
+      },
+      "mission_title": {
+        "id": "Jembatan menuju Yatsrib",
+        "ar": "جسر إلى يثرب"
+      },
+      "history_cards": [
+        {
+          "id": "ch17-h1",
+          "printed_pages": [
+            395,
+            401
+          ],
+          "pdf_pages": [
+            408,
+            414
+          ],
+          "text": {
+            "id": "Buku membahas dakwah kepada pendatang dari luar Makkah, rintangan Abu Lahab, Aus dan Khazraj, orang Madinah awal yang beriman dan Baiat Aqabah pertama, serta pengiriman mubalig.",
+            "ar": "يتناول الكتاب الدعوة للوافدين إلى مكة ومعارضة أبي لهب والأوس والخزرج وأوائل المؤمنين من المدينة وبيعة العقبة الأولى وإرسال المبلّغ."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch17-h2",
+          "printed_pages": [
+            402,
+            418
+          ],
+          "pdf_pages": [
+            415,
+            431
+          ],
+          "text": {
+            "id": "Baiat Aqabah kedua, pemilihan pengawas, persiapan perpindahan Muslim ke Madinah, serta pembahasan surah dan kandungan ayat Makkiyah melengkapi bab.",
+            "ar": "تكمّل الفصل بيعة العقبة الثانية واختيار النقباء واستعداد المسلمين للانتقال إلى المدينة، وعرض السور المكية ومضامينها."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Musafir dan guru fiktif; peta Makkah–Yatsrib",
+          "ar": "مسافر ومعلّم خياليان؛ خريطة مكة ويثرب"
+        },
+        "mission": {
+          "id": "Urutkan kartu dua Baiat Aqabah dan pengiriman mubalig; cocokkan tempat dan istilah.",
+          "ar": "رتّب بطاقات بيعتي العقبة وإرسال المبلّغ، وطابق الأماكن والمصطلحات."
+        },
+        "vocabulary": [
+          {
+            "id": "baiat",
+            "ar": "بَيْعَةٌ"
+          },
+          {
+            "id": "kota",
+            "ar": "مَدِينَةٌ"
+          },
+          {
+            "id": "guru",
+            "ar": "مُعَلِّمٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Ada berapa Baiat Aqabah utama yang dibahas?",
+            "ar": "كم بيعة رئيسية للعقبة يتناولها الفصل؟"
+          },
+          "answer": {
+            "id": "Dua",
+            "ar": "اثنتان"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu Aqabah",
+          "ar": "بطاقة العقبة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Urutan surah dan rincian baiat mengikuti uraian penulis; tidak memerankan ikrar historis.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch18",
+      "chapter": 18,
+      "world": 6,
+      "title": {
+        "id": "Hijrah Nabi Muhammad ﷺ",
+        "ar": "هجرة النبي محمد ﷺ"
+      },
+      "source": {
+        "printed_pages": [
+          419,
+          454
+        ],
+        "pdf_pages": [
+          432,
+          467
+        ]
+      },
+      "period": {
+        "id": "Peralihan Makkah ke Madinah",
+        "ar": "الانتقال من مكة إلى المدينة"
+      },
+      "historical_locations": {
+        "id": "Makkah, Gua Tsur, Madinah",
+        "ar": "مكة، غار ثور، المدينة"
+      },
+      "mission_title": {
+        "id": "Menelusuri jejak hijrah",
+        "ar": "تتبّع آثار الهجرة"
+      },
+      "history_cards": [
+        {
+          "id": "ch18-h1",
+          "printed_pages": [
+            419,
+            429
+          ],
+          "pdf_pages": [
+            432,
+            442
+          ],
+          "text": {
+            "id": "Penulis menjelaskan makna hijrah, persiapan kaum Muslimin di Madinah, situasi di Makkah dan rapat pemuka Quraisy yang menentang dakwah.",
+            "ar": "يشرح المؤلف معنى الهجرة واستعداد المسلمين في المدينة والأوضاع في مكة واجتماع زعماء قريش المعارضين للدعوة."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch18-h2",
+          "printed_pages": [
+            430,
+            445
+          ],
+          "pdf_pages": [
+            443,
+            458
+          ],
+          "text": {
+            "id": "Buku menceritakan keberangkatan Nabi ﷺ, persinggahan di Gua Tsur bersama Abu Bakar, dukungan para sahabat, perjalanan menuju Madinah serta berbagai riwayat kejadian dalam perjalanan.",
+            "ar": "يروي الكتاب خروج النبي ﷺ ومكوثه في غار ثور مع أبي بكر ومساندة الصحابة والرحلة إلى المدينة وروايات أحداث الطريق."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch18-h3",
+          "printed_pages": [
+            446,
+            454
+          ],
+          "pdf_pages": [
+            459,
+            467
+          ],
+          "text": {
+            "id": "Penulis menguraikan hikmah hijrah, penerapan perintah hijrah menurut pandangannya, serta pentingnya keikhlasan.",
+            "ar": "يعرض المؤلف حِكَم الهجرة وتطبيق الأمر بها وفق رؤيته وأهمية الإخلاص."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu peta fiktif; titik Makkah, Tsur dan Madinah",
+          "ar": "مرشد خريطة خيالي؛ مكة وثور والمدينة"
+        },
+        "mission": {
+          "id": "Susun peta skematis perjalanan tanpa mengubah sejarah, lalu cocokkan kata lokasi dan kendaraan.",
+          "ar": "رتّب خريطة تقريبية للرحلة دون تغيير التاريخ، ثم طابق كلمات الأماكن ووسائل النقل."
+        },
+        "vocabulary": [
+          {
+            "id": "jalan",
+            "ar": "طَرِيقٌ"
+          },
+          {
+            "id": "gua",
+            "ar": "غَارٌ"
+          },
+          {
+            "id": "unta betina",
+            "ar": "نَاقَةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa nama gua yang dibahas dalam perjalanan hijrah?",
+            "ar": "ما اسم الغار المذكور في رحلة الهجرة؟"
+          },
+          "answer": {
+            "id": "Gua Tsur",
+            "ar": "غار ثور"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Peta jejak hijrah",
+          "ar": "خريطة آثار الهجرة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Peta hanya urutan lokasi, bukan rekonstruksi rute; rincian pengejaran tidak dibuat mekanik.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch19",
+      "chapter": 19,
+      "world": 6,
+      "title": {
+        "id": "Kedatangan di Madinah",
+        "ar": "الوصول إلى المدينة"
+      },
+      "source": {
+        "printed_pages": [
+          455,
+          486
+        ],
+        "pdf_pages": [
+          468,
+          499
+        ]
+      },
+      "period": {
+        "id": "Awal kehidupan di Madinah",
+        "ar": "بداية الحياة في المدينة"
+      },
+      "historical_locations": {
+        "id": "Quba, Madinah",
+        "ar": "قباء، المدينة"
+      },
+      "mission_title": {
+        "id": "Membangun kehidupan bersama",
+        "ar": "بناء الحياة المشتركة"
+      },
+      "history_cards": [
+        {
+          "id": "ch19-h1",
+          "printed_pages": [
+            455,
+            467
+          ],
+          "pdf_pages": [
+            468,
+            480
+          ],
+          "text": {
+            "id": "Buku menceritakan wahyu terkait hijrah, kedatangan di Quba, salat Jumat, sambutan Anshar di Madinah, tempat tinggal di rumah Abu Ayyub dan pendirian masjid.",
+            "ar": "يروي الكتاب ما نزل من الوحي المتعلق بالهجرة والوصول إلى قباء وصلاة الجمعة واستقبال الأنصار في المدينة والإقامة عند أبي أيوب وبناء المسجد."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch19-h2",
+          "printed_pages": [
+            467,
+            474
+          ],
+          "pdf_pages": [
+            480,
+            487
+          ],
+          "text": {
+            "id": "Perubahan lingkungan, persaudaraan Muslim, riwayat awal azan dan ikamah, serta perkembangan komunitas menjadi bahasan berikutnya.",
+            "ar": "يتناول الكتاب بعد ذلك تغيّر البيئة والمؤاخاة بين المسلمين وروايات بداية الأذان والإقامة ونموّ المجتمع."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch19-h3",
+          "printed_pages": [
+            475,
+            486
+          ],
+          "pdf_pages": [
+            488,
+            499
+          ],
+          "text": {
+            "id": "Buku memuat perjanjian perdamaian dengan kelompok Yahudi di Madinah, termasuk kebebasan menjalankan agama dan tanggung jawab bersama, serta ketegangan yang dibahas penulis.",
+            "ar": "يعرض الكتاب اتفاق السلام مع جماعات يهودية في المدينة، بما فيه حرية ممارسة الدين والمسؤوليات المشتركة، والتوترات التي يناقشها المؤلف."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Penduduk dan pengrajin fiktif; Quba dan galeri Madinah",
+          "ar": "ساكن وحرفي خياليان؛ قباء ومعرض المدينة"
+        },
+        "mission": {
+          "id": "Cocokkan kartu tanggung jawab bersama dengan isi ringkasan perjanjian; temukan kartu persaudaraan dan masjid.",
+          "ar": "طابق بطاقات المسؤوليات المشتركة مع ملخص الاتفاق، واعثر على بطاقتي المؤاخاة والمسجد."
+        },
+        "vocabulary": [
+          {
+            "id": "masjid",
+            "ar": "مَسْجِدٌ"
+          },
+          {
+            "id": "persaudaraan",
+            "ar": "أُخُوَّةٌ"
+          },
+          {
+            "id": "perjanjian",
+            "ar": "عَهْدٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa prinsip mengenai agama yang disebut dalam ringkasan perjanjian?",
+            "ar": "ما المبدأ المتعلق بالدين في ملخص الاتفاق؟"
+          },
+          "answer": {
+            "id": "Kebebasan menjalankan agama masing-masing",
+            "ar": "حرية كل جماعة في ممارسة دينها"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu kehidupan bersama",
+          "ar": "بطاقة الحياة المشتركة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Fokus perjanjian dan konteks tokoh tertentu; hindari stereotip agama. Visual arsitektur merupakan interpretasi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch20",
+      "chapter": 20,
+      "world": 7,
+      "title": {
+        "id": "Perdebatan keagamaan di Madinah",
+        "ar": "النقاشات الدينية في المدينة"
+      },
+      "source": {
+        "printed_pages": [
+          487,
+          507
+        ],
+        "pdf_pages": [
+          500,
+          520
+        ]
+      },
+      "period": {
+        "id": "Masa Madinah; arsip tematik",
+        "ar": "فترة المدينة؛ أرشيف موضوعي"
+      },
+      "historical_locations": {
+        "id": "Madinah",
+        "ar": "المدينة"
+      },
+      "mission_title": {
+        "id": "Belajar membaca perbedaan",
+        "ar": "تعلّم فهم الاختلاف"
+      },
+      "history_cards": [
+        {
+          "id": "ch20-h1",
+          "printed_pages": [
+            487,
+            497
+          ],
+          "pdf_pages": [
+            500,
+            510
+          ],
+          "text": {
+            "id": "Bab ini menghimpun riwayat pertanyaan dan ejekan sejumlah pendeta atau tokoh Yahudi kepada Nabi ﷺ, seperti Rafi' bin Huraimilah, Wahab bin Zaid dan tokoh lain yang disebut penulis.",
+            "ar": "يجمع الفصل روايات أسئلة وسخرية صدرت عن عدد من رجال الدين أو الشخصيات اليهودية تجاه النبي ﷺ، مثل رافع بن حريملة ووهب بن زيد وغيرهما ممن ذكرهم المؤلف."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch20-h2",
+          "printed_pages": [
+            498,
+            507
+          ],
+          "pdf_pages": [
+            511,
+            520
+          ],
+          "text": {
+            "id": "Penulis melanjutkan pembahasan tokoh dan perdebatan mengenai ketuhanan. Judul bab menyebut Abdullah bin Salam; kisah masuk Islamnya dijelaskan lebih lanjut pada Bab 21.",
+            "ar": "يواصل المؤلف عرض الشخصيات والنقاشات حول الألوهية. ويذكر عنوان الفصل عبد الله بن سلام، وتُعرض قصة إسلامه بتفصيل أكبر في الفصل الحادي والعشرين."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Guru fiktif; arsip dialog",
+          "ar": "معلّم خيالي؛ أرشيف الحوار"
+        },
+        "mission": {
+          "id": "Bedakan kartu pertanyaan, ejekan dan pembahasan penulis; latih bahasa sopan saat berbeda pendapat dalam dialog rekaan.",
+          "ar": "ميّز بين بطاقات السؤال والسخرية وشرح المؤلف، وتدرّب على لغة مهذبة عند الاختلاف في حوار خيالي."
+        },
+        "vocabulary": [
+          {
+            "id": "dialog",
+            "ar": "حِوَارٌ"
+          },
+          {
+            "id": "perbedaan",
+            "ar": "اِخْتِلَافٌ"
+          },
+          {
+            "id": "menghormati",
+            "ar": "اِحْتِرَامٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apakah tindakan tokoh tertentu boleh dianggap sifat semua penganut agamanya?",
+            "ar": "هل يجوز تعميم أفعال أفراد على جميع أتباع دينهم؟"
+          },
+          "answer": {
+            "id": "Tidak",
+            "ar": "لا"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu etika dialog",
+          "ar": "بطاقة آداب الحوار"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Pertanyaan refleksi adalah adaptasi; jangan jadikan identitas agama sebagai kategori musuh atau target.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch21",
+      "chapter": 21,
+      "world": 7,
+      "title": {
+        "id": "Persatuan Madinah dan utusan Najran",
+        "ar": "وحدة المدينة ووفد نجران"
+      },
+      "source": {
+        "printed_pages": [
+          508,
+          536
+        ],
+        "pdf_pages": [
+          521,
+          549
+        ]
+      },
+      "period": {
+        "id": "Arsip tematik masa Madinah",
+        "ar": "أرشيف موضوعي لفترة المدينة"
+      },
+      "historical_locations": {
+        "id": "Madinah, Najran",
+        "ar": "المدينة، نجران"
+      },
+      "mission_title": {
+        "id": "Merawat persatuan",
+        "ar": "الحفاظ على الوحدة"
+      },
+      "history_cards": [
+        {
+          "id": "ch21-h1",
+          "printed_pages": [
+            508,
+            521
+          ],
+          "pdf_pages": [
+            521,
+            534
+          ],
+          "text": {
+            "id": "Buku membahas hubungan Aus dan Khazraj, upaya tokoh-tokoh tertentu memecah persatuan, berbagai peristiwa yang ditafsirkan penulis sebagai ujian, serta wahyu yang dikaitkan dengannya.",
+            "ar": "يناقش الكتاب علاقة الأوس والخزرج ومحاولات أشخاص معيّنين تفريقهما وأحداثًا يفسّرها المؤلف على أنها ابتلاء، وما يربطه بها من الوحي."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch21-h2",
+          "printed_pages": [
+            522,
+            529
+          ],
+          "pdf_pages": [
+            535,
+            542
+          ],
+          "text": {
+            "id": "Penulis menguraikan kunjungan utusan Nasrani Najran, perdebatan, ajakan mubahalah dan penolakan utusan terhadap ajakan tersebut.",
+            "ar": "يعرض المؤلف زيارة وفد نصارى نجران والنقاش والدعوة إلى المباهلة وامتناع الوفد عنها."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch21-h3",
+          "printed_pages": [
+            530,
+            536
+          ],
+          "pdf_pages": [
+            543,
+            549
+          ],
+          "text": {
+            "id": "Kisah masuk Islamnya Abdullah bin Salam disusul penjelasan dan refleksi penulis tentang penerimaan serta penolakan terhadap kebenaran.",
+            "ar": "تأتي قصة إسلام عبد الله بن سلام، ثم شرح المؤلف وتأمّلاته في قبول الحق ورفضه."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Guru dan penduduk fiktif; arsip komunitas",
+          "ar": "معلّم وساكن خياليان؛ أرشيف المجتمع"
+        },
+        "mission": {
+          "id": "Pasangkan kelompok atau tokoh dengan catatan peristiwa, lalu pilih ungkapan menjaga persatuan dalam skenario fiktif.",
+          "ar": "طابق الجماعات أو الشخصيات مع بطاقات الأحداث، ثم اختر عبارة تحافظ على الوحدة في موقف خيالي."
+        },
+        "vocabulary": [
+          {
+            "id": "persatuan",
+            "ar": "وَحْدَةٌ"
+          },
+          {
+            "id": "delegasi",
+            "ar": "وَفْدٌ"
+          },
+          {
+            "id": "perdamaian",
+            "ar": "صُلْحٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Dari mana utusan Nasrani yang dibahas dalam bab ini berasal?",
+            "ar": "من أين جاء الوفد المسيحي المذكور في هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Najran",
+            "ar": "نجران"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Catatan persatuan",
+          "ar": "سجل الوحدة"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Bab tematik bukan bukti semua peristiwa terjadi berturutan. Sajikan peristiwa spesifik dan atribusi, tanpa generalisasi agama.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch22",
+      "chapter": 22,
+      "world": 7,
+      "title": {
+        "id": "Pembahasan jihad",
+        "ar": "بحث الجهاد"
+      },
+      "source": {
+        "printed_pages": [
+          537,
+          561
+        ],
+        "pdf_pages": [
+          550,
+          574
+        ]
+      },
+      "period": {
+        "id": "Arsip tematik masa Madinah",
+        "ar": "أرشيف موضوعي لفترة المدينة"
+      },
+      "historical_locations": {
+        "id": "Ruang pengetahuan Madinah (fiksi)",
+        "ar": "غرفة المعرفة في المدينة (خيالية)"
+      },
+      "mission_title": {
+        "id": "Memahami istilah dan konteks",
+        "ar": "فهم المصطلحات والسياق"
+      },
+      "history_cards": [
+        {
+          "id": "ch22-h1",
+          "printed_pages": [
+            537,
+            546
+          ],
+          "pdf_pages": [
+            550,
+            559
+          ],
+          "text": {
+            "id": "Bab ini menjelaskan pengertian jihad menurut bahasa dan syariat sebagaimana dirumuskan penulis, termasuk pembahasan melawan hawa nafsu, godaan, penganiayaan dan konflik.",
+            "ar": "يشرح الفصل معنى الجهاد لغةً وشرعًا وفق صياغة المؤلف، بما في ذلك مجاهدة النفس والوسوسة ومواجهة الظلم والنزاع."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch22-h2",
+          "printed_pages": [
+            547,
+            558
+          ],
+          "pdf_pages": [
+            560,
+            571
+          ],
+          "text": {
+            "id": "Penulis membahas pandangannya tentang penyebaran Islam, tujuan jihad, pertahanan masyarakat, jenis peperangan serta uraian kewajiban dalam pandangan keagamaannya.",
+            "ar": "يناقش المؤلف رأيه في انتشار الإسلام ومقاصد الجهاد والدفاع عن المجتمع وأنواع الحروب والواجبات وفق رؤيته الدينية."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch22-h3",
+          "printed_pages": [
+            559,
+            561
+          ],
+          "pdf_pages": [
+            572,
+            574
+          ],
+          "text": {
+            "id": "Penutup mencatat wafatnya beberapa tokoh serta kelahiran Abdullah bin Zubair.",
+            "ar": "تسجّل خاتمة الفصل وفاة عدد من الشخصيات وولادة عبد الله بن الزبير."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Guru fiktif; arsip istilah",
+          "ar": "معلّم خيالي؛ أرشيف المصطلحات"
+        },
+        "mission": {
+          "id": "Pilah kartu definisi dan konteks historis; dalam latihan kehidupan sehari-hari pilih tindakan pengendalian diri, bukan pertarungan.",
+          "ar": "صنّف بطاقات التعريف والسياق التاريخي، واختر في تمرين يومي ضبط النفس بدل القتال."
+        },
+        "vocabulary": [
+          {
+            "id": "diri",
+            "ar": "نَفْسٌ"
+          },
+          {
+            "id": "sabar",
+            "ar": "صَبْرٌ"
+          },
+          {
+            "id": "usaha",
+            "ar": "جُهْدٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Apa salah satu aspek jihad yang dibahas penulis selain konflik fisik?",
+            "ar": "ما أحد جوانب الجهاد التي يناقشها المؤلف غير القتال؟"
+          },
+          "answer": {
+            "id": "Melawan hawa nafsu",
+            "ar": "مجاهدة النفس"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Kartu pemahaman istilah",
+          "ar": "بطاقة فهم المصطلحات"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Tidak ada misi serangan, instruksi taktik, glorifikasi perang atau ajakan memusuhi kelompok modern; pandangan fikih diberi atribusi.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    },
+    {
+      "id": "ch23",
+      "chapter": 23,
+      "world": 7,
+      "title": {
+        "id": "Peristiwa penting masa awal Madinah",
+        "ar": "أحداث مهمة في بداية العهد المدني"
+      },
+      "source": {
+        "printed_pages": [
+          562,
+          586
+        ],
+        "pdf_pages": [
+          575,
+          599
+        ]
+      },
+      "period": {
+        "id": "Masa awal Madinah",
+        "ar": "بداية العهد المدني"
+      },
+      "historical_locations": {
+        "id": "Madinah, Makkah, Baitul Maqdis",
+        "ar": "المدينة، مكة، بيت المقدس"
+      },
+      "mission_title": {
+        "id": "Menutup perjalanan waktu",
+        "ar": "ختام رحلة الزمن"
+      },
+      "history_cards": [
+        {
+          "id": "ch23-h1",
+          "printed_pages": [
+            562,
+            568
+          ],
+          "pdf_pages": [
+            575,
+            581
+          ],
+          "text": {
+            "id": "Buku mencatat beberapa ekspedisi dan peristiwa konflik awal, termasuk Waddan, Buwath, Usyairah dan Badar pertama sebagaimana dinamai penulis. Materi ini dibaca sebagai catatan sejarah, bukan simulasi perang.",
+            "ar": "يسجّل الكتاب عددًا من السرايا وأحداث النزاع المبكرة، ومنها ودّان وبواط والعشيرة وبدر الأولى كما يسميها المؤلف. وتُقرأ بوصفها سجلًا تاريخيًّا لا محاكاة للحرب."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch23-h2",
+          "printed_pages": [
+            569,
+            576
+          ],
+          "pdf_pages": [
+            582,
+            589
+          ],
+          "text": {
+            "id": "Pembahasan beralih ke perubahan arah kiblat, perintah puasa Ramadan, zakat fitrah, zakat mal dan permulaan salat hari raya.",
+            "ar": "ينتقل العرض إلى تحويل القبلة وفرض صيام رمضان وزكاة الفطر وزكاة المال وبداية صلاة العيد."
+          },
+          "type": "source_paraphrase"
+        },
+        {
+          "id": "ch23-h3",
+          "printed_pages": [
+            577,
+            586
+          ],
+          "pdf_pages": [
+            590,
+            599
+          ],
+          "text": {
+            "id": "Penulis membahas ketegangan yang menyertai perubahan kiblat dan berbagai peringatan keagamaan. Pemain menutup jurnal perjalanan dengan merangkum perubahan kehidupan masyarakat.",
+            "ar": "يناقش المؤلف التوترات المصاحبة لتحويل القبلة والتنبيهات الدينية المختلفة. ويختتم اللاعب سجل رحلته بتلخيص التحوّلات في حياة المجتمع."
+          },
+          "type": "source_paraphrase"
+        }
+      ],
+      "gameplay": {
+        "fictional_npc_and_area": {
+          "id": "Pemandu fiktif; galeri ibadah dan arsip Madinah",
+          "ar": "مرشد خيالي؛ معرض العبادات وأرشيف المدينة"
+        },
+        "mission": {
+          "id": "Cocokkan istilah ibadah, urutkan kartu pembahasan, lalu buka portal akhir setelah misi pengetahuan selesai.",
+          "ar": "طابق مصطلحات العبادات ورتّب بطاقات الموضوعات، ثم افتح البوابة الأخيرة بعد إكمال مهمة المعرفة."
+        },
+        "vocabulary": [
+          {
+            "id": "kiblat",
+            "ar": "قِبْلَةٌ"
+          },
+          {
+            "id": "puasa",
+            "ar": "صَوْمٌ"
+          },
+          {
+            "id": "zakat",
+            "ar": "زَكَاةٌ"
+          }
+        ],
+        "challenge": {
+          "question": {
+            "id": "Ke arah mana kiblat berubah menurut bab ini?",
+            "ar": "إلى أيّ جهة تحوّلت القبلة وفق هذا الفصل؟"
+          },
+          "answer": {
+            "id": "Ka'bah di Makkah",
+            "ar": "الكعبة في مكة"
+          },
+          "type": "short_answer_or_reflection"
+        },
+        "collectible": {
+          "id": "Jurnal perjalanan lengkap",
+          "ar": "سجل الرحلة الكامل"
+        },
+        "xp": 50,
+        "unlock_condition": "all_history_cards_viewed_and_mission_validated_and_challenge_passed",
+        "type": "fictional_learning_design"
+      },
+      "editorial_note_id": "Jangan menyamakan Badar pertama dengan peristiwa Badar besar; bagian konflik tanpa aksi kekerasan. Ibadah bukan objek permainan olok-olok.",
+      "review_status": "draft_needs_subchapter_and_arabic_review"
+    }
+  ]
+}

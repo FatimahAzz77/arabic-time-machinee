@@ -1,0 +1,2346 @@
+[
+ {
+  "id": "area_w01_market",
+  "worldId": "world_01",
+  "key": "market",
+  "name": {
+   "id": "Pasar tradisional",
+   "ar": "السُّوقُ",
+   "en": "The Market"
+  },
+  "envAsset": "env_w01_market",
+  "npc": {
+   "id": "npc_01",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w01_market",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_dates_wheat",
+    "vocabId": "vocab_obj_dates_wheat_dates",
+    "name": {
+     "id": "Kurma dan gandum",
+     "ar": "تَمْرٌ وَقَمْحٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w01_settlement",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch01",
+    "missionId": "mission_ch01_01",
+    "itemId": "item_ch01_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w01_settlement",
+  "worldId": "world_01",
+  "key": "settlement",
+  "name": {
+   "id": "Permukiman",
+   "ar": "المَسَاكِنُ",
+   "en": "The Settlement"
+  },
+  "envAsset": "env_w01_settlement",
+  "npc": {
+   "id": "npc_02",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w01_settlement",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_pottery",
+    "vocabId": "vocab_obj_pottery_pottery",
+    "name": {
+     "id": "Tembikar (kendi)",
+     "ar": "فَخَّارٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w01_market",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w01_camp",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w01_camp",
+  "worldId": "world_01",
+  "key": "camp",
+  "name": {
+   "id": "Perkemahan gurun",
+   "ar": "المُخَيَّمُ",
+   "en": "The Desert Camp"
+  },
+  "envAsset": "env_w01_camp",
+  "npc": {
+   "id": "npc_09",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w01_camp",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_water_bag",
+    "vocabId": "vocab_obj_water_bag_waterbag",
+    "name": {
+     "id": "Kantong air (mizwah)",
+     "ar": "قِرْبَةُ المَاءِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w01_settlement",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w01_trade",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w01_trade",
+  "worldId": "world_01",
+  "key": "trade",
+  "name": {
+   "id": "Jalur perdagangan",
+   "ar": "طَرِيقُ التِّجَارَةِ",
+   "en": "The Trade Route"
+  },
+  "envAsset": "env_w01_trade",
+  "npc": {
+   "id": "npc_03",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w01_trade",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_camel",
+    "vocabId": "vocab_obj_camel_camel",
+    "name": {
+     "id": "Unta",
+     "ar": "جَمَلٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w01_camp",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w01_craft",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w01_craft",
+  "worldId": "world_01",
+  "key": "craft",
+  "name": {
+   "id": "Area pertukangan",
+   "ar": "الصِّنَاعَةُ",
+   "en": "The Crafting Area"
+  },
+  "envAsset": "env_w01_craft",
+  "npc": {
+   "id": "npc_04",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w01_craft",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_craft_tools",
+    "vocabId": "vocab_obj_craft_tools_tools",
+    "name": {
+     "id": "Peralatan pertukangan",
+     "ar": "أَدَوَاتُ الحِرَفِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w01_trade",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "area_w02_makkah",
+  "worldId": "world_02",
+  "key": "makkah",
+  "name": {
+   "id": "Permukiman Makkah",
+   "ar": "مَكَّةُ",
+   "en": "Makkah"
+  },
+  "envAsset": "env_w02_makkah",
+  "npc": {
+   "id": "npc_17",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w02_makkah",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_lantern",
+    "vocabId": "vocab_obj_lantern_lantern",
+    "name": {
+     "id": "Lentera sederhana",
+     "ar": "فَانُوسٌ بَسِيطٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w02_bani_saad",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch02",
+    "missionId": "mission_ch02_01",
+    "itemId": "item_ch02_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w02_bani_saad",
+  "worldId": "world_02",
+  "key": "bani_saad",
+  "name": {
+   "id": "Lingkungan Bani Sa'ad",
+   "ar": "بَنُو سَعْدٍ",
+   "en": "Bani Sa'ad"
+  },
+  "envAsset": "env_w02_bani_saad",
+  "npc": {
+   "id": "npc_07",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w02_bani_saad",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_sheep",
+    "vocabId": "vocab_obj_sheep_sheep",
+    "name": {
+     "id": "Domba",
+     "ar": "خَرُوفٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w02_makkah",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w02_grazing",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w02_grazing",
+  "worldId": "world_02",
+  "key": "grazing",
+  "name": {
+   "id": "Padang penggembalaan",
+   "ar": "مَرَاعِي",
+   "en": "Grazing Field"
+  },
+  "envAsset": "env_w02_grazing",
+  "npc": {
+   "id": "npc_20",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w02_grazing",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_staff",
+    "vocabId": "vocab_obj_staff_staff",
+    "name": {
+     "id": "Tongkat musafir",
+     "ar": "عَصَا المُسَافِرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w02_bani_saad",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w02_trade_sham",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w02_trade_sham",
+  "worldId": "world_02",
+  "key": "trade_sham",
+  "name": {
+   "id": "Jalur dagang menuju Syam",
+   "ar": "طَرِيقُ الشَّامِ",
+   "en": "Trade Route to Sham"
+  },
+  "envAsset": "env_w02_trade_sham",
+  "npc": {
+   "id": "npc_01",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w02_trade_sham",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_travel_bag",
+    "vocabId": "vocab_obj_travel_bag_bag",
+    "name": {
+     "id": "Tas perjalanan",
+     "ar": "حَقِيبَةُ السَّفَرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w02_grazing",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w02_kaaba",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch03",
+    "missionId": "mission_ch03_01",
+    "itemId": "item_ch03_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w02_kaaba",
+  "worldId": "world_02",
+  "key": "kaaba",
+  "name": {
+   "id": "Kawasan Ka'bah",
+   "ar": "الكَعْبَةُ",
+   "en": "Ka'bah Area"
+  },
+  "envAsset": "env_w02_kaaba",
+  "npc": {
+   "id": "npc_14",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w02_kaaba",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_cloth_carpet",
+    "vocabId": "vocab_obj_cloth_carpet_carpet",
+    "name": {
+     "id": "Kain dan karpet",
+     "ar": "قُمَاشٌ وَسَجَّادٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w02_trade_sham",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "area_w03_mountain",
+  "worldId": "world_03",
+  "key": "mountain",
+  "name": {
+   "id": "Lingkungan pegunungan",
+   "ar": "بِيئَةُ الجِبَالِ",
+   "en": "Mountain Environment"
+  },
+  "envAsset": "env_w03_mountain",
+  "npc": {
+   "id": "npc_06",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w03_mountain",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_water_bag",
+    "vocabId": "vocab_obj_water_bag_waterbag",
+    "name": {
+     "id": "Kantong air (mizwah)",
+     "ar": "قِرْبَةُ المَاءِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w03_path",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch05",
+    "missionId": "mission_ch05_01",
+    "itemId": "item_ch05_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w03_path",
+  "worldId": "world_03",
+  "key": "path",
+  "name": {
+   "id": "Jalur pendakian",
+   "ar": "طَرِيقُ الصُّعُودِ",
+   "en": "Mountain Path"
+  },
+  "envAsset": "env_w03_path",
+  "npc": {
+   "id": "npc_14",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w03_path",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_staff",
+    "vocabId": "vocab_obj_staff_staff",
+    "name": {
+     "id": "Tongkat musafir",
+     "ar": "عَصَا المُسَافِرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w03_mountain",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w03_archive",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w03_archive",
+  "worldId": "world_03",
+  "key": "archive",
+  "name": {
+   "id": "Ruang arsip pengetahuan",
+   "ar": "أَرْشِيفُ المَعْرِفَةِ",
+   "en": "Knowledge Archive"
+  },
+  "envAsset": "env_w03_archive",
+  "npc": {
+   "id": "npc_15",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w03_archive",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_scroll",
+    "vocabId": "vocab_obj_scroll_paper",
+    "name": {
+     "id": "Gulungan catatan sejarah",
+     "ar": "لَفَافَةُ التَّارِيخِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w03_path",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch04",
+    "missionId": "mission_ch04_01",
+    "itemId": "item_ch04_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w04_streets",
+  "worldId": "world_04",
+  "key": "streets",
+  "name": {
+   "id": "Jalan-jalan Makkah",
+   "ar": "شَوَارِعُ مَكَّةَ",
+   "en": "Streets of Makkah"
+  },
+  "envAsset": "env_w04_streets",
+  "npc": {
+   "id": "npc_17",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w04_streets",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_lantern",
+    "vocabId": "vocab_obj_lantern_lantern",
+    "name": {
+     "id": "Lentera sederhana",
+     "ar": "فَانُوسٌ بَسِيطٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w04_settlement",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch07",
+    "missionId": "mission_ch07_01",
+    "itemId": "item_ch07_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   },
+   {
+    "id": "mobj_ch10",
+    "missionId": "mission_ch10_01",
+    "itemId": "item_ch10_collectible",
+    "x": 55,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w04_settlement",
+  "worldId": "world_04",
+  "key": "settlement",
+  "name": {
+   "id": "Permukiman penduduk",
+   "ar": "مَسَاكِنُ السُّكَّانِ",
+   "en": "Residential Settlement"
+  },
+  "envAsset": "env_w04_settlement",
+  "npc": {
+   "id": "npc_02",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w04_settlement",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_pottery",
+    "vocabId": "vocab_obj_pottery_pottery",
+    "name": {
+     "id": "Tembikar (kendi)",
+     "ar": "فَخَّارٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w04_streets",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w04_courtyard",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch09",
+    "missionId": "mission_ch09_01",
+    "itemId": "item_ch09_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w04_courtyard",
+  "worldId": "world_04",
+  "key": "courtyard",
+  "name": {
+   "id": "Halaman rumah",
+   "ar": "فِنَاءُ البَيْتِ",
+   "en": "House Courtyard"
+  },
+  "envAsset": "env_w04_courtyard",
+  "npc": {
+   "id": "npc_13",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w04_courtyard",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_basket",
+    "vocabId": "vocab_obj_basket_basket",
+    "name": {
+     "id": "Keranjang anyaman",
+     "ar": "سَلَّةٌ مَنْسُوجَةٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w04_settlement",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w04_market",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch06",
+    "missionId": "mission_ch06_01",
+    "itemId": "item_ch06_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w04_market",
+  "worldId": "world_04",
+  "key": "market",
+  "name": {
+   "id": "Pasar Makkah",
+   "ar": "سُوقُ مَكَّةَ",
+   "en": "Makkah Market"
+  },
+  "envAsset": "env_w04_market",
+  "npc": {
+   "id": "npc_12",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w04_market",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_dates_wheat",
+    "vocabId": "vocab_obj_dates_wheat_dates",
+    "name": {
+     "id": "Kurma dan gandum",
+     "ar": "تَمْرٌ وَقَمْحٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w04_courtyard",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch08",
+    "missionId": "mission_ch08_01",
+    "itemId": "item_ch08_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_desert",
+  "worldId": "world_05",
+  "key": "desert",
+  "name": {
+   "id": "Jalur perjalanan gurun",
+   "ar": "طَرِيقُ الصَّحْرَاءِ",
+   "en": "Desert Route"
+  },
+  "envAsset": "env_w05_desert",
+  "npc": {
+   "id": "npc_03",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_desert",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_camel",
+    "vocabId": "vocab_obj_camel_camel",
+    "name": {
+     "id": "Unta",
+     "ar": "جَمَلٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_coast",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch12",
+    "missionId": "mission_ch12_01",
+    "itemId": "item_ch12_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_coast",
+  "worldId": "world_05",
+  "key": "coast",
+  "name": {
+   "id": "Kawasan pesisir",
+   "ar": "المِنْطَقَةُ السَّاحِلِيَّةُ",
+   "en": "Coastal Area"
+  },
+  "envAsset": "env_w05_coast",
+  "npc": {
+   "id": "npc_10",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_coast",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_wooden_boat",
+    "vocabId": "vocab_obj_wooden_boat_boat",
+    "name": {
+     "id": "Kapal kayu",
+     "ar": "سَفِينَةٌ خَشَبِيَّةٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_desert",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w05_habasyah",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch11",
+    "missionId": "mission_ch11_01",
+    "itemId": "item_ch11_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_habasyah",
+  "worldId": "world_05",
+  "key": "habasyah",
+  "name": {
+   "id": "Lingkungan Habasyah",
+   "ar": "الحَبَشَةُ",
+   "en": "Habasyah"
+  },
+  "envAsset": "env_w05_habasyah",
+  "npc": {
+   "id": "npc_19",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_habasyah",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_food_supplies",
+    "vocabId": "vocab_obj_food_supplies_food",
+    "name": {
+     "id": "Bekal makanan",
+     "ar": "زَادُ السَّفَرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_coast",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w05_boycott",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch14",
+    "missionId": "mission_ch14_01",
+    "itemId": "item_ch14_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_boycott",
+  "worldId": "world_05",
+  "key": "boycott",
+  "name": {
+   "id": "Kawasan pemboikotan",
+   "ar": "مِنْطَقَةُ المُقَاطَعَةِ",
+   "en": "Boycott Area"
+  },
+  "envAsset": "env_w05_boycott",
+  "npc": {
+   "id": "npc_02",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_boycott",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_basket",
+    "vocabId": "vocab_obj_basket_basket",
+    "name": {
+     "id": "Keranjang anyaman",
+     "ar": "سَلَّةٌ مَنْسُوجَةٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_habasyah",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w05_thaif",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch13",
+    "missionId": "mission_ch13_01",
+    "itemId": "item_ch13_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_thaif",
+  "worldId": "world_05",
+  "key": "thaif",
+  "name": {
+   "id": "Wilayah Thaif",
+   "ar": "الطَّائِفُ",
+   "en": "Thaif"
+  },
+  "envAsset": "env_w05_thaif",
+  "npc": {
+   "id": "npc_08",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_thaif",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_food_supplies",
+    "vocabId": "vocab_obj_food_supplies_food",
+    "name": {
+     "id": "Bekal makanan",
+     "ar": "زَادُ السَّفَرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_boycott",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w05_isra",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch15",
+    "missionId": "mission_ch15_01",
+    "itemId": "item_ch15_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w05_isra",
+  "worldId": "world_05",
+  "key": "isra",
+  "name": {
+   "id": "Ruang narasi Isra Mikraj",
+   "ar": "غُرْفَةُ سَرْدِ الإِسْرَاءِ وَالمِعْرَاجِ",
+   "en": "Isra Mikraj Narrative Room"
+  },
+  "envAsset": "env_w05_isra",
+  "npc": {
+   "id": "npc_16",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w05_isra",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_travel_map",
+    "vocabId": "vocab_obj_travel_map_map",
+    "name": {
+     "id": "Peta perjalanan",
+     "ar": "خَرِيطَةُ الرِّحْلَةِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w05_thaif",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch16",
+    "missionId": "mission_ch16_01",
+    "itemId": "item_ch16_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w06_hijrah",
+  "worldId": "world_06",
+  "key": "hijrah",
+  "name": {
+   "id": "Jalur hijrah",
+   "ar": "طَرِيقُ الهِجْرَةِ",
+   "en": "The Hijrah Route"
+  },
+  "envAsset": "env_w06_hijrah",
+  "npc": {
+   "id": "npc_14",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_hijrah",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_travel_bag",
+    "vocabId": "vocab_obj_travel_bag_bag",
+    "name": {
+     "id": "Tas perjalanan",
+     "ar": "حَقِيبَةُ السَّفَرِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_thawr",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch18",
+    "missionId": "mission_ch18_01",
+    "itemId": "item_ch18_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w06_thawr",
+  "worldId": "world_06",
+  "key": "thawr",
+  "name": {
+   "id": "Kawasan Gua Tsur",
+   "ar": "غَارُ ثَوْرٍ",
+   "en": "The Cave of Thawr"
+  },
+  "envAsset": "env_w06_thawr",
+  "npc": {
+   "id": "npc_05",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_thawr",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_lantern",
+    "vocabId": "vocab_obj_lantern_lantern",
+    "name": {
+     "id": "Lentera sederhana",
+     "ar": "فَانُوسٌ بَسِيطٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_hijrah",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w06_quba",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w06_quba",
+  "worldId": "world_06",
+  "key": "quba",
+  "name": {
+   "id": "Permukiman Quba",
+   "ar": "قُبَاءُ",
+   "en": "Quba Settlement"
+  },
+  "envAsset": "env_w06_quba",
+  "npc": {
+   "id": "npc_21",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_quba",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_pottery",
+    "vocabId": "vocab_obj_pottery_pottery",
+    "name": {
+     "id": "Tembikar (kendi)",
+     "ar": "فَخَّارٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_thawr",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w06_yatsrib",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch19",
+    "missionId": "mission_ch19_01",
+    "itemId": "item_ch19_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w06_yatsrib",
+  "worldId": "world_06",
+  "key": "yatsrib",
+  "name": {
+   "id": "Kota Yatsrib",
+   "ar": "يَثْرِبُ",
+   "en": "Yatsrib"
+  },
+  "envAsset": "env_w06_yatsrib",
+  "npc": {
+   "id": "npc_17",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_yatsrib",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_cloth_carpet",
+    "vocabId": "vocab_obj_cloth_carpet_carpet",
+    "name": {
+     "id": "Kain dan karpet",
+     "ar": "قُمَاشٌ وَسَجَّادٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_quba",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w06_dates",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch17",
+    "missionId": "mission_ch17_01",
+    "itemId": "item_ch17_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w06_dates",
+  "worldId": "world_06",
+  "key": "dates",
+  "name": {
+   "id": "Perkebunan kurma",
+   "ar": "بَسَاتِينُ النَّخِيلِ",
+   "en": "Date Palm Groves"
+  },
+  "envAsset": "env_w06_dates",
+  "npc": {
+   "id": "npc_18",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_dates",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_dates_wheat",
+    "vocabId": "vocab_obj_dates_wheat_dates",
+    "name": {
+     "id": "Kurma dan gandum",
+     "ar": "تَمْرٌ وَقَمْحٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_yatsrib",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w06_well",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w06_well",
+  "worldId": "world_06",
+  "key": "well",
+  "name": {
+   "id": "Sumur dan lingkungan masyarakat",
+   "ar": "البِئْرُ وَالمُجْتَمَعُ",
+   "en": "The Well and the Community"
+  },
+  "envAsset": "env_w06_well",
+  "npc": {
+   "id": "npc_11",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w06_well",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_well",
+    "vocabId": "vocab_obj_well_well",
+    "name": {
+     "id": "Sumur",
+     "ar": "بِئْرٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w06_dates",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ]
+ },
+ {
+  "id": "area_w07_market",
+  "worldId": "world_07",
+  "key": "market",
+  "name": {
+   "id": "Pasar dan perkebunan",
+   "ar": "السُّوقُ وَالبَسَاتِينُ",
+   "en": "Market and Orchards"
+  },
+  "envAsset": "env_w07_market",
+  "npc": {
+   "id": "npc_01",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_market",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_trade_scale",
+    "vocabId": "vocab_obj_trade_scale_scale",
+    "name": {
+     "id": "Timbangan perdagangan",
+     "ar": "مِيزَانُ التِّجَارَةِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_mosque",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w07_mosque",
+  "worldId": "world_07",
+  "key": "mosque",
+  "name": {
+   "id": "Lingkungan masjid sederhana",
+   "ar": "بِيئَةُ المَسْجِدِ البَسِيطِ",
+   "en": "Simple Masjid Environment"
+  },
+  "envAsset": "env_w07_mosque",
+  "npc": {
+   "id": "npc_04",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_mosque",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_cloth_carpet",
+    "vocabId": "vocab_obj_cloth_carpet_carpet",
+    "name": {
+     "id": "Kain dan karpet",
+     "ar": "قُمَاشٌ وَسَجَّادٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_market",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w07_center",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch23",
+    "missionId": "mission_ch23_01",
+    "itemId": "item_ch23_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w07_center",
+  "worldId": "world_07",
+  "key": "center",
+  "name": {
+   "id": "Pusat kegiatan masyarakat",
+   "ar": "مَرْكَزُ المُجْتَمَعِ",
+   "en": "Community Center"
+  },
+  "envAsset": "env_w07_center",
+  "npc": {
+   "id": "npc_17",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_center",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_basket",
+    "vocabId": "vocab_obj_basket_basket",
+    "name": {
+     "id": "Keranjang anyaman",
+     "ar": "سَلَّةٌ مَنْسُوجَةٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_mosque",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w07_settlement",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch21",
+    "missionId": "mission_ch21_01",
+    "itemId": "item_ch21_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w07_settlement",
+  "worldId": "world_07",
+  "key": "settlement",
+  "name": {
+   "id": "Permukiman Madinah",
+   "ar": "مَسَاكِنُ المَدِينَةِ",
+   "en": "Madinah Settlement"
+  },
+  "envAsset": "env_w07_settlement",
+  "npc": {
+   "id": "npc_02",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_settlement",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_pottery",
+    "vocabId": "vocab_obj_pottery_pottery",
+    "name": {
+     "id": "Tembikar (kendi)",
+     "ar": "فَخَّارٌ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_center",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w07_learning",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ]
+ },
+ {
+  "id": "area_w07_learning",
+  "worldId": "world_07",
+  "key": "learning",
+  "name": {
+   "id": "Area pembelajaran",
+   "ar": "مَجْلِسُ التَّعْلِيمِ",
+   "en": "Learning Area"
+  },
+  "envAsset": "env_w07_learning",
+  "npc": {
+   "id": "npc_06",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_learning",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_vocab_card",
+    "vocabId": "vocab_obj_vocab_card_vocabcard",
+    "name": {
+     "id": "Kartu mufradat Bahasa Arab",
+     "ar": "بِطَاقَةُ المُفْرَدَاتِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_settlement",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   },
+   {
+    "to": "area_w07_archive",
+    "x": 87,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "right"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch20",
+    "missionId": "mission_ch20_01",
+    "itemId": "item_ch20_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ },
+ {
+  "id": "area_w07_archive",
+  "worldId": "world_07",
+  "key": "archive",
+  "name": {
+   "id": "Ruang arsip sejarah",
+   "ar": "أَرْشِيفُ التَّارِيخِ",
+   "en": "Historical Archive"
+  },
+  "envAsset": "env_w07_archive",
+  "npc": {
+   "id": "npc_15",
+   "x": 27,
+   "y": 60,
+   "w": 11,
+   "h": 30
+  },
+  "walkable": {
+   "x1": 6,
+   "y1": 62,
+   "x2": 94,
+   "y2": 92
+  },
+  "start": {
+   "x": 15,
+   "y": 80
+  },
+  "objects": [
+   {
+    "id": "obj_w07_archive",
+    "kind": "vocab",
+    "x": 66,
+    "y": 64,
+    "w": 10,
+    "h": 14,
+    "assetId": "obj_scroll",
+    "vocabId": "vocab_obj_scroll_scroll",
+    "name": {
+     "id": "Gulungan catatan sejarah",
+     "ar": "لَفَافَةُ التَّارِيخِ"
+    },
+    "xp_key": "object"
+   }
+  ],
+  "exits": [
+   {
+    "to": "area_w07_learning",
+    "x": 4,
+    "y": 52,
+    "w": 9,
+    "h": 16,
+    "side": "left"
+   }
+  ],
+  "missionObjects": [
+   {
+    "id": "mobj_ch22",
+    "missionId": "mission_ch22_01",
+    "itemId": "item_ch22_collectible",
+    "x": 44,
+    "y": 66,
+    "w": 9,
+    "h": 13
+   }
+  ]
+ }
+]

@@ -1,0 +1,1391 @@
+[
+ {
+  "id": "mission_ch01_01",
+  "worldId": "world_01",
+  "chapterId": "chapter_01",
+  "areaId": "area_w01_market",
+  "title": {
+   "id": "Jelajahi negeri gurun",
+   "ar": "استكشف أرض الصحراء"
+  },
+  "historicalContext": {
+   "id": "Jazirah Arab sebelum kelahiran Nabi — Sebelum kelahiran Nabi",
+   "ar": "جزيرة العرب قبل مولد النبي ﷺ — قبل مولد النبي ﷺ"
+  },
+  "sourceRef": {
+   "printedPages": [
+    13,
+    61
+   ],
+   "pdfPages": [
+    26,
+    74
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan wilayah dengan kegiatan ekonomi pada tiga titik peta, lalu baca catatan tentang Ka'bah dan Ma'rib.",
+   "ar": "طابق المناطق مع الأنشطة الاقتصادية في ثلاث نقاط على الخريطة، ثم اقرأ ملاحظات عن الكعبة ومأرب."
+  },
+  "npcId": "npc_01",
+  "objects": [
+   {
+    "id": "mobj_ch01",
+    "itemId": "item_ch01_collectible",
+    "name": {
+     "id": "Peta perdagangan",
+     "ar": "خريطة التجارة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch01",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch01_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pedagang fiktif; pasar dan peta gurun",
+   "ar": "تاجر خيالي؛ سوق وخريطة الصحراء"
+  }
+ },
+ {
+  "id": "mission_ch02_01",
+  "worldId": "world_02",
+  "chapterId": "chapter_02",
+  "areaId": "area_w02_makkah",
+  "title": {
+   "id": "Jejak masa kecil",
+   "ar": "آثار الطفولة"
+  },
+  "historicalContext": {
+   "id": "Kelahiran hingga perkawinan — Kehidupan awal, sebelum kenabian",
+   "ar": "من المولد إلى الزواج — الحياة المبكرة قبل النبوة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    62,
+    91
+   ],
+   "pdfPages": [
+    75,
+    104
+   ]
+  },
+  "instructions": {
+   "id": "Susun kartu fase hidup dan temukan arti kata keluarga dan perjalanan. Jangan memainkan peran Nabi.",
+   "ar": "رتّب بطاقات مراحل الحياة وتعرّف على كلمات الأسرة والسفر. لا تؤدِّ دور النبي ﷺ."
+  },
+  "npcId": "npc_17",
+  "objects": [
+   {
+    "id": "mobj_ch02",
+    "itemId": "item_ch02_collectible",
+    "name": {
+     "id": "Catatan perjalanan awal",
+     "ar": "سجل الرحلات المبكرة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch02",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch02_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu fiktif; arsip keluarga dan jalur kafilah",
+   "ar": "مرشد خيالي؛ سجل العائلة وطريق القافلة"
+  }
+ },
+ {
+  "id": "mission_ch03_01",
+  "worldId": "world_02",
+  "chapterId": "chapter_03",
+  "areaId": "area_w02_trade_sham",
+  "title": {
+   "id": "Jejak amanah",
+   "ar": "آثار الأمانة"
+  },
+  "historicalContext": {
+   "id": "Perkawinan hingga kenabian — Sebelum dan awal kenabian",
+   "ar": "من الزواج إلى النبوة — قبل النبوة وبدايتها"
+  },
+  "sourceRef": {
+   "printedPages": [
+    92,
+    116
+   ],
+   "pdfPages": [
+    105,
+    129
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan kartu nilai amanah dan perdamaian dengan catatan Hajar Aswad; susun kata Arab di kios tulisan.",
+   "ar": "طابق بطاقات الأمانة والصلح مع ملاحظات الحجر الأسود، ثم رتّب كلمات عربية في ركن الكتابة."
+  },
+  "npcId": "npc_01",
+  "objects": [
+   {
+    "id": "mobj_ch03",
+    "itemId": "item_ch03_collectible",
+    "name": {
+     "id": "Kartu aksara Arab",
+     "ar": "بطاقة الكتابة العربية"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch03",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch03_collectible"
+  },
+  "prerequisites": [
+   "mission_ch02_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pengrajin dan penjaga arsip fiktif; pasar, arsip Hira",
+   "ar": "حرفي وأمين أرشيف خياليان؛ السوق وأرشيف حراء"
+  }
+ },
+ {
+  "id": "mission_ch04_01",
+  "worldId": "world_03",
+  "chapterId": "chapter_04",
+  "areaId": "area_w03_archive",
+  "title": {
+   "id": "Perpustakaan lintas sumber",
+   "ar": "مكتبة المصادر"
+  },
+  "historicalContext": {
+   "id": "Kitab terdahulu dalam pembahasan penulis — Arsip tematik, bukan peristiwa berurutan",
+   "ar": "الكتب الدينية السابقة في عرض المؤلف — أرشيف موضوعي لا حدث زمني"
+  },
+  "sourceRef": {
+   "printedPages": [
+    117,
+    140
+   ],
+   "pdfPages": [
+    130,
+    153
+   ]
+  },
+  "instructions": {
+   "id": "Kelompokkan kartu rujukan menurut kitabnya dan bedakan judul sumber dengan interpretasi penulis.",
+   "ar": "صنّف بطاقات المراجع بحسب الكتب وميّز بين عنوان المصدر وتفسير المؤلف."
+  },
+  "npcId": "npc_15",
+  "objects": [
+   {
+    "id": "mobj_ch04",
+    "itemId": "item_ch04_collectible",
+    "name": {
+     "id": "Kartu sumber",
+     "ar": "بطاقة المصادر"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch04",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch04_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penjaga perpustakaan fiktif",
+   "ar": "أمين مكتبة خيالي"
+  }
+ },
+ {
+  "id": "mission_ch05_01",
+  "worldId": "world_03",
+  "chapterId": "chapter_05",
+  "areaId": "area_w03_mountain",
+  "title": {
+   "id": "Awal sebuah risalah",
+   "ar": "بداية الرسالة"
+  },
+  "historicalContext": {
+   "id": "Wahyu — Awal kenabian",
+   "ar": "الوحي — بداية النبوة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    141,
+    168
+   ],
+   "pdfPages": [
+    154,
+    181
+   ]
+  },
+  "instructions": {
+   "id": "Temukan kartu definisi dan urutkan narasi awal wahyu tanpa memerankan peristiwa sakral.",
+   "ar": "اعثر على بطاقات التعريف ورتّب سرد بداية الوحي دون تمثيل الحدث المقدّس."
+  },
+  "npcId": "npc_06",
+  "objects": [
+   {
+    "id": "mobj_ch05",
+    "itemId": "item_ch05_collectible",
+    "name": {
+     "id": "Kartu pengertian wahyu",
+     "ar": "بطاقة معنى الوحي"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch05",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch05_collectible"
+  },
+  "prerequisites": [
+   "mission_ch04_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": true,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu arsip fiktif; panorama Hira",
+   "ar": "مرشد أرشيف خيالي؛ منظر حراء"
+  }
+ },
+ {
+  "id": "mission_ch06_01",
+  "worldId": "world_04",
+  "chapterId": "chapter_06",
+  "areaId": "area_w04_courtyard",
+  "title": {
+   "id": "Pesan pertama",
+   "ar": "الرسالة الأولى"
+  },
+  "historicalContext": {
+   "id": "Dakwah kepada keluarga dan kerabat — Awal dakwah di Makkah",
+   "ar": "الدعوة إلى الأسرة والأقارب — بداية الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    169,
+    185
+   ],
+   "pdfPages": [
+    182,
+    198
+   ]
+  },
+  "instructions": {
+   "id": "Urutkan dua fase dakwah dan cocokkan kosakata keluarga; baca catatan rintangan awal.",
+   "ar": "رتّب مرحلتي الدعوة وطابق كلمات القرابة، ثم اقرأ ملاحظات عن العقبات الأولى."
+  },
+  "npcId": "npc_13",
+  "objects": [
+   {
+    "id": "mobj_ch06",
+    "itemId": "item_ch06_collectible",
+    "name": {
+     "id": "Catatan fase dakwah",
+     "ar": "سجل مراحل الدعوة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch06",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch06_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penduduk fiktif; ruang arsip Makkah",
+   "ar": "ساكن خيالي؛ أرشيف مكة"
+  }
+ },
+ {
+  "id": "mission_ch07_01",
+  "worldId": "world_04",
+  "chapterId": "chapter_07",
+  "areaId": "area_w04_streets",
+  "title": {
+   "id": "Tetap teguh",
+   "ar": "الثبات"
+  },
+  "historicalContext": {
+   "id": "Rintangan dan penganiayaan di Makkah — Masa dakwah Makkah",
+   "ar": "العقبات والأذى في مكة — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    186,
+    201
+   ],
+   "pdfPages": [
+    199,
+    214
+   ]
+  },
+  "instructions": {
+   "id": "Kelompokkan catatan rintangan menjadi ejekan, ancaman, dan penganiayaan; pilih respons yang damai dalam skenario fiksi.",
+   "ar": "صنّف بطاقات العقبات إلى سخرية وتهديد وأذى، واختر ردًّا سلميًّا في موقف خيالي."
+  },
+  "npcId": "npc_17",
+  "objects": [
+   {
+    "id": "mobj_ch07",
+    "itemId": "item_ch07_collectible",
+    "name": {
+     "id": "Kartu refleksi kesabaran",
+     "ar": "بطاقة الصبر"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch07",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch07_collectible"
+  },
+  "prerequisites": [
+   "mission_ch06_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu fiktif; arsip Makkah",
+   "ar": "مرشد خيالي؛ أرشيف مكة"
+  }
+ },
+ {
+  "id": "mission_ch08_01",
+  "worldId": "world_04",
+  "chapterId": "chapter_08",
+  "areaId": "area_w04_market",
+  "title": {
+   "id": "Membaca di balik kabar",
+   "ar": "قراءة ما وراء الخبر"
+  },
+  "historicalContext": {
+   "id": "Tipu daya dan ejekan pemuka Quraisy — Masa dakwah Makkah",
+   "ar": "مكائد وسخرية بعض زعماء قريش — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    202,
+    222
+   ],
+   "pdfPages": [
+    215,
+    235
+   ]
+  },
+  "instructions": {
+   "id": "Pasangkan nama tokoh dengan peran yang disebut pada kartu sumber; tandai ejekan sebagai tindakan, bukan identitas kelompok.",
+   "ar": "طابق أسماء الأشخاص مع أدوارهم في بطاقات المصدر، وميّز السخرية بوصفها فعلًا لا صفة جماعة."
+  },
+  "npcId": "npc_12",
+  "objects": [
+   {
+    "id": "mobj_ch08",
+    "itemId": "item_ch08_collectible",
+    "name": {
+     "id": "Kartu perlindungan",
+     "ar": "بطاقة الحماية"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch08",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch08_collectible"
+  },
+  "prerequisites": [
+   "mission_ch07_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penjaga arsip fiktif",
+   "ar": "أمين أرشيف خيالي"
+  }
+ },
+ {
+  "id": "mission_ch09_01",
+  "worldId": "world_04",
+  "chapterId": "chapter_09",
+  "areaId": "area_w04_settlement",
+  "title": {
+   "id": "Jejak para sahabat",
+   "ar": "آثار الصحابة"
+  },
+  "historicalContext": {
+   "id": "Islamnya para sahabat — Masa dakwah Makkah",
+   "ar": "إسلام الصحابة — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    223,
+    243
+   ],
+   "pdfPages": [
+    236,
+    256
+   ]
+  },
+  "instructions": {
+   "id": "Buka kartu profil para sahabat dan cocokkan nama yang disebut dalam sumber; refleksikan keteguhan mereka.",
+   "ar": "افتح بطاقات التعريف بالصحابة وطابق الأسماء الواردة في المصدر، وتأمّل ثباتهم."
+  },
+  "npcId": "npc_02",
+  "objects": [
+   {
+    "id": "mobj_ch09",
+    "itemId": "item_ch09_collectible",
+    "name": {
+     "id": "Kartu para sahabat",
+     "ar": "بطاقة الصحابة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch09",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch09_collectible"
+  },
+  "prerequisites": [
+   "mission_ch08_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Guru fiktif; galeri kartu nama",
+   "ar": "معلّم خيالي؛ معرض بطاقات الأسماء"
+  }
+ },
+ {
+  "id": "mission_ch10_01",
+  "worldId": "world_04",
+  "chapterId": "chapter_10",
+  "areaId": "area_w04_streets",
+  "title": {
+   "id": "Jejak perundingan",
+   "ar": "آثار المشاورات"
+  },
+  "historicalContext": {
+   "id": "Upaya merintangi dakwah — Masa dakwah Makkah",
+   "ar": "محاولات عرقلة الدعوة — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    244,
+    262
+   ],
+   "pdfPages": [
+    257,
+    275
+   ]
+  },
+  "instructions": {
+   "id": "Susun kartu musyawarah, pertemuan, dan laporan sesuai urutan narasi buku; latih kata kerja membaca dan mendengar.",
+   "ar": "رتّب بطاقات المشاورة واللقاء والتقرير بحسب عرض الكتاب، وتدرّب على فعلي القراءة والاستماع."
+  },
+  "npcId": "npc_17",
+  "objects": [
+   {
+    "id": "mobj_ch10",
+    "itemId": "item_ch10_collectible",
+    "name": {
+     "id": "Catatan musyawarah",
+     "ar": "سجل المشاورات"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch10",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch10_collectible"
+  },
+  "prerequisites": [
+   "mission_ch09_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penjaga catatan fiktif",
+   "ar": "أمين سجلات خيالي"
+  }
+ },
+ {
+  "id": "mission_ch11_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_11",
+  "areaId": "area_w05_coast",
+  "title": {
+   "id": "Perjalanan mencari perlindungan",
+   "ar": "رحلة البحث عن الأمان"
+  },
+  "historicalContext": {
+   "id": "Hijrah pertama ke Habasyah — Masa dakwah Makkah",
+   "ar": "الهجرة الأولى إلى الحبشة — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    263,
+    280
+   ],
+   "pdfPages": [
+    276,
+    293
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan tempat asal dan tujuan perjalanan; buka kartu tentang Umar, lalu bedakan hijrah pertama dan kedua.",
+   "ar": "طابق مكان الانطلاق مع الوجهة، وافتح بطاقة عن عمر، ثم ميّز بين الهجرتين الأولى والثانية."
+  },
+  "npcId": "npc_10",
+  "objects": [
+   {
+    "id": "mobj_ch11",
+    "itemId": "item_ch11_collectible",
+    "name": {
+     "id": "Peta hijrah pertama",
+     "ar": "خريطة الهجرة الأولى"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch11",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch11_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Musafir fiktif; peta perjalanan skematis",
+   "ar": "مسافر خيالي؛ خريطة رحلة تقريبية"
+  }
+ },
+ {
+  "id": "mission_ch12_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_12",
+  "areaId": "area_w05_desert",
+  "title": {
+   "id": "Detektif sumber sejarah",
+   "ar": "محقّق المصادر التاريخية"
+  },
+  "historicalContext": {
+   "id": "Menilai riwayat yang dibantah — Arsip tematik terkait hijrah pertama",
+   "ar": "نقد الرواية التي يردّ عليها المؤلف — أرشيف موضوعي مرتبط بالهجرة الأولى"
+  },
+  "sourceRef": {
+   "printedPages": [
+    281,
+    297
+   ],
+   "pdfPages": [
+    294,
+    310
+   ]
+  },
+  "instructions": {
+   "id": "Pilah kartu menjadi kabar, alasan kritik, dan kesimpulan penulis; jangan memutar ulang isi klaim yang ditolak.",
+   "ar": "صنّف البطاقات إلى خبر وأسباب النقد وخلاصة المؤلف، دون إعادة تمثيل الادّعاء المرفوض."
+  },
+  "npcId": "npc_03",
+  "objects": [
+   {
+    "id": "mobj_ch12",
+    "itemId": "item_ch12_collectible",
+    "name": {
+     "id": "Lencana pemeriksa sumber",
+     "ar": "شارة فاحص المصادر"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch12",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch12_collectible"
+  },
+  "prerequisites": [
+   "mission_ch11_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": true,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penjaga arsip fiktif",
+   "ar": "أمين أرشيف خيالي"
+  }
+ },
+ {
+  "id": "mission_ch13_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_13",
+  "areaId": "area_w05_boycott",
+  "title": {
+   "id": "Mengenali permintaan dan tanggapan",
+   "ar": "تمييز المطالب والردود"
+  },
+  "historicalContext": {
+   "id": "Permintaan para pemuka Quraisy — Masa dakwah Makkah",
+   "ar": "مطالب بعض زعماء قريش — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    298,
+    325
+   ],
+   "pdfPages": [
+    311,
+    338
+   ]
+  },
+  "instructions": {
+   "id": "Identifikasi jenis kartu: usul, permintaan atau penjelasan. Latih kalimat tanya sederhana tanpa meniru tuntutan historis.",
+   "ar": "حدّد نوع البطاقة: اقتراح أو طلب أو شرح. وتدرّب على أسئلة بسيطة دون تقليد المطالب التاريخية."
+  },
+  "npcId": "npc_02",
+  "objects": [
+   {
+    "id": "mobj_ch13",
+    "itemId": "item_ch13_collectible",
+    "name": {
+     "id": "Kartu dialog dan sumber",
+     "ar": "بطاقة الحوار والمصدر"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch13",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch13_collectible"
+  },
+  "prerequisites": [
+   "mission_ch12_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Guru fiktif; galeri dokumen",
+   "ar": "معلّم خيالي؛ معرض الوثائق"
+  }
+ },
+ {
+  "id": "mission_ch14_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_14",
+  "areaId": "area_w05_habasyah",
+  "title": {
+   "id": "Jaringan pertolongan",
+   "ar": "شبكة المساندة"
+  },
+  "historicalContext": {
+   "id": "Pemboikotan dan hijrah kedua — Masa dakwah Makkah",
+   "ar": "المقاطعة والهجرة الثانية إلى الحبشة — فترة الدعوة في مكة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    326,
+    354
+   ],
+   "pdfPages": [
+    339,
+    367
+   ]
+  },
+  "instructions": {
+   "id": "Rangkai kartu sebab-akibat pemboikotan dan cari kartu perlindungan di Habasyah; kegiatan bantuan hanya skenario fiksi.",
+   "ar": "رتّب بطاقات أسباب المقاطعة ونتائجها، وابحث عن بطاقة الحماية في الحبشة. أنشطة المساعدة خيالية."
+  },
+  "npcId": "npc_19",
+  "objects": [
+   {
+    "id": "mobj_ch14",
+    "itemId": "item_ch14_collectible",
+    "name": {
+     "id": "Kartu perlindungan Habasyah",
+     "ar": "بطاقة الأمان في الحبشة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch14",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch14_collectible"
+  },
+  "prerequisites": [
+   "mission_ch13_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Musafir fiktif; dua area peta dan arsip",
+   "ar": "مسافر خيالي؛ منطقتان على الخريطة وأرشيف"
+  }
+ },
+ {
+  "id": "mission_ch15_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_15",
+  "areaId": "area_w05_thaif",
+  "title": {
+   "id": "Perjalanan penuh ketabahan",
+   "ar": "رحلة الصبر"
+  },
+  "historicalContext": {
+   "id": "Perjalanan ke Thaif dan sekitarnya — Masa dakwah sebelum hijrah Madinah",
+   "ar": "الرحلة إلى الطائف وما حولها — فترة الدعوة قبل الهجرة إلى المدينة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    355,
+    376
+   ],
+   "pdfPages": [
+    368,
+    389
+   ]
+  },
+  "instructions": {
+   "id": "Temukan catatan tempat dan tokoh, kemudian pilih kalimat sopan untuk menawarkan bantuan dalam skenario rekaan.",
+   "ar": "اعثر على بطاقات الأماكن والأشخاص، ثم اختر عبارة مهذبة لعرض المساعدة في موقف خيالي."
+  },
+  "npcId": "npc_08",
+  "objects": [
+   {
+    "id": "mobj_ch15",
+    "itemId": "item_ch15_collectible",
+    "name": {
+     "id": "Catatan perjalanan Thaif",
+     "ar": "سجل رحلة الطائف"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch15",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch15_collectible"
+  },
+  "prerequisites": [
+   "mission_ch14_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu fiktif; peta Thaif dan ruang refleksi",
+   "ar": "مرشد خيالي؛ خريطة الطائف وركن التأمّل"
+  }
+ },
+ {
+  "id": "mission_ch16_01",
+  "worldId": "world_05",
+  "chapterId": "chapter_16",
+  "areaId": "area_w05_isra",
+  "title": {
+   "id": "Memahami perjalanan malam",
+   "ar": "فهم رحلة الليل"
+  },
+  "historicalContext": {
+   "id": "Isra dan Mikraj — Sebelum hijrah; waktu diperselisihkan",
+   "ar": "الإسراء والمعراج — قبل الهجرة؛ توقيته محل خلاف"
+  },
+  "sourceRef": {
+   "printedPages": [
+    377,
+    394
+   ],
+   "pdfPages": [
+    390,
+    407
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan istilah Isra dan Mikraj dengan makna, serta tandai informasi waktu sebagai diperselisihkan. Tidak ada perjalanan sakral yang dimainkan.",
+   "ar": "طابق مصطلحي الإسراء والمعراج مع معناهما، وميّز أن توقيت الحدث محل خلاف. لا تمثيل للرحلة المقدّسة."
+  },
+  "npcId": "npc_16",
+  "objects": [
+   {
+    "id": "mobj_ch16",
+    "itemId": "item_ch16_collectible",
+    "name": {
+     "id": "Kartu makna Isra Mikraj",
+     "ar": "بطاقة معنى الإسراء والمعراج"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch16",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch16_collectible"
+  },
+  "prerequisites": [
+   "mission_ch15_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": true,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu arsip fiktif; galeri narasi",
+   "ar": "مرشد أرشيف خيالي؛ معرض سردي"
+  }
+ },
+ {
+  "id": "mission_ch17_01",
+  "worldId": "world_06",
+  "chapterId": "chapter_17",
+  "areaId": "area_w06_yatsrib",
+  "title": {
+   "id": "Jembatan menuju Yatsrib",
+   "ar": "جسر إلى يثرب"
+  },
+  "historicalContext": {
+   "id": "Perkembangan dakwah menuju Madinah — Menjelang hijrah",
+   "ar": "انتشار الدعوة نحو المدينة — قبيل الهجرة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    395,
+    418
+   ],
+   "pdfPages": [
+    408,
+    431
+   ]
+  },
+  "instructions": {
+   "id": "Urutkan kartu dua Baiat Aqabah dan pengiriman mubalig; cocokkan tempat dan istilah.",
+   "ar": "رتّب بطاقات بيعتي العقبة وإرسال المبلّغ، وطابق الأماكن والمصطلحات."
+  },
+  "npcId": "npc_17",
+  "objects": [
+   {
+    "id": "mobj_ch17",
+    "itemId": "item_ch17_collectible",
+    "name": {
+     "id": "Kartu Aqabah",
+     "ar": "بطاقة العقبة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch17",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch17_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Musafir dan guru fiktif; peta Makkah–Yatsrib",
+   "ar": "مسافر ومعلّم خياليان؛ خريطة مكة ويثرب"
+  }
+ },
+ {
+  "id": "mission_ch18_01",
+  "worldId": "world_06",
+  "chapterId": "chapter_18",
+  "areaId": "area_w06_hijrah",
+  "title": {
+   "id": "Menelusuri jejak hijrah",
+   "ar": "تتبّع آثار الهجرة"
+  },
+  "historicalContext": {
+   "id": "Hijrah Nabi Muhammad ﷺ — Peralihan Makkah ke Madinah",
+   "ar": "هجرة النبي محمد ﷺ — الانتقال من مكة إلى المدينة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    419,
+    454
+   ],
+   "pdfPages": [
+    432,
+    467
+   ]
+  },
+  "instructions": {
+   "id": "Susun peta skematis perjalanan tanpa mengubah sejarah, lalu cocokkan kata lokasi dan kendaraan.",
+   "ar": "رتّب خريطة تقريبية للرحلة دون تغيير التاريخ، ثم طابق كلمات الأماكن ووسائل النقل."
+  },
+  "npcId": "npc_14",
+  "objects": [
+   {
+    "id": "mobj_ch18",
+    "itemId": "item_ch18_collectible",
+    "name": {
+     "id": "Peta jejak hijrah",
+     "ar": "خريطة آثار الهجرة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch18",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch18_collectible"
+  },
+  "prerequisites": [
+   "mission_ch17_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu peta fiktif; titik Makkah, Tsur dan Madinah",
+   "ar": "مرشد خريطة خيالي؛ مكة وثور والمدينة"
+  }
+ },
+ {
+  "id": "mission_ch19_01",
+  "worldId": "world_06",
+  "chapterId": "chapter_19",
+  "areaId": "area_w06_quba",
+  "title": {
+   "id": "Membangun kehidupan bersama",
+   "ar": "بناء الحياة المشتركة"
+  },
+  "historicalContext": {
+   "id": "Kedatangan di Madinah — Awal kehidupan di Madinah",
+   "ar": "الوصول إلى المدينة — بداية الحياة في المدينة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    455,
+    486
+   ],
+   "pdfPages": [
+    468,
+    499
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan kartu tanggung jawab bersama dengan isi ringkasan perjanjian; temukan kartu persaudaraan dan masjid.",
+   "ar": "طابق بطاقات المسؤوليات المشتركة مع ملخص الاتفاق، واعثر على بطاقتي المؤاخاة والمسجد."
+  },
+  "npcId": "npc_21",
+  "objects": [
+   {
+    "id": "mobj_ch19",
+    "itemId": "item_ch19_collectible",
+    "name": {
+     "id": "Kartu kehidupan bersama",
+     "ar": "بطاقة الحياة المشتركة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch19",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch19_collectible"
+  },
+  "prerequisites": [
+   "mission_ch18_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": false,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Penduduk dan pengrajin fiktif; Quba dan galeri Madinah",
+   "ar": "ساكن وحرفي خياليان؛ قباء ومعرض المدينة"
+  }
+ },
+ {
+  "id": "mission_ch20_01",
+  "worldId": "world_07",
+  "chapterId": "chapter_20",
+  "areaId": "area_w07_learning",
+  "title": {
+   "id": "Belajar membaca perbedaan",
+   "ar": "تعلّم فهم الاختلاف"
+  },
+  "historicalContext": {
+   "id": "Perdebatan keagamaan di Madinah — Masa Madinah; arsip tematik",
+   "ar": "النقاشات الدينية في المدينة — فترة المدينة؛ أرشيف موضوعي"
+  },
+  "sourceRef": {
+   "printedPages": [
+    487,
+    507
+   ],
+   "pdfPages": [
+    500,
+    520
+   ]
+  },
+  "instructions": {
+   "id": "Bedakan kartu pertanyaan, ejekan dan pembahasan penulis; latih bahasa sopan saat berbeda pendapat dalam dialog rekaan.",
+   "ar": "ميّز بين بطاقات السؤال والسخرية وشرح المؤلف، وتدرّب على لغة مهذبة عند الاختلاف في حوار خيالي."
+  },
+  "npcId": "npc_06",
+  "objects": [
+   {
+    "id": "mobj_ch20",
+    "itemId": "item_ch20_collectible",
+    "name": {
+     "id": "Kartu etika dialog",
+     "ar": "بطاقة آداب الحوار"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch20",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch20_collectible"
+  },
+  "prerequisites": [],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": true,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Guru fiktif; arsip dialog",
+   "ar": "معلّم خيالي؛ أرشيف الحوار"
+  }
+ },
+ {
+  "id": "mission_ch21_01",
+  "worldId": "world_07",
+  "chapterId": "chapter_21",
+  "areaId": "area_w07_center",
+  "title": {
+   "id": "Merawat persatuan",
+   "ar": "الحفاظ على الوحدة"
+  },
+  "historicalContext": {
+   "id": "Persatuan Madinah dan utusan Najran — Arsip tematik masa Madinah",
+   "ar": "وحدة المدينة ووفد نجران — أرشيف موضوعي لفترة المدينة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    508,
+    536
+   ],
+   "pdfPages": [
+    521,
+    549
+   ]
+  },
+  "instructions": {
+   "id": "Pasangkan kelompok atau tokoh dengan catatan peristiwa, lalu pilih ungkapan menjaga persatuan dalam skenario fiktif.",
+   "ar": "طابق الجماعات أو الشخصيات مع بطاقات الأحداث، ثم اختر عبارة تحافظ على الوحدة في موقف خيالي."
+  },
+  "npcId": "npc_17",
+  "objects": [
+   {
+    "id": "mobj_ch21",
+    "itemId": "item_ch21_collectible",
+    "name": {
+     "id": "Catatan persatuan",
+     "ar": "سجل الوحدة"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch21",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch21_collectible"
+  },
+  "prerequisites": [
+   "mission_ch20_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": true,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Guru dan penduduk fiktif; arsip komunitas",
+   "ar": "معلّم وساكن خياليان؛ أرشيف المجتمع"
+  }
+ },
+ {
+  "id": "mission_ch22_01",
+  "worldId": "world_07",
+  "chapterId": "chapter_22",
+  "areaId": "area_w07_archive",
+  "title": {
+   "id": "Memahami istilah dan konteks",
+   "ar": "فهم المصطلحات والسياق"
+  },
+  "historicalContext": {
+   "id": "Pembahasan jihad — Arsip tematik masa Madinah",
+   "ar": "بحث الجهاد — أرشيف موضوعي لفترة المدينة"
+  },
+  "sourceRef": {
+   "printedPages": [
+    537,
+    561
+   ],
+   "pdfPages": [
+    550,
+    574
+   ]
+  },
+  "instructions": {
+   "id": "Pilah kartu definisi dan konteks historis; dalam latihan kehidupan sehari-hari pilih tindakan pengendalian diri, bukan pertarungan.",
+   "ar": "صنّف بطاقات التعريف والسياق التاريخي، واختر في تمرين يومي ضبط النفس بدل القتال."
+  },
+  "npcId": "npc_15",
+  "objects": [
+   {
+    "id": "mobj_ch22",
+    "itemId": "item_ch22_collectible",
+    "name": {
+     "id": "Kartu pemahaman istilah",
+     "ar": "بطاقة فهم المصطلحات"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch22",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch22_collectible"
+  },
+  "prerequisites": [
+   "mission_ch21_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": true,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Guru fiktif; arsip istilah",
+   "ar": "معلّم خيالي؛ أرشيف المصطلحات"
+  }
+ },
+ {
+  "id": "mission_ch23_01",
+  "worldId": "world_07",
+  "chapterId": "chapter_23",
+  "areaId": "area_w07_mosque",
+  "title": {
+   "id": "Menutup perjalanan waktu",
+   "ar": "ختام رحلة الزمن"
+  },
+  "historicalContext": {
+   "id": "Peristiwa penting masa awal Madinah — Masa awal Madinah",
+   "ar": "أحداث مهمة في بداية العهد المدني — بداية العهد المدني"
+  },
+  "sourceRef": {
+   "printedPages": [
+    562,
+    586
+   ],
+   "pdfPages": [
+    575,
+    599
+   ]
+  },
+  "instructions": {
+   "id": "Cocokkan istilah ibadah, urutkan kartu pembahasan, lalu buka portal akhir setelah misi pengetahuan selesai.",
+   "ar": "طابق مصطلحات العبادات ورتّب بطاقات الموضوعات، ثم افتح البوابة الأخيرة بعد إكمال مهمة المعرفة."
+  },
+  "npcId": "npc_04",
+  "objects": [
+   {
+    "id": "mobj_ch23",
+    "itemId": "item_ch23_collectible",
+    "name": {
+     "id": "Jurnal perjalanan lengkap",
+     "ar": "سجل الرحلة الكامل"
+    }
+   }
+  ],
+  "objectives": [
+   "talk",
+   "cards",
+   "find",
+   "challenge"
+  ],
+  "challengeId": "challenge_ch23",
+  "reward": {
+   "xp": 50,
+   "itemId": "item_ch23_collectible"
+  },
+  "prerequisites": [
+   "mission_ch22_01"
+  ],
+  "completion": "all_objectives_done",
+  "sacred": false,
+  "sensitive": true,
+  "mainMission": true,
+  "narrativeNote": {
+   "id": "Pemandu fiktif; galeri ibadah dan arsip Madinah",
+   "ar": "مرشد خيالي؛ معرض العبادات وأرشيف المدينة"
+  }
+ }
+]

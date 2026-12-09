@@ -1,0 +1,224 @@
+{
+ "version": "0.1",
+ "note": "File audio dibuat dengan sintesis program (tools/make-audio.py) sebagai musik/suara pengganti yang siap pakai. Boleh diganti rekaman asli dengan nama file yang sama. Lisensi: CC0.",
+ "tracks": [
+  {
+   "id": "home-theme",
+   "category": "music",
+   "file": "/assets/audio/music/home-theme.mp3",
+   "usage": "Home, Player Setup",
+   "duration": "49 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "cozy-library",
+   "category": "music",
+   "file": "/assets/audio/music/cozy-library.mp3",
+   "usage": "Hub, Jurnal, Paspor",
+   "duration": "62 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "arabian-adventure",
+   "category": "music",
+   "file": "/assets/audio/music/arabian-adventure.mp3",
+   "usage": "World 1, 2, 4, 5",
+   "duration": "38 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "peaceful-journey",
+   "category": "music",
+   "file": "/assets/audio/music/peaceful-journey.mp3",
+   "usage": "World 6, 7, Peta",
+   "duration": "55 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "reflective-calm",
+   "category": "music",
+   "file": "/assets/audio/music/reflective-calm.mp3",
+   "usage": "World 3 (tenang, reflektif)",
+   "duration": "53 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "game-completion",
+   "category": "music",
+   "file": "/assets/audio/music/game-completion.mp3",
+   "usage": "Layar tamat",
+   "duration": "22 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "desert-wind",
+   "category": "ambience",
+   "file": "/assets/audio/ambience/desert-wind.mp3",
+   "usage": "World 3, jalur gurun",
+   "duration": "26 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "marketplace-ambience",
+   "category": "ambience",
+   "file": "/assets/audio/ambience/marketplace-ambience.mp3",
+   "usage": "World 1, 4",
+   "duration": "26 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "ocean-waves",
+   "category": "ambience",
+   "file": "/assets/audio/ambience/ocean-waves.mp3",
+   "usage": "World 5 pesisir",
+   "duration": "26 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "birds-ambience",
+   "category": "ambience",
+   "file": "/assets/audio/ambience/birds-ambience.mp3",
+   "usage": "World 2, 6, 7",
+   "duration": "26 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "library-ambience",
+   "category": "ambience",
+   "file": "/assets/audio/ambience/library-ambience.mp3",
+   "usage": "Hub, Jurnal",
+   "duration": "26 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "button-click",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/button-click.mp3",
+   "usage": "Klik tombol",
+   "duration": "0 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "page-turn",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/page-turn.mp3",
+   "usage": "Transisi halaman, buka menu",
+   "duration": "1 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "correct-answer",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/correct-answer.mp3",
+   "usage": "Jawaban benar",
+   "duration": "1 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "incorrect-answer",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/incorrect-answer.mp3",
+   "usage": "Jawaban salah (lembut)",
+   "duration": "1 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "item-discovery",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/item-discovery.mp3",
+   "usage": "Temukan objek/item",
+   "duration": "1 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "mission-complete",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/mission-complete.mp3",
+   "usage": "Misi selesai, XP, achievement",
+   "duration": "2 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "passport-stamp",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/passport-stamp.mp3",
+   "usage": "Stempel perjalanan",
+   "duration": "1 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  },
+  {
+   "id": "world-unlocked",
+   "category": "sfx",
+   "file": "/assets/audio/sfx/world-unlocked.mp3",
+   "usage": "Dunia terbuka",
+   "duration": "3 dtk",
+   "status": "integrated_synth",
+   "license": "CC0 (karya orisinal, disintesis oleh tools/make-audio.py)",
+   "source": "Dibuat oleh Claude melalui sintesis program; bukan rekaman instrumen asli"
+  }
+ ],
+ "routes": {
+  "home": "home-theme",
+  "setup": "home-theme",
+  "hub": "cozy-library",
+  "map": "peaceful-journey",
+  "journal": "cozy-library",
+  "passport": "cozy-library",
+  "completion": "game-completion",
+  "world_01": "arabian-adventure",
+  "world_02": "arabian-adventure",
+  "world_03": "reflective-calm",
+  "world_04": "arabian-adventure",
+  "world_05": "arabian-adventure",
+  "world_06": "peaceful-journey",
+  "world_07": "peaceful-journey"
+ },
+ "ambienceRoutes": {
+  "home": null,
+  "hub": "library-ambience",
+  "journal": "library-ambience",
+  "world_01": "marketplace-ambience",
+  "world_02": "birds-ambience",
+  "world_03": "desert-wind",
+  "world_04": "marketplace-ambience",
+  "world_05": "ocean-waves",
+  "world_06": "birds-ambience",
+  "world_07": "birds-ambience"
+ }
+}

@@ -1,0 +1,577 @@
+[
+ {
+  "id": "item_ch01_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_travel_map",
+  "name": {
+   "id": "Peta perdagangan",
+   "ar": "خريطة التجارة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 1. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 1. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_01",
+  "missionId": "mission_ch01_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_01",
+   "printedPages": [
+    13,
+    61
+   ]
+  }
+ },
+ {
+  "id": "item_ch02_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_trade_notes",
+  "name": {
+   "id": "Catatan perjalanan awal",
+   "ar": "سجل الرحلات المبكرة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 2. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 2. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_02",
+  "missionId": "mission_ch02_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_02",
+   "printedPages": [
+    62,
+    91
+   ]
+  }
+ },
+ {
+  "id": "item_ch03_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu aksara Arab",
+   "ar": "بطاقة الكتابة العربية"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 3. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 3. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_02",
+  "missionId": "mission_ch03_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_03",
+   "printedPages": [
+    92,
+    116
+   ]
+  }
+ },
+ {
+  "id": "item_ch04_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu sumber",
+   "ar": "بطاقة المصادر"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 4. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 4. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_03",
+  "missionId": "mission_ch04_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_04",
+   "printedPages": [
+    117,
+    140
+   ]
+  }
+ },
+ {
+  "id": "item_ch05_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu pengertian wahyu",
+   "ar": "بطاقة معنى الوحي"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 5. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 5. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_03",
+  "missionId": "mission_ch05_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_05",
+   "printedPages": [
+    141,
+    168
+   ]
+  }
+ },
+ {
+  "id": "item_ch06_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_trade_notes",
+  "name": {
+   "id": "Catatan fase dakwah",
+   "ar": "سجل مراحل الدعوة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 6. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 6. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_04",
+  "missionId": "mission_ch06_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_06",
+   "printedPages": [
+    169,
+    185
+   ]
+  }
+ },
+ {
+  "id": "item_ch07_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu refleksi kesabaran",
+   "ar": "بطاقة الصبر"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 7. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 7. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_04",
+  "missionId": "mission_ch07_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_07",
+   "printedPages": [
+    186,
+    201
+   ]
+  }
+ },
+ {
+  "id": "item_ch08_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu perlindungan",
+   "ar": "بطاقة الحماية"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 8. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 8. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_04",
+  "missionId": "mission_ch08_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_08",
+   "printedPages": [
+    202,
+    222
+   ]
+  }
+ },
+ {
+  "id": "item_ch09_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu para sahabat",
+   "ar": "بطاقة الصحابة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 9. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 9. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_04",
+  "missionId": "mission_ch09_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_09",
+   "printedPages": [
+    223,
+    243
+   ]
+  }
+ },
+ {
+  "id": "item_ch10_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_trade_notes",
+  "name": {
+   "id": "Catatan musyawarah",
+   "ar": "سجل المشاورات"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 10. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 10. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_04",
+  "missionId": "mission_ch10_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_10",
+   "printedPages": [
+    244,
+    262
+   ]
+  }
+ },
+ {
+  "id": "item_ch11_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_travel_map",
+  "name": {
+   "id": "Peta hijrah pertama",
+   "ar": "خريطة الهجرة الأولى"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 11. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 11. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch11_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_11",
+   "printedPages": [
+    263,
+    280
+   ]
+  }
+ },
+ {
+  "id": "item_ch12_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_knowledge_badge",
+  "name": {
+   "id": "Lencana pemeriksa sumber",
+   "ar": "شارة فاحص المصادر"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 12. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 12. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch12_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_12",
+   "printedPages": [
+    281,
+    297
+   ]
+  }
+ },
+ {
+  "id": "item_ch13_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu dialog dan sumber",
+   "ar": "بطاقة الحوار والمصدر"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 13. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 13. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch13_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_13",
+   "printedPages": [
+    298,
+    325
+   ]
+  }
+ },
+ {
+  "id": "item_ch14_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu perlindungan Habasyah",
+   "ar": "بطاقة الأمان في الحبشة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 14. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 14. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch14_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_14",
+   "printedPages": [
+    326,
+    354
+   ]
+  }
+ },
+ {
+  "id": "item_ch15_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_trade_notes",
+  "name": {
+   "id": "Catatan perjalanan Thaif",
+   "ar": "سجل رحلة الطائف"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 15. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 15. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch15_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_15",
+   "printedPages": [
+    355,
+    376
+   ]
+  }
+ },
+ {
+  "id": "item_ch16_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu makna Isra Mikraj",
+   "ar": "بطاقة معنى الإسراء والمعراج"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 16. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 16. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_05",
+  "missionId": "mission_ch16_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_16",
+   "printedPages": [
+    377,
+    394
+   ]
+  }
+ },
+ {
+  "id": "item_ch17_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu Aqabah",
+   "ar": "بطاقة العقبة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 17. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 17. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_06",
+  "missionId": "mission_ch17_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_17",
+   "printedPages": [
+    395,
+    418
+   ]
+  }
+ },
+ {
+  "id": "item_ch18_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_travel_map",
+  "name": {
+   "id": "Peta jejak hijrah",
+   "ar": "خريطة آثار الهجرة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 18. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 18. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_06",
+  "missionId": "mission_ch18_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_18",
+   "printedPages": [
+    419,
+    454
+   ]
+  }
+ },
+ {
+  "id": "item_ch19_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu kehidupan bersama",
+   "ar": "بطاقة الحياة المشتركة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 19. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 19. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_06",
+  "missionId": "mission_ch19_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_19",
+   "printedPages": [
+    455,
+    486
+   ]
+  }
+ },
+ {
+  "id": "item_ch20_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu etika dialog",
+   "ar": "بطاقة آداب الحوار"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 20. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 20. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_07",
+  "missionId": "mission_ch20_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_20",
+   "printedPages": [
+    487,
+    507
+   ]
+  }
+ },
+ {
+  "id": "item_ch21_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_trade_notes",
+  "name": {
+   "id": "Catatan persatuan",
+   "ar": "سجل الوحدة"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 21. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 21. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_07",
+  "missionId": "mission_ch21_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_21",
+   "printedPages": [
+    508,
+    536
+   ]
+  }
+ },
+ {
+  "id": "item_ch22_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_chronology_card",
+  "name": {
+   "id": "Kartu pemahaman istilah",
+   "ar": "بطاقة فهم المصطلحات"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 22. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 22. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_07",
+  "missionId": "mission_ch22_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_22",
+   "printedPages": [
+    537,
+    561
+   ]
+  }
+ },
+ {
+  "id": "item_ch23_collectible",
+  "category": "historical_knowledge",
+  "assetId": "obj_scroll",
+  "name": {
+   "id": "Jurnal perjalanan lengkap",
+   "ar": "سجل الرحلة الكامل"
+  },
+  "desc": {
+   "id": "Kartu permainan fiktif untuk Bab 23. Bukan artefak asli.",
+   "ar": "بطاقة لعبة خيالية للباب 23. ليست أثرًا حقيقيًا."
+  },
+  "worldId": "world_07",
+  "missionId": "mission_ch23_01",
+  "interaction": "mission_object",
+  "type": "mission_object",
+  "fictional": true,
+  "source": {
+   "chapter": "chapter_23",
+   "printedPages": [
+    562,
+    586
+   ]
+  }
+ }
+]

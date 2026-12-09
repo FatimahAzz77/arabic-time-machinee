@@ -1,0 +1,674 @@
+[
+ {
+  "id": "challenge_ch01",
+  "missionId": "mission_ch01_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch01_gurun",
+   "vocab_ch01_pasar",
+   "vocab_ch01_perdagangan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch02",
+  "missionId": "mission_ch02_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch02_keluarga",
+   "vocab_ch02_anak",
+   "vocab_ch02_perjalanan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch03",
+  "missionId": "mission_ch03_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch03_amanah",
+   "vocab_ch03_batu",
+   "vocab_ch03_tulisan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch04",
+  "missionId": "mission_ch04_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch04_buku",
+   "vocab_ch04_sumber",
+   "vocab_ch04_penafsiran"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch05",
+  "missionId": "mission_ch05_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch05_wahyu",
+   "vocab_ch05_gua",
+   "vocab_ch05_ilmu"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch06",
+  "missionId": "mission_ch06_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch06_dakwah",
+   "vocab_ch06_kerabat",
+   "vocab_ch06_pertama"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch07",
+  "missionId": "mission_ch07_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch07_sabar",
+   "vocab_ch07_damai",
+   "vocab_ch07_gangguan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch08",
+  "missionId": "mission_ch08_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch08_perlindungan",
+   "vocab_ch08_kabar",
+   "vocab_ch08_ucapan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch09",
+  "missionId": "mission_ch09_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch09_sahabat",
+   "vocab_ch09_iman",
+   "vocab_ch09_keberanian"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch10",
+  "missionId": "mission_ch10_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch10_pertemuan",
+   "vocab_ch10_musyawarah",
+   "vocab_ch10_laporan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch11",
+  "missionId": "mission_ch11_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch11_hijrah",
+   "vocab_ch11_keamanan",
+   "vocab_ch11_perjalanan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch12",
+  "missionId": "mission_ch12_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch12_riwayat",
+   "vocab_ch12_bukti",
+   "vocab_ch12_sanad"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch13",
+  "missionId": "mission_ch13_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch13_permintaan",
+   "vocab_ch13_pertanyaan",
+   "vocab_ch13_jawaban"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch14",
+  "missionId": "mission_ch14_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch14_pemboikotan",
+   "vocab_ch14_raja",
+   "vocab_ch14_pertolongan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch15",
+  "missionId": "mission_ch15_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch15_doa",
+   "vocab_ch15_sabar",
+   "vocab_ch15_bantuan"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch16",
+  "missionId": "mission_ch16_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch16_malam",
+   "vocab_ch16_salat",
+   "vocab_ch16_masjid"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch17",
+  "missionId": "mission_ch17_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch17_baiat",
+   "vocab_ch17_kota",
+   "vocab_ch17_guru"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch18",
+  "missionId": "mission_ch18_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch18_jalan",
+   "vocab_ch18_gua",
+   "vocab_ch18_unta_betina"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch19",
+  "missionId": "mission_ch19_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch19_masjid",
+   "vocab_ch19_persaudaraan",
+   "vocab_ch19_perjanjian"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch20",
+  "missionId": "mission_ch20_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch20_dialog",
+   "vocab_ch20_perbedaan",
+   "vocab_ch20_menghormati"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch21",
+  "missionId": "mission_ch21_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch21_persatuan",
+   "vocab_ch21_delegasi",
+   "vocab_ch21_perdamaian"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch22",
+  "missionId": "mission_ch22_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch22_diri",
+   "vocab_ch22_sabar",
+   "vocab_ch22_usaha"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "challenge_ch23",
+  "missionId": "mission_ch23_01",
+  "kind": "vocab_mix",
+  "vocabIds": [
+   "vocab_ch23_kiblat",
+   "vocab_ch23_puasa",
+   "vocab_ch23_zakat"
+  ],
+  "questionCount": 3
+ },
+ {
+  "id": "final_world_01",
+  "worldId": "world_01",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch01_gurun",
+   "vocab_ch01_pasar",
+   "vocab_ch01_perdagangan"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "cards",
+   "items": [
+    {
+     "id": "card_ch01_1",
+     "label": {
+      "id": "Kenali Jazirah Arab!",
+      "ar": "تعرّف على جزيرة العرب!"
+     }
+    },
+    {
+     "id": "card_ch01_2",
+     "label": {
+      "id": "Buku membahas beragam kepercayaan, adat, serta persoalan sosial dan moral pada masa sebelum…",
+      "ar": "يعرض الكتاب معتقدات وعادات وقضايا اجتماعية وأخلاقية قبل الإسلام."
+     }
+    },
+    {
+     "id": "card_ch01_3",
+     "label": {
+      "id": "Perdagangan dan pertukangan berkembang, khususnya di Yaman.",
+      "ar": "ازدهرت التجارة والحِرَف، ولا سيما في اليمن."
+     }
+    },
+    {
+     "id": "card_ch01_4",
+     "label": {
+      "id": "Temukan kisah Ka'bah, perkembangan Quraisy, peristiwa pasukan gajah dan Bendungan Ma'rib seb…",
+      "ar": "اكتشف ما يرويه الكتاب عن الكعبة وتطوّر قريش وحادثة أصحاب الفيل وسد مأرب."
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_02",
+  "worldId": "world_02",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch02_keluarga",
+   "vocab_ch02_anak",
+   "vocab_ch02_perjalanan",
+   "vocab_ch03_amanah",
+   "vocab_ch03_batu",
+   "vocab_ch03_tulisan"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "cards",
+   "items": [
+    {
+     "id": "card_ch02_1",
+     "label": {
+      "id": "Buku mengenalkan silsilah keluarga Nabi ﷺ, Abdullah dan Aminah, wafatnya Abdullah, kelahiran…",
+      "ar": "يعرّف الكتاب بنسب النبي ﷺ ووالديه عبد الله وآمنة، ووفاة عبد الله، ومولد النبي ورضاعته وتسميته."
+     }
+    },
+    {
+     "id": "card_ch02_2",
+     "label": {
+      "id": "Nabi ﷺ menjalani masa kecil di lingkungan Bani Sa'ad.",
+      "ar": "عاش النبي ﷺ جزءًا من طفولته في بني سعد."
+     }
+    },
+    {
+     "id": "card_ch02_3",
+     "label": {
+      "id": "Buku menceritakan Perang Fijar, Hilful Fudhul, pekerjaan Nabi ﷺ, perjalanan dagang ke Syam,…",
+      "ar": "يسرد الكتاب حرب الفِجار وحلف الفضول وعمل النبي ﷺ ورحلته التجارية إلى الشام ولقاء الراهب وزوا…"
+     }
+    },
+    {
+     "id": "card_ch03_1",
+     "label": {
+      "id": "Buku membahas rumah tangga Nabi ﷺ dan Khadijah, perbaikan Ka'bah, serta penyelesaian perseli…",
+      "ar": "يعرض الكتاب حياة النبي ﷺ مع خديجة وإصلاح الكعبة وحلّ الخلاف حول الحجر الأسود وحياة الأسرة."
+     }
+    },
+    {
+     "id": "card_ch03_2",
+     "label": {
+      "id": "Penulis menguraikan akhlak Nabi ﷺ dan riwayat sifat beliau, lalu menceritakan kegiatan menye…",
+      "ar": "يعرض المؤلف أخلاق النبي ﷺ وروايات صفاته، ثم يروي خلوته في غار حراء وبداية النبوة."
+     }
+    },
+    {
+     "id": "card_ch03_3",
+     "label": {
+      "id": "Bahasa Arab, tulisan, syair, Pasar Ukazh dan masyarakat jahiliah mendapat pembahasan tersend…",
+      "ar": "يخصّص الكتاب حديثًا للغة العربية والكتابة والشعر وسوق عكاظ والمجتمع قبل الإسلام."
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_03",
+  "worldId": "world_03",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch04_buku",
+   "vocab_ch04_sumber",
+   "vocab_ch04_penafsiran",
+   "vocab_ch05_wahyu",
+   "vocab_ch05_gua",
+   "vocab_ch05_ilmu"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "cards",
+   "items": [
+    {
+     "id": "card_ch04_1",
+     "label": {
+      "id": "Penulis mengutip dan menafsirkan bagian dari kitab Hagai, Kejadian, Ulangan, Yesaya dan Haba…",
+      "ar": "يستشهد المؤلف بنصوص من حَجَّي والتكوين والتثنية وإشعياء وحبقوق ويفسّرها في سياق نبوة محمد ﷺ."
+     }
+    },
+    {
+     "id": "card_ch04_2",
+     "label": {
+      "id": "Pembahasan berlanjut pada Injil Matius, Yohanes, Barnabas dan beberapa teks Persia serta Hindu.",
+      "ar": "ينتقل العرض إلى إنجيلي متّى ويوحنا وإنجيل برنابا وبعض النصوص الفارسية والهندوسية."
+     }
+    },
+    {
+     "id": "card_ch05_1",
+     "label": {
+      "id": "Bab ini menjelaskan arti wahyu secara bahasa dan syariat, bagaimana wahyu turun, serta penga…",
+      "ar": "يشرح هذا الفصل معنى الوحي لغةً وشرعًا وكيفية نزوله وتجربة النبي ﷺ عند تلقيه أول مرة."
+     }
+    },
+    {
+     "id": "card_ch05_2",
+     "label": {
+      "id": "Buku menceritakan dukungan Khadijah, pertemuan dengan Waraqah bin Naufal, serta masa terhent…",
+      "ar": "يروي الكتاب دعم خديجة ولقاء ورقة بن نوفل وفترة انقطاع الوحي قبل نزوله مرة أخرى."
+     }
+    },
+    {
+     "id": "card_ch05_3",
+     "label": {
+      "id": "Penulis membahas tuduhan yang dibantahnya, arti ummi, dan pandangannya tentang wahyu dalam k…",
+      "ar": "يناقش المؤلف الاتهامات التي يردّ عليها ومعنى الأُمِّيّ ورؤيته للوحي وعلاقته بالمعرفة."
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_04",
+  "worldId": "world_04",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch06_dakwah",
+   "vocab_ch06_kerabat",
+   "vocab_ch06_pertama",
+   "vocab_ch07_sabar",
+   "vocab_ch07_damai",
+   "vocab_ch07_gangguan",
+   "vocab_ch08_perlindungan",
+   "vocab_ch08_kabar",
+   "vocab_ch08_ucapan",
+   "vocab_ch09_sahabat",
+   "vocab_ch09_iman",
+   "vocab_ch09_keberanian",
+   "vocab_ch10_pertemuan",
+   "vocab_ch10_musyawarah",
+   "vocab_ch10_laporan"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "chapters",
+   "items": [
+    {
+     "id": "chapter_06",
+     "label": {
+      "id": "Dakwah kepada keluarga dan kerabat",
+      "ar": "الدعوة إلى الأسرة والأقارب"
+     }
+    },
+    {
+     "id": "chapter_07",
+     "label": {
+      "id": "Rintangan dan penganiayaan di Makkah",
+      "ar": "العقبات والأذى في مكة"
+     }
+    },
+    {
+     "id": "chapter_08",
+     "label": {
+      "id": "Tipu daya dan ejekan pemuka Quraisy",
+      "ar": "مكائد وسخرية بعض زعماء قريش"
+     }
+    },
+    {
+     "id": "chapter_09",
+     "label": {
+      "id": "Islamnya para sahabat",
+      "ar": "إسلام الصحابة"
+     }
+    },
+    {
+     "id": "chapter_10",
+     "label": {
+      "id": "Upaya merintangi dakwah",
+      "ar": "محاولات عرقلة الدعوة"
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_05",
+  "worldId": "world_05",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch11_hijrah",
+   "vocab_ch11_keamanan",
+   "vocab_ch11_perjalanan",
+   "vocab_ch12_riwayat",
+   "vocab_ch12_bukti",
+   "vocab_ch12_sanad",
+   "vocab_ch13_permintaan",
+   "vocab_ch13_pertanyaan",
+   "vocab_ch13_jawaban",
+   "vocab_ch14_pemboikotan",
+   "vocab_ch14_raja",
+   "vocab_ch14_pertolongan",
+   "vocab_ch15_doa",
+   "vocab_ch15_sabar",
+   "vocab_ch15_bantuan",
+   "vocab_ch16_malam",
+   "vocab_ch16_salat",
+   "vocab_ch16_masjid"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "chapters",
+   "items": [
+    {
+     "id": "chapter_11",
+     "label": {
+      "id": "Hijrah pertama ke Habasyah",
+      "ar": "الهجرة الأولى إلى الحبشة"
+     }
+    },
+    {
+     "id": "chapter_12",
+     "label": {
+      "id": "Menilai riwayat yang dibantah",
+      "ar": "نقد الرواية التي يردّ عليها المؤلف"
+     }
+    },
+    {
+     "id": "chapter_13",
+     "label": {
+      "id": "Permintaan para pemuka Quraisy",
+      "ar": "مطالب بعض زعماء قريش"
+     }
+    },
+    {
+     "id": "chapter_14",
+     "label": {
+      "id": "Pemboikotan dan hijrah kedua",
+      "ar": "المقاطعة والهجرة الثانية إلى الحبشة"
+     }
+    },
+    {
+     "id": "chapter_15",
+     "label": {
+      "id": "Perjalanan ke Thaif dan sekitarnya",
+      "ar": "الرحلة إلى الطائف وما حولها"
+     }
+    },
+    {
+     "id": "chapter_16",
+     "label": {
+      "id": "Isra dan Mikraj",
+      "ar": "الإسراء والمعراج"
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_06",
+  "worldId": "world_06",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch17_baiat",
+   "vocab_ch17_kota",
+   "vocab_ch17_guru",
+   "vocab_ch18_jalan",
+   "vocab_ch18_gua",
+   "vocab_ch18_unta_betina",
+   "vocab_ch19_masjid",
+   "vocab_ch19_persaudaraan",
+   "vocab_ch19_perjanjian"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "chapters",
+   "items": [
+    {
+     "id": "chapter_17",
+     "label": {
+      "id": "Perkembangan dakwah menuju Madinah",
+      "ar": "انتشار الدعوة نحو المدينة"
+     }
+    },
+    {
+     "id": "chapter_18",
+     "label": {
+      "id": "Hijrah Nabi Muhammad ﷺ",
+      "ar": "هجرة النبي محمد ﷺ"
+     }
+    },
+    {
+     "id": "chapter_19",
+     "label": {
+      "id": "Kedatangan di Madinah",
+      "ar": "الوصول إلى المدينة"
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ },
+ {
+  "id": "final_world_07",
+  "worldId": "world_07",
+  "kind": "final",
+  "vocabIds": [
+   "vocab_ch20_dialog",
+   "vocab_ch20_perbedaan",
+   "vocab_ch20_menghormati",
+   "vocab_ch21_persatuan",
+   "vocab_ch21_delegasi",
+   "vocab_ch21_perdamaian",
+   "vocab_ch22_diri",
+   "vocab_ch22_sabar",
+   "vocab_ch22_usaha",
+   "vocab_ch23_kiblat",
+   "vocab_ch23_puasa",
+   "vocab_ch23_zakat"
+  ],
+  "passRatio": 0.7,
+  "timeline": {
+   "basis": "chapters",
+   "items": [
+    {
+     "id": "chapter_20",
+     "label": {
+      "id": "Perdebatan keagamaan di Madinah",
+      "ar": "النقاشات الدينية في المدينة"
+     }
+    },
+    {
+     "id": "chapter_21",
+     "label": {
+      "id": "Persatuan Madinah dan utusan Najran",
+      "ar": "وحدة المدينة ووفد نجران"
+     }
+    },
+    {
+     "id": "chapter_22",
+     "label": {
+      "id": "Pembahasan jihad",
+      "ar": "بحث الجهاد"
+     }
+    },
+    {
+     "id": "chapter_23",
+     "label": {
+      "id": "Peristiwa penting masa awal Madinah",
+      "ar": "أحداث مهمة في بداية العهد المدني"
+     }
+    }
+   ],
+   "prompt": {
+    "id": "Urutkan sesuai urutan pembahasan dalam buku.",
+    "ar": "رتّب حسب ترتيب عرض الكتاب."
+   }
+  }
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "player_male_a1",
+  "code": "a1",
+  "nickname": "Malik",
+  "gender": "male",
+  "fictional": true,
+  "portraitAsset": "player_a1_portrait",
+  "frontAsset": "player_a1_front",
+  "sideAsset": "player_a1_side"
+ },
+ {
+  "id": "player_male_a2",
+  "code": "a2",
+  "nickname": "Zayd",
+  "gender": "male",
+  "fictional": true,
+  "portraitAsset": "player_a2_portrait",
+  "frontAsset": "player_a2_front",
+  "sideAsset": "player_a2_side"
+ },
+ {
+  "id": "player_male_a3",
+  "code": "a3",
+  "nickname": "Harits",
+  "gender": "male",
+  "fictional": true,
+  "portraitAsset": "player_a3_portrait",
+  "frontAsset": "player_a3_front",
+  "sideAsset": "player_a3_side"
+ },
+ {
+  "id": "player_male_a4",
+  "code": "a4",
+  "nickname": "Salim",
+  "gender": "male",
+  "fictional": true,
+  "portraitAsset": "player_a4_portrait",
+  "frontAsset": "player_a4_front",
+  "sideAsset": "player_a4_side"
+ },
+ {
+  "id": "player_female_b1",
+  "code": "b1",
+  "nickname": "Aisyah",
+  "gender": "female",
+  "fictional": true,
+  "portraitAsset": "player_b1_portrait",
+  "frontAsset": "player_b1_front",
+  "sideAsset": "player_b1_side"
+ },
+ {
+  "id": "player_female_b2",
+  "code": "b2",
+  "nickname": "Khadijah",
+  "gender": "female",
+  "fictional": true,
+  "portraitAsset": "player_b2_portrait",
+  "frontAsset": "player_b2_front",
+  "sideAsset": "player_b2_side"
+ },
+ {
+  "id": "player_female_b3",
+  "code": "b3",
+  "nickname": "Ruqayyah",
+  "gender": "female",
+  "fictional": true,
+  "portraitAsset": "player_b3_portrait",
+  "frontAsset": "player_b3_front",
+  "sideAsset": "player_b3_side"
+ },
+ {
+  "id": "player_female_b4",
+  "code": "b4",
+  "nickname": "Fatimah",
+  "gender": "female",
+  "fictional": true,
+  "portraitAsset": "player_b4_portrait",
+  "frontAsset": "player_b4_front",
+  "sideAsset": "player_b4_side"
+ }
+]
