@@ -1,3 +1,4 @@
+import { supabase } from '../utils/supabase.js';
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useGame } from '../context/GameContext.jsx';
@@ -24,7 +25,7 @@ export function TitleBoard() {
   );
 }
 export default function Home() {
-  const { t, hasSave, corrupt, newGame } = useGame(); const nav = useNavigate();
+  const { t, hasSave, corrupt, newGame, flushCloudSave } = useGame(); const nav = useNavigate();
   const [confirm, setConfirm] = useState(false); const [help, setHelp] = useState(false); const [set, setSet] = useState(false);
   useScene('home');
   const [soundOn, setSoundOn] = useState(audio.unlocked);
@@ -38,6 +39,20 @@ export default function Home() {
       <section className="home-left">
         <GameImage assetId="logo_game" alt={t('app.name')} className="logo-img" fallback={<TitleBoard />} label={false} />
         <div className="home-buttons">
+          <Button variant="secondary" onClick={async () => {
+            if (!window.confirm('Yakin ingin keluar dari akun?')) return;
+            try {
+              await flushCloudSave();
+            } catch {
+              alert('Progres belum tersimpan. Coba simpan lagi sebelum keluar.');
+              return;
+            }
+            const { error } = await supabase.auth.signOut({ scope: 'local' });
+            if (error) alert(error.message);
+          }}>
+            Keluar Akun
+          </Button>
+
           <Button icon="play" onClick={begin}>{t('btn.start')}</Button>
           <Button variant="gold" icon="book" disabled={!hasSave} onClick={cont} aria-describedby="nosave">{t('btn.continue')}</Button>
           <button type="button" className={`sound-hint ${soundOn ? 'is-off' : ''}`} tabIndex={soundOn ? -1 : 0} aria-hidden={soundOn} onClick={() => audio.unlock()}><Icon name="sound" size={18} /> {t('home.soundHint')}</button>

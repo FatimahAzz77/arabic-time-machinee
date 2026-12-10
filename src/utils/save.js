@@ -27,17 +27,18 @@ export function sanitizeSave(raw) {
   } catch { return null; }
 }
 const strip = (g) => { const { _events, ...rest } = g; return rest; };
-export function loadSave() {
+export function loadSave(userId) {
+  const key = userId ? `${SAVE_KEY}.${userId}` : SAVE_KEY;
   try {
-    const txt = localStorage.getItem(SAVE_KEY);
+    const txt = localStorage.getItem(key);
     if (!txt) return { save: null, corrupt: false };
     const s = sanitizeSave(JSON.parse(txt));
-    if (!s) { localStorage.setItem(CORRUPT_KEY, txt); localStorage.removeItem(SAVE_KEY); return { save: null, corrupt: true }; }
+    if (!s) { localStorage.setItem(`${CORRUPT_KEY}.${userId || 'legacy'}`, txt); localStorage.removeItem(key); return { save: null, corrupt: true }; }
     return { save: s, corrupt: false };
   } catch { return { save: null, corrupt: true }; }
 }
-export function writeSave(game) { try { localStorage.setItem(SAVE_KEY, JSON.stringify(strip(game))); return true; } catch { return false; } }
-export function clearSave() { try { localStorage.removeItem(SAVE_KEY); } catch { /* abaikan */ } }
+export function writeSave(game, userId) { try { localStorage.setItem(userId ? `${SAVE_KEY}.${userId}` : SAVE_KEY, JSON.stringify(strip(game))); return true; } catch { return false; } }
+export function clearSave(userId) { try { localStorage.removeItem(userId ? `${SAVE_KEY}.${userId}` : SAVE_KEY); } catch { /* abaikan */ } }
 export function loadPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem(PREFS_KEY) || 'null');
