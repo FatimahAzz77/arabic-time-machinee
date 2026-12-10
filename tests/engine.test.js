@@ -112,3 +112,13 @@ describe('save', () => {
     writeSave(s); const r = loadSave(); expect(r.corrupt).toBe(false); expect(r.save.xp).toBe(10); expect(r.save.discoveredObjects).toContain('obj_w01_market');
   });
 });
+
+import fs from 'node:fs';
+describe('file suara', () => {
+  const has = (p) => fs.existsSync('public/assets/audio/' + p + '.mp3');
+  it('setiap kosakata punya suara normal & pelan', () => { D.vocabulary.forEach((v) => { expect(has(`arabic-voice/${v.id}`), v.id).toBe(true); expect(has(`arabic-voice/${v.id}-slow`), v.id + '-slow').toBe(true); }); });
+  it('setiap NPC punya sapaan ID & AR; setiap misi punya instruksi & petunjuk ID & AR', () => {
+    D.npcs.forEach((n) => ['ar', 'id'].forEach((l) => expect(has(`voice/${l}/npc_${n.id}_greeting`), n.id + l).toBe(true)));
+    D.missions.forEach((m) => ['ar', 'id'].forEach((l) => { expect(has(`voice/${l}/${m.id}_instr`), m.id + l).toBe(true); expect(has(`voice/${l}/${m.id}_hint`), m.id + l).toBe(true); }));
+  });
+});

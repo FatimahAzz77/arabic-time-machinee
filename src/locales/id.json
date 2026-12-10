@@ -202,6 +202,8 @@
  "set.reset": "Reset Progres",
  "set.resetTitle": "Hapus semua progres?",
  "set.resetText": "Semua progres di browser ini akan dihapus dan tidak bisa dikembalikan, kecuali kamu punya cadangan.",
+ "set.autoVoice": "Bacakan dialog otomatis",
+ "audio.noVoiceId": "Browser ini belum punya suara Bahasa Indonesia, jadi bacaan belum tersedia.",
  "audio.noVoice": "Browser ini belum punya suara Bahasa Arab, jadi pelafalan belum tersedia.",
  "audio.play": "Putar pelafalan",
  "audio.slow": "Pelan",

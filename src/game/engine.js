@@ -5,7 +5,7 @@ export const SAVE_VERSION = 1;
 export const XP = D.xpConfig.xp;
 export const XP_PER_LEVEL = D.xpConfig.xpPerLevel;
 export const FINAL_PASS = D.xpConfig.finalPassRatio;
-export const DEFAULT_AUDIO = { master: 1, music: 0.35, ambience: 0.5, sfx: 0.65, voice: 0.85, musicOn: true, sfxOn: true, muted: false };
+export const DEFAULT_AUDIO = { master: 1, music: 0.35, ambience: 0.5, sfx: 0.65, voice: 0.85, autoVoice: true, musicOn: true, sfxOn: true, muted: false };
 export const OBJECTIVES = ['talk', 'cards', 'find', 'challenge'];
 
 export function newGame() {

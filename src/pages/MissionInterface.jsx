@@ -27,7 +27,7 @@ export default function MissionInterface() {
   if (!m) return <Navigate to="/hub" replace />;
   const status = missionStatus(game, m); const npc = D.npcById[m.npcId]; const area = D.areaById[m.areaId]; const ch = D.chapterById[m.chapterId]; const item = m.objects[0];
   if (status === 'locked') return (<div className="page"><TopBar /><main className="center"><div className="paper dashed pad"><p>{t('mission.locked')}</p><Button variant="back" icon="left" onClick={() => nav('/map')}>{t('world.back')}</Button></div></main></div>);
-  const lines = [D.dialogueByNpc[npc.id].lines[0], m.instructions, { id: translate('id', 'mission.dialogHint', { item: item.name.id }), ar: translate('ar', 'mission.dialogHint', { item: item.name.ar }) }];
+  const lines = [{ ...D.dialogueByNpc[npc.id].lines[0], key: `npc_${npc.id}_greeting` }, { ...m.instructions, key: `${m.id}_instr` }, { id: translate('id', 'mission.dialogHint', { item: item.name.id }), ar: translate('ar', 'mission.dialogHint', { item: item.name.ar }), key: `${m.id}_hint` }];
   const done = status === 'completed'; const canNotes = st.talk; const canChallenge = st.cards;
   const tab = (k, label, enabled) => (<button type="button" className={`tab ${step === k ? 'on' : ''}`} disabled={!enabled} aria-current={step === k ? 'step' : undefined} onClick={() => { audio.sfx('page-turn'); setStep(k); }}>{!enabled && <Icon name="lock" size={14} />} {label}</button>);
   const fr = finalAvailable(game, m.worldId) && !game.finalPassed[m.worldId];

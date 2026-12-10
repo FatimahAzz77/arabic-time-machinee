@@ -14,6 +14,7 @@ import Scene, { Hotspot, rectStyle } from '../game/exploration/Scene.jsx';
 import useScene from '../hooks/useScene.js';
 import { missionStatus, mState, finalAvailable, worldProgress } from '../game/engine.js';
 import audio from '../audio/AudioManager.js';
+import { voiceFile } from '../utils/voice.js';
 
 // Sprite samping pada desain asli menghadap KIRI.
 const SIDE_FACES_LEFT = true;
@@ -118,7 +119,7 @@ export default function HistoricalWorld() {
             <SpeakButton text={v.ar} vocabId={popup.o.vocabId} /><p className="muted small">{t('audio.disclaimer')}</p></div>
           <div className="row end"><Button onClick={() => setPopup(null)}>{t('btn.ok')}</Button></div></Modal>); })()}
       {popup?.type === 'item' && (<Modal title={t('world.itemFound', { name: L(popup.item.name) })} onClose={() => setPopup(null)}><div className="vocab-pop"><div className="vocab-img"><GameImage assetId={popup.item.assetId} alt={L(popup.item.name)} /></div><p>{L(popup.item.desc)}</p></div><div className="row end"><Button onClick={() => setPopup(null)}>{t('btn.ok')}</Button></div></Modal>)}
-      {popup?.type === 'npc' && (<Modal title={L(npc.name)} onClose={() => setPopup(null)}><div className="row"><div className="npc-mini"><GameImage assetId={npc.portraitAsset} alt="" label={false} /></div><div>{popup.lines.map((l, i) => <p key={i}>{lang === 'ar' ? <Ar>{l.ar}</Ar> : l.id}</p>)}<SpeakButton text={popup.lines[0].ar} /></div></div><div className="row end"><Button onClick={() => setPopup(null)}>{t('btn.ok')}</Button></div></Modal>)}
+      {popup?.type === 'npc' && (<Modal title={L(npc.name)} onClose={() => setPopup(null)}><div className="row"><div className="npc-mini"><GameImage assetId={npc.portraitAsset} alt="" label={false} /></div><div>{popup.lines.map((l, i) => <p key={i}>{lang === 'ar' ? <Ar>{l.ar}</Ar> : l.id}</p>)}<SpeakButton text={L(popup.lines[0])} lang={lang} file={voiceFile(lang, `npc_${npc.id}_greeting`)} /></div></div><div className="row end"><Button onClick={() => setPopup(null)}>{t('btn.ok')}</Button></div></Modal>)}
     </div>
   );
 }

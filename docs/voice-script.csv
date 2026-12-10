@@ -1,0 +1,311 @@
+﻿file (public/assets/audio/...),bahasa,kecepatan,teks yang dibaca
+arabic-voice/vocab_obj_dates_wheat_dates.mp3,Arab,normal,تَمْرٌ
+arabic-voice/vocab_obj_dates_wheat_dates-slow.mp3,Arab,lambat,تَمْرٌ
+arabic-voice/vocab_obj_pottery_pottery.mp3,Arab,normal,جَرَّةٌ
+arabic-voice/vocab_obj_pottery_pottery-slow.mp3,Arab,lambat,جَرَّةٌ
+arabic-voice/vocab_obj_water_bag_waterbag.mp3,Arab,normal,قِرْبَةٌ
+arabic-voice/vocab_obj_water_bag_waterbag-slow.mp3,Arab,lambat,قِرْبَةٌ
+arabic-voice/vocab_obj_camel_camel.mp3,Arab,normal,جَمَلٌ
+arabic-voice/vocab_obj_camel_camel-slow.mp3,Arab,lambat,جَمَلٌ
+arabic-voice/vocab_obj_craft_tools_tools.mp3,Arab,normal,مِطْرَقَةٌ
+arabic-voice/vocab_obj_craft_tools_tools-slow.mp3,Arab,lambat,مِطْرَقَةٌ
+arabic-voice/vocab_obj_lantern_lantern.mp3,Arab,normal,فَانُوسٌ
+arabic-voice/vocab_obj_lantern_lantern-slow.mp3,Arab,lambat,فَانُوسٌ
+arabic-voice/vocab_obj_sheep_sheep.mp3,Arab,normal,خَرُوفٌ
+arabic-voice/vocab_obj_sheep_sheep-slow.mp3,Arab,lambat,خَرُوفٌ
+arabic-voice/vocab_obj_staff_staff.mp3,Arab,normal,عَصًا
+arabic-voice/vocab_obj_staff_staff-slow.mp3,Arab,lambat,عَصًا
+arabic-voice/vocab_obj_travel_bag_bag.mp3,Arab,normal,حَقِيبَةٌ
+arabic-voice/vocab_obj_travel_bag_bag-slow.mp3,Arab,lambat,حَقِيبَةٌ
+arabic-voice/vocab_obj_cloth_carpet_carpet.mp3,Arab,normal,سَجَّادَةٌ
+arabic-voice/vocab_obj_cloth_carpet_carpet-slow.mp3,Arab,lambat,سَجَّادَةٌ
+arabic-voice/vocab_obj_scroll_paper.mp3,Arab,normal,وَرَقَةٌ
+arabic-voice/vocab_obj_scroll_paper-slow.mp3,Arab,lambat,وَرَقَةٌ
+arabic-voice/vocab_obj_basket_basket.mp3,Arab,normal,سَلَّةٌ
+arabic-voice/vocab_obj_basket_basket-slow.mp3,Arab,lambat,سَلَّةٌ
+arabic-voice/vocab_obj_wooden_boat_boat.mp3,Arab,normal,سَفِينَةٌ
+arabic-voice/vocab_obj_wooden_boat_boat-slow.mp3,Arab,lambat,سَفِينَةٌ
+arabic-voice/vocab_obj_food_supplies_food.mp3,Arab,normal,زَادٌ
+arabic-voice/vocab_obj_food_supplies_food-slow.mp3,Arab,lambat,زَادٌ
+arabic-voice/vocab_obj_travel_map_map.mp3,Arab,normal,خَرِيطَةٌ
+arabic-voice/vocab_obj_travel_map_map-slow.mp3,Arab,lambat,خَرِيطَةٌ
+arabic-voice/vocab_obj_well_well.mp3,Arab,normal,بِئْرٌ
+arabic-voice/vocab_obj_well_well-slow.mp3,Arab,lambat,بِئْرٌ
+arabic-voice/vocab_obj_trade_scale_scale.mp3,Arab,normal,مِيزَانٌ
+arabic-voice/vocab_obj_trade_scale_scale-slow.mp3,Arab,lambat,مِيزَانٌ
+arabic-voice/vocab_obj_vocab_card_vocabcard.mp3,Arab,normal,كِتَابٌ
+arabic-voice/vocab_obj_vocab_card_vocabcard-slow.mp3,Arab,lambat,كِتَابٌ
+arabic-voice/vocab_obj_scroll_scroll.mp3,Arab,normal,وَرَقَةٌ
+arabic-voice/vocab_obj_scroll_scroll-slow.mp3,Arab,lambat,وَرَقَةٌ
+arabic-voice/vocab_ch01_gurun.mp3,Arab,normal,صَحْرَاءٌ
+arabic-voice/vocab_ch01_gurun-slow.mp3,Arab,lambat,صَحْرَاءٌ
+arabic-voice/vocab_ch01_pasar.mp3,Arab,normal,سُوقٌ
+arabic-voice/vocab_ch01_pasar-slow.mp3,Arab,lambat,سُوقٌ
+arabic-voice/vocab_ch01_perdagangan.mp3,Arab,normal,تِجَارَةٌ
+arabic-voice/vocab_ch01_perdagangan-slow.mp3,Arab,lambat,تِجَارَةٌ
+arabic-voice/vocab_ch02_keluarga.mp3,Arab,normal,أُسْرَةٌ
+arabic-voice/vocab_ch02_keluarga-slow.mp3,Arab,lambat,أُسْرَةٌ
+arabic-voice/vocab_ch02_anak.mp3,Arab,normal,طِفْلٌ
+arabic-voice/vocab_ch02_anak-slow.mp3,Arab,lambat,طِفْلٌ
+arabic-voice/vocab_ch02_perjalanan.mp3,Arab,normal,سَفَرٌ
+arabic-voice/vocab_ch02_perjalanan-slow.mp3,Arab,lambat,سَفَرٌ
+arabic-voice/vocab_ch03_amanah.mp3,Arab,normal,أَمَانَةٌ
+arabic-voice/vocab_ch03_amanah-slow.mp3,Arab,lambat,أَمَانَةٌ
+arabic-voice/vocab_ch03_batu.mp3,Arab,normal,حَجَرٌ
+arabic-voice/vocab_ch03_batu-slow.mp3,Arab,lambat,حَجَرٌ
+arabic-voice/vocab_ch03_tulisan.mp3,Arab,normal,كِتَابَةٌ
+arabic-voice/vocab_ch03_tulisan-slow.mp3,Arab,lambat,كِتَابَةٌ
+arabic-voice/vocab_ch04_buku.mp3,Arab,normal,كِتَابٌ
+arabic-voice/vocab_ch04_buku-slow.mp3,Arab,lambat,كِتَابٌ
+arabic-voice/vocab_ch04_sumber.mp3,Arab,normal,مَصْدَرٌ
+arabic-voice/vocab_ch04_sumber-slow.mp3,Arab,lambat,مَصْدَرٌ
+arabic-voice/vocab_ch04_penafsiran.mp3,Arab,normal,تَفْسِيرٌ
+arabic-voice/vocab_ch04_penafsiran-slow.mp3,Arab,lambat,تَفْسِيرٌ
+arabic-voice/vocab_ch05_wahyu.mp3,Arab,normal,وَحْيٌ
+arabic-voice/vocab_ch05_wahyu-slow.mp3,Arab,lambat,وَحْيٌ
+arabic-voice/vocab_ch05_gua.mp3,Arab,normal,غَارٌ
+arabic-voice/vocab_ch05_gua-slow.mp3,Arab,lambat,غَارٌ
+arabic-voice/vocab_ch05_ilmu.mp3,Arab,normal,عِلْمٌ
+arabic-voice/vocab_ch05_ilmu-slow.mp3,Arab,lambat,عِلْمٌ
+arabic-voice/vocab_ch06_dakwah.mp3,Arab,normal,دَعْوَةٌ
+arabic-voice/vocab_ch06_dakwah-slow.mp3,Arab,lambat,دَعْوَةٌ
+arabic-voice/vocab_ch06_kerabat.mp3,Arab,normal,قَرِيبٌ
+arabic-voice/vocab_ch06_kerabat-slow.mp3,Arab,lambat,قَرِيبٌ
+arabic-voice/vocab_ch06_pertama.mp3,Arab,normal,أَوَّلٌ
+arabic-voice/vocab_ch06_pertama-slow.mp3,Arab,lambat,أَوَّلٌ
+arabic-voice/vocab_ch07_sabar.mp3,Arab,normal,صَبْرٌ
+arabic-voice/vocab_ch07_sabar-slow.mp3,Arab,lambat,صَبْرٌ
+arabic-voice/vocab_ch07_damai.mp3,Arab,normal,سَلَامٌ
+arabic-voice/vocab_ch07_damai-slow.mp3,Arab,lambat,سَلَامٌ
+arabic-voice/vocab_ch07_gangguan.mp3,Arab,normal,أَذًى
+arabic-voice/vocab_ch07_gangguan-slow.mp3,Arab,lambat,أَذًى
+arabic-voice/vocab_ch08_perlindungan.mp3,Arab,normal,حِمَايَةٌ
+arabic-voice/vocab_ch08_perlindungan-slow.mp3,Arab,lambat,حِمَايَةٌ
+arabic-voice/vocab_ch08_kabar.mp3,Arab,normal,خَبَرٌ
+arabic-voice/vocab_ch08_kabar-slow.mp3,Arab,lambat,خَبَرٌ
+arabic-voice/vocab_ch08_ucapan.mp3,Arab,normal,كَلَامٌ
+arabic-voice/vocab_ch08_ucapan-slow.mp3,Arab,lambat,كَلَامٌ
+arabic-voice/vocab_ch09_sahabat.mp3,Arab,normal,صَاحِبٌ
+arabic-voice/vocab_ch09_sahabat-slow.mp3,Arab,lambat,صَاحِبٌ
+arabic-voice/vocab_ch09_iman.mp3,Arab,normal,إِيمَانٌ
+arabic-voice/vocab_ch09_iman-slow.mp3,Arab,lambat,إِيمَانٌ
+arabic-voice/vocab_ch09_keberanian.mp3,Arab,normal,شَجَاعَةٌ
+arabic-voice/vocab_ch09_keberanian-slow.mp3,Arab,lambat,شَجَاعَةٌ
+arabic-voice/vocab_ch10_pertemuan.mp3,Arab,normal,لِقَاءٌ
+arabic-voice/vocab_ch10_pertemuan-slow.mp3,Arab,lambat,لِقَاءٌ
+arabic-voice/vocab_ch10_musyawarah.mp3,Arab,normal,مَشُورَةٌ
+arabic-voice/vocab_ch10_musyawarah-slow.mp3,Arab,lambat,مَشُورَةٌ
+arabic-voice/vocab_ch10_laporan.mp3,Arab,normal,تَقْرِيرٌ
+arabic-voice/vocab_ch10_laporan-slow.mp3,Arab,lambat,تَقْرِيرٌ
+arabic-voice/vocab_ch11_hijrah.mp3,Arab,normal,هِجْرَةٌ
+arabic-voice/vocab_ch11_hijrah-slow.mp3,Arab,lambat,هِجْرَةٌ
+arabic-voice/vocab_ch11_keamanan.mp3,Arab,normal,أَمَانٌ
+arabic-voice/vocab_ch11_keamanan-slow.mp3,Arab,lambat,أَمَانٌ
+arabic-voice/vocab_ch11_perjalanan.mp3,Arab,normal,رِحْلَةٌ
+arabic-voice/vocab_ch11_perjalanan-slow.mp3,Arab,lambat,رِحْلَةٌ
+arabic-voice/vocab_ch12_riwayat.mp3,Arab,normal,رِوَايَةٌ
+arabic-voice/vocab_ch12_riwayat-slow.mp3,Arab,lambat,رِوَايَةٌ
+arabic-voice/vocab_ch12_bukti.mp3,Arab,normal,دَلِيلٌ
+arabic-voice/vocab_ch12_bukti-slow.mp3,Arab,lambat,دَلِيلٌ
+arabic-voice/vocab_ch12_sanad.mp3,Arab,normal,سَنَدٌ
+arabic-voice/vocab_ch12_sanad-slow.mp3,Arab,lambat,سَنَدٌ
+arabic-voice/vocab_ch13_permintaan.mp3,Arab,normal,طَلَبٌ
+arabic-voice/vocab_ch13_permintaan-slow.mp3,Arab,lambat,طَلَبٌ
+arabic-voice/vocab_ch13_pertanyaan.mp3,Arab,normal,سُؤَالٌ
+arabic-voice/vocab_ch13_pertanyaan-slow.mp3,Arab,lambat,سُؤَالٌ
+arabic-voice/vocab_ch13_jawaban.mp3,Arab,normal,جَوَابٌ
+arabic-voice/vocab_ch13_jawaban-slow.mp3,Arab,lambat,جَوَابٌ
+arabic-voice/vocab_ch14_pemboikotan.mp3,Arab,normal,مُقَاطَعَةٌ
+arabic-voice/vocab_ch14_pemboikotan-slow.mp3,Arab,lambat,مُقَاطَعَةٌ
+arabic-voice/vocab_ch14_raja.mp3,Arab,normal,مَلِكٌ
+arabic-voice/vocab_ch14_raja-slow.mp3,Arab,lambat,مَلِكٌ
+arabic-voice/vocab_ch14_pertolongan.mp3,Arab,normal,مُسَاعَدَةٌ
+arabic-voice/vocab_ch14_pertolongan-slow.mp3,Arab,lambat,مُسَاعَدَةٌ
+arabic-voice/vocab_ch15_doa.mp3,Arab,normal,دُعَاءٌ
+arabic-voice/vocab_ch15_doa-slow.mp3,Arab,lambat,دُعَاءٌ
+arabic-voice/vocab_ch15_sabar.mp3,Arab,normal,صَبْرٌ
+arabic-voice/vocab_ch15_sabar-slow.mp3,Arab,lambat,صَبْرٌ
+arabic-voice/vocab_ch15_bantuan.mp3,Arab,normal,عَوْنٌ
+arabic-voice/vocab_ch15_bantuan-slow.mp3,Arab,lambat,عَوْنٌ
+arabic-voice/vocab_ch16_malam.mp3,Arab,normal,لَيْلٌ
+arabic-voice/vocab_ch16_malam-slow.mp3,Arab,lambat,لَيْلٌ
+arabic-voice/vocab_ch16_salat.mp3,Arab,normal,صَلَاةٌ
+arabic-voice/vocab_ch16_salat-slow.mp3,Arab,lambat,صَلَاةٌ
+arabic-voice/vocab_ch16_masjid.mp3,Arab,normal,مَسْجِدٌ
+arabic-voice/vocab_ch16_masjid-slow.mp3,Arab,lambat,مَسْجِدٌ
+arabic-voice/vocab_ch17_baiat.mp3,Arab,normal,بَيْعَةٌ
+arabic-voice/vocab_ch17_baiat-slow.mp3,Arab,lambat,بَيْعَةٌ
+arabic-voice/vocab_ch17_kota.mp3,Arab,normal,مَدِينَةٌ
+arabic-voice/vocab_ch17_kota-slow.mp3,Arab,lambat,مَدِينَةٌ
+arabic-voice/vocab_ch17_guru.mp3,Arab,normal,مُعَلِّمٌ
+arabic-voice/vocab_ch17_guru-slow.mp3,Arab,lambat,مُعَلِّمٌ
+arabic-voice/vocab_ch18_jalan.mp3,Arab,normal,طَرِيقٌ
+arabic-voice/vocab_ch18_jalan-slow.mp3,Arab,lambat,طَرِيقٌ
+arabic-voice/vocab_ch18_gua.mp3,Arab,normal,غَارٌ
+arabic-voice/vocab_ch18_gua-slow.mp3,Arab,lambat,غَارٌ
+arabic-voice/vocab_ch18_unta_betina.mp3,Arab,normal,نَاقَةٌ
+arabic-voice/vocab_ch18_unta_betina-slow.mp3,Arab,lambat,نَاقَةٌ
+arabic-voice/vocab_ch19_masjid.mp3,Arab,normal,مَسْجِدٌ
+arabic-voice/vocab_ch19_masjid-slow.mp3,Arab,lambat,مَسْجِدٌ
+arabic-voice/vocab_ch19_persaudaraan.mp3,Arab,normal,أُخُوَّةٌ
+arabic-voice/vocab_ch19_persaudaraan-slow.mp3,Arab,lambat,أُخُوَّةٌ
+arabic-voice/vocab_ch19_perjanjian.mp3,Arab,normal,عَهْدٌ
+arabic-voice/vocab_ch19_perjanjian-slow.mp3,Arab,lambat,عَهْدٌ
+arabic-voice/vocab_ch20_dialog.mp3,Arab,normal,حِوَارٌ
+arabic-voice/vocab_ch20_dialog-slow.mp3,Arab,lambat,حِوَارٌ
+arabic-voice/vocab_ch20_perbedaan.mp3,Arab,normal,اِخْتِلَافٌ
+arabic-voice/vocab_ch20_perbedaan-slow.mp3,Arab,lambat,اِخْتِلَافٌ
+arabic-voice/vocab_ch20_menghormati.mp3,Arab,normal,اِحْتِرَامٌ
+arabic-voice/vocab_ch20_menghormati-slow.mp3,Arab,lambat,اِحْتِرَامٌ
+arabic-voice/vocab_ch21_persatuan.mp3,Arab,normal,وَحْدَةٌ
+arabic-voice/vocab_ch21_persatuan-slow.mp3,Arab,lambat,وَحْدَةٌ
+arabic-voice/vocab_ch21_delegasi.mp3,Arab,normal,وَفْدٌ
+arabic-voice/vocab_ch21_delegasi-slow.mp3,Arab,lambat,وَفْدٌ
+arabic-voice/vocab_ch21_perdamaian.mp3,Arab,normal,صُلْحٌ
+arabic-voice/vocab_ch21_perdamaian-slow.mp3,Arab,lambat,صُلْحٌ
+arabic-voice/vocab_ch22_diri.mp3,Arab,normal,نَفْسٌ
+arabic-voice/vocab_ch22_diri-slow.mp3,Arab,lambat,نَفْسٌ
+arabic-voice/vocab_ch22_sabar.mp3,Arab,normal,صَبْرٌ
+arabic-voice/vocab_ch22_sabar-slow.mp3,Arab,lambat,صَبْرٌ
+arabic-voice/vocab_ch22_usaha.mp3,Arab,normal,جُهْدٌ
+arabic-voice/vocab_ch22_usaha-slow.mp3,Arab,lambat,جُهْدٌ
+arabic-voice/vocab_ch23_kiblat.mp3,Arab,normal,قِبْلَةٌ
+arabic-voice/vocab_ch23_kiblat-slow.mp3,Arab,lambat,قِبْلَةٌ
+arabic-voice/vocab_ch23_puasa.mp3,Arab,normal,صَوْمٌ
+arabic-voice/vocab_ch23_puasa-slow.mp3,Arab,lambat,صَوْمٌ
+arabic-voice/vocab_ch23_zakat.mp3,Arab,normal,زَكَاةٌ
+arabic-voice/vocab_ch23_zakat-slow.mp3,Arab,lambat,زَكَاةٌ
+voice/ar/npc_npc_01_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا تَاجِرٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_01_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pedagang di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_02_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا سَاكِنَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_02_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penduduk Kota di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_03_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا مُسَافِرٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_03_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Musafir di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_04_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حِرَفِيَّةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_04_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pengrajin di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_05_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_05_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penjaga Tempat di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_06_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا مُعَلِّمَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_06_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Guru di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_07_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا وَلَدٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_07_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Anak Kecil di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_08_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا فَلَّاحَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_08_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Petani di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_09_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا رَاعٍ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_09_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penggembala di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_10_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَحَّارَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_10_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pelaut di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_11_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسُ البِئْرِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_11_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penjaga Sumur di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_12_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَائِعَةُ الطَّعَامِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_12_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penjual Makanan di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_13_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَامِلُ الرِّسَالَةِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_13_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pembawa Pesan di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_14_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا دَلِيلَةُ الطَّرِيقِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_14_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pemandu Jalur di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_15_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا أَمِينُ الأَرْشِيفِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_15_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penjaga Arsip di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_16_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا كَاتِبَةُ السِّجِلَّاتِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_16_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penulis Catatan Sejarah di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_17_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا سَاكِنٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_17_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penduduk Kota di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_18_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا فَلَّاحَةُ النَّخِيلِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_18_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Petani Kurma di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_19_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا بَحَّارٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_19_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Pelaut di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_20_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا رَاعِيَةٌ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_20_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penggembala di sini. Senang bertemu denganmu!"
+voice/ar/npc_npc_21_greeting.mp3,Arab,normal,مَرْحَبًا يَا مُسْتَكْشِفَ الزَّمَنِ! أَنَا حَارِسَةُ البِئْرِ. تَشَرَّفْتُ بِلِقَائِكَ!
+voice/id/npc_npc_21_greeting.mp3,Indonesia,normal,"Halo, Penjelajah Waktu! Aku Penjaga Sumur di sini. Senang bertemu denganmu!"
+voice/ar/mission_ch01_01_instr.mp3,Arab,normal,طابق المناطق مع الأنشطة الاقتصادية في ثلاث نقاط على الخريطة، ثم اقرأ ملاحظات عن الكعبة ومأرب.
+voice/id/mission_ch01_01_instr.mp3,Indonesia,normal,"Cocokkan wilayah dengan kegiatan ekonomi pada tiga titik peta, lalu baca catatan tentang Ka'bah dan Ma'rib."
+voice/ar/mission_ch02_01_instr.mp3,Arab,normal,رتّب بطاقات مراحل الحياة وتعرّف على كلمات الأسرة والسفر. لا تؤدِّ دور النبي ﷺ.
+voice/id/mission_ch02_01_instr.mp3,Indonesia,normal,Susun kartu fase hidup dan temukan arti kata keluarga dan perjalanan. Jangan memainkan peran Nabi.
+voice/ar/mission_ch03_01_instr.mp3,Arab,normal,طابق بطاقات الأمانة والصلح مع ملاحظات الحجر الأسود، ثم رتّب كلمات عربية في ركن الكتابة.
+voice/id/mission_ch03_01_instr.mp3,Indonesia,normal,Cocokkan kartu nilai amanah dan perdamaian dengan catatan Hajar Aswad; susun kata Arab di kios tulisan.
+voice/ar/mission_ch04_01_instr.mp3,Arab,normal,صنّف بطاقات المراجع بحسب الكتب وميّز بين عنوان المصدر وتفسير المؤلف.
+voice/id/mission_ch04_01_instr.mp3,Indonesia,normal,Kelompokkan kartu rujukan menurut kitabnya dan bedakan judul sumber dengan interpretasi penulis.
+voice/ar/mission_ch05_01_instr.mp3,Arab,normal,اعثر على بطاقات التعريف ورتّب سرد بداية الوحي دون تمثيل الحدث المقدّس.
+voice/id/mission_ch05_01_instr.mp3,Indonesia,normal,Temukan kartu definisi dan urutkan narasi awal wahyu tanpa memerankan peristiwa sakral.
+voice/ar/mission_ch06_01_instr.mp3,Arab,normal,رتّب مرحلتي الدعوة وطابق كلمات القرابة، ثم اقرأ ملاحظات عن العقبات الأولى.
+voice/id/mission_ch06_01_instr.mp3,Indonesia,normal,Urutkan dua fase dakwah dan cocokkan kosakata keluarga; baca catatan rintangan awal.
+voice/ar/mission_ch07_01_instr.mp3,Arab,normal,صنّف بطاقات العقبات إلى سخرية وتهديد وأذى، واختر ردًّا سلميًّا في موقف خيالي.
+voice/id/mission_ch07_01_instr.mp3,Indonesia,normal,"Kelompokkan catatan rintangan menjadi ejekan, ancaman, dan penganiayaan; pilih respons yang damai dalam skenario fiksi."
+voice/ar/mission_ch08_01_instr.mp3,Arab,normal,طابق أسماء الأشخاص مع أدوارهم في بطاقات المصدر، وميّز السخرية بوصفها فعلًا لا صفة جماعة.
+voice/id/mission_ch08_01_instr.mp3,Indonesia,normal,"Pasangkan nama tokoh dengan peran yang disebut pada kartu sumber; tandai ejekan sebagai tindakan, bukan identitas kelompok."
+voice/ar/mission_ch09_01_instr.mp3,Arab,normal,افتح بطاقات التعريف بالصحابة وطابق الأسماء الواردة في المصدر، وتأمّل ثباتهم.
+voice/id/mission_ch09_01_instr.mp3,Indonesia,normal,Buka kartu profil para sahabat dan cocokkan nama yang disebut dalam sumber; refleksikan keteguhan mereka.
+voice/ar/mission_ch10_01_instr.mp3,Arab,normal,رتّب بطاقات المشاورة واللقاء والتقرير بحسب عرض الكتاب، وتدرّب على فعلي القراءة والاستماع.
+voice/id/mission_ch10_01_instr.mp3,Indonesia,normal,"Susun kartu musyawarah, pertemuan, dan laporan sesuai urutan narasi buku; latih kata kerja membaca dan mendengar."
+voice/ar/mission_ch11_01_instr.mp3,Arab,normal,طابق مكان الانطلاق مع الوجهة، وافتح بطاقة عن عمر، ثم ميّز بين الهجرتين الأولى والثانية.
+voice/id/mission_ch11_01_instr.mp3,Indonesia,normal,"Cocokkan tempat asal dan tujuan perjalanan; buka kartu tentang Umar, lalu bedakan hijrah pertama dan kedua."
+voice/ar/mission_ch12_01_instr.mp3,Arab,normal,صنّف البطاقات إلى خبر وأسباب النقد وخلاصة المؤلف، دون إعادة تمثيل الادّعاء المرفوض.
+voice/id/mission_ch12_01_instr.mp3,Indonesia,normal,"Pilah kartu menjadi kabar, alasan kritik, dan kesimpulan penulis; jangan memutar ulang isi klaim yang ditolak."
+voice/ar/mission_ch13_01_instr.mp3,Arab,normal,حدّد نوع البطاقة: اقتراح أو طلب أو شرح. وتدرّب على أسئلة بسيطة دون تقليد المطالب التاريخية.
+voice/id/mission_ch13_01_instr.mp3,Indonesia,normal,"Identifikasi jenis kartu: usul, permintaan atau penjelasan. Latih kalimat tanya sederhana tanpa meniru tuntutan historis."
+voice/ar/mission_ch14_01_instr.mp3,Arab,normal,رتّب بطاقات أسباب المقاطعة ونتائجها، وابحث عن بطاقة الحماية في الحبشة. أنشطة المساعدة خيالية.
+voice/id/mission_ch14_01_instr.mp3,Indonesia,normal,Rangkai kartu sebab-akibat pemboikotan dan cari kartu perlindungan di Habasyah; kegiatan bantuan hanya skenario fiksi.
+voice/ar/mission_ch15_01_instr.mp3,Arab,normal,اعثر على بطاقات الأماكن والأشخاص، ثم اختر عبارة مهذبة لعرض المساعدة في موقف خيالي.
+voice/id/mission_ch15_01_instr.mp3,Indonesia,normal,"Temukan catatan tempat dan tokoh, kemudian pilih kalimat sopan untuk menawarkan bantuan dalam skenario rekaan."
+voice/ar/mission_ch16_01_instr.mp3,Arab,normal,طابق مصطلحي الإسراء والمعراج مع معناهما، وميّز أن توقيت الحدث محل خلاف. لا تمثيل للرحلة المقدّسة.
+voice/id/mission_ch16_01_instr.mp3,Indonesia,normal,"Cocokkan istilah Isra dan Mikraj dengan makna, serta tandai informasi waktu sebagai diperselisihkan. Tidak ada perjalanan sakral yang dimainkan."
+voice/ar/mission_ch17_01_instr.mp3,Arab,normal,رتّب بطاقات بيعتي العقبة وإرسال المبلّغ، وطابق الأماكن والمصطلحات.
+voice/id/mission_ch17_01_instr.mp3,Indonesia,normal,Urutkan kartu dua Baiat Aqabah dan pengiriman mubalig; cocokkan tempat dan istilah.
+voice/ar/mission_ch18_01_instr.mp3,Arab,normal,رتّب خريطة تقريبية للرحلة دون تغيير التاريخ، ثم طابق كلمات الأماكن ووسائل النقل.
+voice/id/mission_ch18_01_instr.mp3,Indonesia,normal,"Susun peta skematis perjalanan tanpa mengubah sejarah, lalu cocokkan kata lokasi dan kendaraan."
+voice/ar/mission_ch19_01_instr.mp3,Arab,normal,طابق بطاقات المسؤوليات المشتركة مع ملخص الاتفاق، واعثر على بطاقتي المؤاخاة والمسجد.
+voice/id/mission_ch19_01_instr.mp3,Indonesia,normal,Cocokkan kartu tanggung jawab bersama dengan isi ringkasan perjanjian; temukan kartu persaudaraan dan masjid.
+voice/ar/mission_ch20_01_instr.mp3,Arab,normal,ميّز بين بطاقات السؤال والسخرية وشرح المؤلف، وتدرّب على لغة مهذبة عند الاختلاف في حوار خيالي.
+voice/id/mission_ch20_01_instr.mp3,Indonesia,normal,"Bedakan kartu pertanyaan, ejekan dan pembahasan penulis; latih bahasa sopan saat berbeda pendapat dalam dialog rekaan."
+voice/ar/mission_ch21_01_instr.mp3,Arab,normal,طابق الجماعات أو الشخصيات مع بطاقات الأحداث، ثم اختر عبارة تحافظ على الوحدة في موقف خيالي.
+voice/id/mission_ch21_01_instr.mp3,Indonesia,normal,"Pasangkan kelompok atau tokoh dengan catatan peristiwa, lalu pilih ungkapan menjaga persatuan dalam skenario fiktif."
+voice/ar/mission_ch22_01_instr.mp3,Arab,normal,صنّف بطاقات التعريف والسياق التاريخي، واختر في تمرين يومي ضبط النفس بدل القتال.
+voice/id/mission_ch22_01_instr.mp3,Indonesia,normal,"Pilah kartu definisi dan konteks historis; dalam latihan kehidupan sehari-hari pilih tindakan pengendalian diri, bukan pertarungan."
+voice/ar/mission_ch23_01_instr.mp3,Arab,normal,طابق مصطلحات العبادات ورتّب بطاقات الموضوعات، ثم افتح البوابة الأخيرة بعد إكمال مهمة المعرفة.
+voice/id/mission_ch23_01_instr.mp3,Indonesia,normal,"Cocokkan istilah ibadah, urutkan kartu pembahasan, lalu buka portal akhir setelah misi pengetahuan selesai."
+voice/id/mission_ch01_01_hint.mp3,Indonesia,normal,Carilah: Peta perdagangan
+voice/ar/mission_ch01_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: خريطة التجارة
+voice/id/mission_ch02_01_hint.mp3,Indonesia,normal,Carilah: Catatan perjalanan awal
+voice/ar/mission_ch02_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل الرحلات المبكرة
+voice/id/mission_ch03_01_hint.mp3,Indonesia,normal,Carilah: Kartu aksara Arab
+voice/ar/mission_ch03_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الكتابة العربية
+voice/id/mission_ch04_01_hint.mp3,Indonesia,normal,Carilah: Kartu sumber
+voice/ar/mission_ch04_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة المصادر
+voice/id/mission_ch05_01_hint.mp3,Indonesia,normal,Carilah: Kartu pengertian wahyu
+voice/ar/mission_ch05_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة معنى الوحي
+voice/id/mission_ch06_01_hint.mp3,Indonesia,normal,Carilah: Catatan fase dakwah
+voice/ar/mission_ch06_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل مراحل الدعوة
+voice/id/mission_ch07_01_hint.mp3,Indonesia,normal,Carilah: Kartu refleksi kesabaran
+voice/ar/mission_ch07_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الصبر
+voice/id/mission_ch08_01_hint.mp3,Indonesia,normal,Carilah: Kartu perlindungan
+voice/ar/mission_ch08_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الحماية
+voice/id/mission_ch09_01_hint.mp3,Indonesia,normal,Carilah: Kartu para sahabat
+voice/ar/mission_ch09_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الصحابة
+voice/id/mission_ch10_01_hint.mp3,Indonesia,normal,Carilah: Catatan musyawarah
+voice/ar/mission_ch10_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل المشاورات
+voice/id/mission_ch11_01_hint.mp3,Indonesia,normal,Carilah: Peta hijrah pertama
+voice/ar/mission_ch11_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: خريطة الهجرة الأولى
+voice/id/mission_ch12_01_hint.mp3,Indonesia,normal,Carilah: Lencana pemeriksa sumber
+voice/ar/mission_ch12_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: شارة فاحص المصادر
+voice/id/mission_ch13_01_hint.mp3,Indonesia,normal,Carilah: Kartu dialog dan sumber
+voice/ar/mission_ch13_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الحوار والمصدر
+voice/id/mission_ch14_01_hint.mp3,Indonesia,normal,Carilah: Kartu perlindungan Habasyah
+voice/ar/mission_ch14_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الأمان في الحبشة
+voice/id/mission_ch15_01_hint.mp3,Indonesia,normal,Carilah: Catatan perjalanan Thaif
+voice/ar/mission_ch15_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل رحلة الطائف
+voice/id/mission_ch16_01_hint.mp3,Indonesia,normal,Carilah: Kartu makna Isra Mikraj
+voice/ar/mission_ch16_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة معنى الإسراء والمعراج
+voice/id/mission_ch17_01_hint.mp3,Indonesia,normal,Carilah: Kartu Aqabah
+voice/ar/mission_ch17_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة العقبة
+voice/id/mission_ch18_01_hint.mp3,Indonesia,normal,Carilah: Peta jejak hijrah
+voice/ar/mission_ch18_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: خريطة آثار الهجرة
+voice/id/mission_ch19_01_hint.mp3,Indonesia,normal,Carilah: Kartu kehidupan bersama
+voice/ar/mission_ch19_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة الحياة المشتركة
+voice/id/mission_ch20_01_hint.mp3,Indonesia,normal,Carilah: Kartu etika dialog
+voice/ar/mission_ch20_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة آداب الحوار
+voice/id/mission_ch21_01_hint.mp3,Indonesia,normal,Carilah: Catatan persatuan
+voice/ar/mission_ch21_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل الوحدة
+voice/id/mission_ch22_01_hint.mp3,Indonesia,normal,Carilah: Kartu pemahaman istilah
+voice/ar/mission_ch22_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: بطاقة فهم المصطلحات
+voice/id/mission_ch23_01_hint.mp3,Indonesia,normal,Carilah: Jurnal perjalanan lengkap
+voice/ar/mission_ch23_01_hint.mp3,Arab,normal,ابْحَثْ عَنْ: سجل الرحلة الكامل

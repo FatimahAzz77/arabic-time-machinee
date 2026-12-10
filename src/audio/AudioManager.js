@@ -52,22 +52,26 @@ class AudioManager {
   }
   duck(on) { this.duckFactor = on ? 0.2 : 1; if (on) this.applyVolumes(); else { [this.music, this.amb].forEach((x, i) => x && this.fade(x.el, this.vol(i ? 'ambience' : 'music'), 700)); } if (on) this.applyVolumes(); }
   onVisibility() { const hidden = document.hidden; [this.music, this.amb].forEach((x) => { if (!x) return; if (hidden) x.el.pause(); else x.el.play().catch(() => {}); }); }
-  hasArabicVoice() { try { return !!window.speechSynthesis?.getVoices().some((v) => v.lang?.toLowerCase().startsWith('ar')); } catch { return false; } }
-  /** Putar pelafalan: rekaman asli /assets/audio/arabic-voice/<vocabId>.mp3 bila ada; jika tidak, Speech Synthesis Arab. Tidak memakai suara bahasa lain. */
-  async speak(text, { vocabId = null, slow = false } = {}) {
+  hasVoice(lang) { try { return !!window.speechSynthesis?.getVoices().some((v) => v.lang?.toLowerCase().startsWith(lang)); } catch { return false; } }
+  hasArabicVoice() { return this.hasVoice('ar'); }
+  playFile(src, rate = 1) {
+    return new Promise((res) => {
+      const el = new Audio(src); el.volume = this.vol('voice'); el.playbackRate = rate;
+      el.addEventListener('error', () => res(false), { once: true });
+      el.addEventListener('ended', () => { this.duck(false); res(true); }, { once: true });
+      el.addEventListener('pause', () => res(true), { once: true });
+      el.play().then(() => { this.voiceEl = el; this.duck(true); }).catch(() => res(false));
+    });
+  }
+  /** Bacakan teks. Urutan: (1) file rekaman/TTS di public/assets/audio, (2) Speech Synthesis browser untuk bahasa yang SAMA ('ar' atau 'id').
+   *  Tidak pernah memakai suara bahasa lain. opts: { vocabId, file, lang = 'ar', slow } */
+  async speak(text, { vocabId = null, file = null, lang = 'ar', slow = false } = {}) {
     this.stopSpeak();
-    if (vocabId) {
-      const ok = await new Promise((res) => {
-        const el = new Audio(`/assets/audio/arabic-voice/${vocabId}.mp3`); el.volume = this.vol('voice'); el.playbackRate = slow ? 0.7 : 1;
-        el.addEventListener('error', () => res(false), { once: true });
-        el.addEventListener('ended', () => { this.duck(false); res(true); }, { once: true });
-        el.play().then(() => { this.voiceEl = el; this.duck(true); }).catch(() => res(false));
-      });
-      if (ok) return { ok: true, via: 'recording' };
-    }
+    const src = file || (vocabId ? `/assets/audio/arabic-voice/${vocabId}${slow ? '-slow' : ''}.mp3` : null);
+    if (src && (await this.playFile(src, slow && !src.endsWith('-slow.mp3') ? 0.8 : 1))) return { ok: true, via: 'recording' };
     try {
       const synth = window.speechSynthesis; if (!synth) return { ok: false, reason: 'unsupported' };
-      const voice = synth.getVoices().find((v) => v.lang?.toLowerCase().startsWith('ar'));
+      const voice = synth.getVoices().find((v) => v.lang?.toLowerCase().startsWith(lang));
       if (!voice) return { ok: false, reason: 'no_voice' };
       const u = new SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang; u.rate = slow ? 0.6 : 0.9; u.volume = this.vol('voice');
       this.duck(true); u.onend = () => this.duck(false); u.onerror = () => this.duck(false); synth.speak(u);

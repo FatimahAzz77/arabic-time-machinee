@@ -33,6 +33,7 @@ export default function SettingsModal({ onClose }) {
         <Slider id="v-amb" label={t('set.ambience')} value={a.ambience} onChange={(v) => setAudio({ ambience: v })} />
         <Slider id="v-sfx" label={t('set.sfx')} value={a.sfx} onChange={(v) => setAudio({ sfx: v })} />
         <Slider id="v-voice" label={t('set.voice')} value={a.voice} onChange={(v) => setAudio({ voice: v })} />
+        <label className="check"><input type="checkbox" checked={a.autoVoice} onChange={(e) => setAudio({ autoVoice: e.target.checked })} />{t('set.autoVoice')}</label>
         <label className="check"><input type="checkbox" checked={a.musicOn} onChange={(e) => setAudio({ musicOn: e.target.checked })} />{t('set.musicOn')}</label>
         <label className="check"><input type="checkbox" checked={a.sfxOn} onChange={(e) => setAudio({ sfxOn: e.target.checked })} />{t('set.sfxOn')}</label>
         <label className="check"><input type="checkbox" checked={a.muted} onChange={(e) => setAudio({ muted: e.target.checked })} />{t('set.muteAll')}</label>
