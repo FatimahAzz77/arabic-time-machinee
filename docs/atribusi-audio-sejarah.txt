@@ -1,0 +1,6 @@
+Narasi sejarah sintetis: Meta AI, Massively Multilingual Speech (MMS-TTS).
+Model Indonesia: https://huggingface.co/facebook/mms-tts-ind
+Model Arab: https://huggingface.co/facebook/mms-tts-ara
+Lisensi model: Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/
+Audio disintesis dari teks game dan dikonversi ke MP3. Tidak untuk penggunaan komersial. Pelafalan perlu ditinjau pengajar.

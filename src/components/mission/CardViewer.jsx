@@ -1,3 +1,4 @@
+import { voiceFile } from '../../utils/voice.js';
 import { useEffect, useState } from 'react';
 import { useGame } from '../../context/GameContext.jsx';
 import Button from '../ui/Button.jsx';
@@ -16,7 +17,7 @@ export default function CardViewer({ cards, viewed, onView, onDone }) {
         <p className="hist-text"><Txt lang={lang}>{L(c.text)}</Txt></p>
         <p className="source">{t('mission.source', { p: `${c.printedPages[0]}–${c.printedPages[1]}`, pdf: `${c.pdfPages[0]}–${c.pdfPages[1]}` })}</p>
         <p className="tag warn">{t('mission.unverified')}</p>
-        <SpeakButton text={L(c.text)} lang={lang} />
+        <SpeakButton text={L(c.text)} lang={lang} file={voiceFile(lang, `history_${c.id}`)} />
       </article>
       <div className="row between">
         <Button variant="secondary" disabled={i === 0} onClick={() => setI(i - 1)}>{t('btn.prev')}</Button>

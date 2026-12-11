@@ -1,3 +1,4 @@
+import { voiceFile } from '../utils/voice.js';
 import { useState } from 'react';
 import { useGame } from '../context/GameContext.jsx';
 import D, { chapters } from '../data/index.js';
@@ -23,7 +24,7 @@ export default function CollectionJournal() {
   const detail = (() => {
     if (sel == null) return <p className="muted">{t('journal.select')}</p>;
     if (tab === 'artifacts') { const a = artifacts.find((x) => x.key === sel); return (<><div className="detail-img"><GameImage assetId={a.assetId} alt={L(a.name)} /></div><h3 className="heading">{L(a.name)}</h3><p>{L(a.desc)}</p><p className="muted">{t('journal.world', { n: Number(a.worldId.slice(-2)) })} · {t('journal.fiction')}</p></>); }
-    if (tab === 'history') { const c = D.cardById[sel]; return (<><h3 className="heading sm">{L(c.title)}</h3><p><Txt lang={lang}>{L(c.text)}</Txt></p><p className="source">{t('mission.source', { p: `${c.printedPages[0]}–${c.printedPages[1]}`, pdf: `${c.pdfPages[0]}–${c.pdfPages[1]}` })}</p><p className="tag warn">{t('mission.unverified')}</p><SpeakButton text={L(c.text)} lang={lang} /></>); }
+    if (tab === 'history') { const c = D.cardById[sel]; return (<><h3 className="heading sm">{L(c.title)}</h3><p><Txt lang={lang}>{L(c.text)}</Txt></p><p className="source">{t('mission.source', { p: `${c.printedPages[0]}–${c.printedPages[1]}`, pdf: `${c.pdfPages[0]}–${c.pdfPages[1]}` })}</p><p className="tag warn">{t('mission.unverified')}</p><SpeakButton text={L(c.text)} lang={lang} file={voiceFile(lang, `history_${c.id}`)} /></>); }
     return null;
   })();
   return (
