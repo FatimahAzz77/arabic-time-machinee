@@ -16,7 +16,7 @@ export default function CardViewer({ cards, viewed, onView, onDone }) {
         <h4 className="heading sm">{L(c.title)}</h4>
         <p className="hist-text"><Txt lang={lang}>{L(c.text)}</Txt></p>
         <p className="source">{t('mission.source', { p: `${c.printedPages[0]}–${c.printedPages[1]}`, pdf: `${c.pdfPages[0]}–${c.pdfPages[1]}` })}</p>
-        <p className="tag warn">{t('mission.unverified')}</p>
+
         <SpeakButton text={L(c.text)} lang={lang} file={voiceFile(lang, `history_${c.id}`)} />
       </article>
       <div className="row between">
